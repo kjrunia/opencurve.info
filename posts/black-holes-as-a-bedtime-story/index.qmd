@@ -4,6 +4,7 @@ description: "Black holes for parents and their children"
 date: "2026-10-03"
 categories: [physics]
 lang: en
+draft: true
 aliases:
   - /black-holes-as-a-bedtime-story/
 ---
