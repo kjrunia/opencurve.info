@@ -1,5 +1,6 @@
 /.quarto/
 /_site/
+/.vibe/
 /.Rproj.user/
 .DS_Store
 **/*.quarto_ipynb
