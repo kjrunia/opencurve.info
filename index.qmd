@@ -38,7 +38,7 @@ Welcome to **OpenCurve** — A bit of maths and physics *for everyone*. This is 
 
 ---
 
-{{< include /posts/gravity-assist/_lead.qmd >}}
+{{< include /posts/black-holes-as-a-bedtime-story/_lead.qmd >}}
 
 ---
 

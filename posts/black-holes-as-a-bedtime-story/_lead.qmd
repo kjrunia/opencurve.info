@@ -1,0 +1,21 @@
+::: {.featured-story}
+
+# [Black holes as a bedtime story](/posts/black-holes-as-a-bedtime-story/)
+
+[PHYSICS]{.featured-badge}
+
+[Black holes for parents and their children]{.featured-desc}
+
+[PUBLISHED &mdash; December 26, 2021]{.featured-date}
+
+::: {.column-screen}
+[![](/posts/black-holes-as-a-bedtime-story/eso2208-eht-mwh.webp){.nolightbox alt="Radio astronomical image of the supermassive black hole Sagittarius A* (Sgr A*) produced by the Event Horizon Telescope (EHT) Collaboration. The image shows an asymmetric, bright orange-yellow ring of accreting plasma with three brighter emission nodes, circling a dark central region representing the black hole's shadow against deep black space."}](/posts/black-holes-as-a-bedtime-story/)
+:::
+
+::: {.lead-in}
+Once upon a time, a long time ago, in a galaxy far, far away, an exceptionally bright and massive star was born. This star was so large that it contained at least twenty times the amount of stuff of our own Sun! Our newborn star lived its life to the fullest. There was nothing it loved doing more than shining light into the darkest corners of its nearby planets and their moons. And so, this is exactly what it kept doing with unflagging energy for millions of years.
+:::
+
+[Read full article &rarr;](/posts/black-holes-as-a-bedtime-story/){.btn-read-more}
+
+:::

@@ -3,7 +3,7 @@
 ![](/kj_photo.png){.author-photo}
 
 ::: {.author-name}
-[**KJ Runia, BSc (Hons) MInstP AMIMA**](/en/about.html)
+[**KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA**](/en/about.html)
 :::
 
 ::: {.author-bio}

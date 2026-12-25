@@ -1,0 +1,46 @@
+---
+title: "Black holes as a bedtime story"
+description: "Black holes for parents and their children"
+date: "2026-10-03"
+categories: [physics]
+lang: en
+aliases:
+  - /black-holes-as-a-bedtime-story/
+---
+
+::: {.column-screen}
+<img src="eso2208-eht-mwh.webp" class="nolightbox" alt="Radio astronomical image of the supermassive black hole Sagittarius A* (Sgr A*) produced by the Event Horizon Telescope (EHT) Collaboration. The image shows an asymmetric, bright orange-yellow ring of accreting plasma with three brighter emission nodes, circling a dark central region representing the black hole's shadow against deep black space." style="width: 100%;">
+:::
+
+{{< include /author-sidebar.qmd >}}
+
+::: {.lead-in}
+Once upon a time, a long time ago, in a galaxy far, far away, an exceptionally bright and massive star was born. This star was so large that it contained at least twenty times the amount of stuff of our own Sun! Our newborn star lived its life to the fullest. There was nothing it loved doing more than shining light into the darkest corners of its nearby planets and their moons. And so, this is exactly what it kept doing with unflagging energy for millions of years.
+:::
+
+However, even stars grow old and weary. And so did our star as well. Its light became fainter and fainter. At some point, it used up enough of its energy to, in one last grand goodbye, explode its outer shell in one magnificent flash that could be seen in every corner of its galaxy and even in other galaxies, billions and billions of kilometers away. The star became a supernova, as scientists call it. This does not happen in the case of every dying star, but many do become this formidable spectacle of light.
+
+At the same time, the rest of our star's body shrinks and keeps shrinking to such a degree that its size compared to the mass of its body caused its gravity to grow so large that our dying star turned into an object from which no human, not even the most powerful rocket can ever escape. Even light itself gets pulled back in. The star has died and has turned into what humans call a black hole.
+
+In other words, the gravity on this new object is so large, nothing can escape it. Not even light.
+
+# Supermassive black holes at the center of galaxies
+This, however, is only one way a black hole can be formed. There are other ways. Let's have a look at the centre of a galaxy. But firstly, you should know that we live in a galaxy that we call Milky Way.
+
+![Artist's impression of the Milky Way based on data from the Gaia telescope. Credit: ESA/Gaia/DPAC, S. Payne-Wardenaar, L. McCallum et al. (CC BY-SA 3.0 IGO).](Gaia’s_star-formation_map_(slider)_ESA512394_-_slider.jpg){#fig-milkyway fig-alt="Face-on artist's illustration of the barred spiral structure of the Milky Way based on Gaia data, featuring a glowing golden central bulge, detailed dust lanes, and multiple spiral arms curving outward."}
+
+The image above is a drawing of our galaxy because it is not yet possible to make an actual photo of the galaxy that our planet is in. Our Sun is one of about a hundred billion stars that form our galaxy. As you can see, our galaxy has a spiral shape. Our Sun is thought to be in one of the 'arms', slightly on the outside.
+
+You must realise that every star in this galaxy may have one or more planets around it, just like our Sun has. If our galaxy has around a hundred billion stars, then there are at least as many planets!
+
+It gets even crazier: there are hundreds of billion galaxies in the Universe that we can see with our telescopes! If not more. Here is a photo made by the James Webb Space Telescope, the largest telescope in space. Every speck of light is a whole galaxy with hundred billion stars each. Around five to ten thousand galaxies are captured in this photo. And this is just a snapshot of a super tiny region of space.
+
+![Webb's First Deep Field, showing galaxy cluster SMACS 0723 teeming with thousands of distant galaxies and gravitational lensing arcs. Credit: NASA, ESA, CSA, STScI (Public Domain).](Webb's_First_Deep_Field_(adjusted).jpg){#fig-deep-field fig-alt="Deep field view of space captured in infrared by the James Webb Space Telescope, displaying thousands of distant galaxies of varying colors, prominent eight-pointed diffraction spikes from foreground stars, and orange, stretched-out gravitational lens arcs curving around the central cluster SMACS 0723."}
+
+---
+
+### References & Image Credits
+
+* **@fig-milkyway:** *Artist's impression of the structure of the Milky Way based on data from the Gaia telescope*. Credits: ESA/Gaia/DPAC, S. Payne-Wardenaar, L. McCallum et al. (2025). Licensed under [Creative Commons Attribution-ShareAlike 3.0 IGO (CC BY-SA 3.0 IGO)](https://creativecommons.org/licenses/by-sa/3.0/igo/). Source: [European Space Agency / Wikimedia Commons](https://en.wikipedia.org/wiki/Milky_Way#/media/File:Gaia’s_star-formation_map_(slider)_ESA512394_-_slider.jpg).
+
+* **@fig-deep-field:** *Webb's First Deep Field (Galaxy Cluster SMACS 0723)*. Credits: NASA, ESA, CSA, and STScI. Public Domain. Source: [NASA / STScI / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field_(adjusted).jpg).
