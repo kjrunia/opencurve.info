@@ -1,7 +1,7 @@
 ---
 title: "Black holes as a bedtime story"
 description: "Black holes for parents and their children"
-date: "2026-10-03"
+date: "2026-12-25"
 categories: [physics]
 lang: en
 draft: false
