@@ -2,6 +2,7 @@
   {
     "listing": "/physics.html",
     "items": [
+      "/posts/black-holes-as-a-bedtime-story/index.html",
       "/posts/gravity-assist/index.html",
       "/posts/why-is-glass-transparent/index.html",
       "/posts/the-copenhagen-interpretation/index.html",
@@ -53,6 +54,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/gravity-assist/index.html",
       "/posts/why-is-glass-transparent/index.html",
       "/posts/the-copenhagen-interpretation/index.html",
       "/posts/spaces-and-dimensions/index.html",
