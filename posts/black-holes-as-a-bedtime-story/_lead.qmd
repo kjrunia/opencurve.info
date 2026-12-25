@@ -6,7 +6,7 @@
 
 [Black holes for parents and their children]{.featured-desc}
 
-[PUBLISHED &mdash; December 26, 2021]{.featured-date}
+[PUBLISHED &mdash; October 3, 2026]{.featured-date}
 
 ::: {.column-screen}
 [![](/posts/black-holes-as-a-bedtime-story/eso2208-eht-mwh.webp){.nolightbox alt="Radio astronomical image of the supermassive black hole Sagittarius A* (Sgr A*) produced by the Event Horizon Telescope (EHT) Collaboration. The image shows an asymmetric, bright orange-yellow ring of accreting plasma with three brighter emission nodes, circling a dark central region representing the black hole's shadow against deep black space."}](/posts/black-holes-as-a-bedtime-story/)

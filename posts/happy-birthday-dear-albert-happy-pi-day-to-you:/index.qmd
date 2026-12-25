@@ -2,6 +2,7 @@
 title: "Happy birthday mister Einstein, happy Pi Day to you!"
 description: "Celebrating Pi Day, Albert Einstein's birthday, and the surprising appearances of pi in general relativity, number theory, and colliding blocks"
 date: "2019-03-14"
+image: featured_image.webp
 categories: [mathematics]
 lang: en
 aliases:
