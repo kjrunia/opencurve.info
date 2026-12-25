@@ -7,6 +7,7 @@ project:
     - "**/*.m4a"
 
 website:
+  site-url: https://opencurve.info
   description: "A bit of maths and physics for everyone"
   favicon: OpenCurveFavicon.png
   navbar:
