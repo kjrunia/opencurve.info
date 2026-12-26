@@ -33,7 +33,7 @@ format:
 ---
 
 ::: {.lead style="max-width: 820px; margin-bottom: 1.5rem;"}
-Welcome to **OpenCurve** — A bit of maths and physics *for everyone*. This is a collection of conceptual explainers across mathematics and theoretical physics. We do deep dives on classical mechanics, relativity, quantum physics, calculus, deterministic and stochastic dynamics, featuring complete derivations and visual models.
+Welcome to **OpenCurve** — A bit of maths and physics *for everyone*.
 :::
 
 ---
