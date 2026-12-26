@@ -1,18 +1,969 @@
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-  <title>Redirect</title>
-  <script type="text/javascript">
-    var redirects = {"":"../../posts/why-exactly-do-glass-and-liquids-refract-light/index.html"};
-    var hash = window.location.hash.startsWith('#') ? window.location.hash.slice(1) : window.location.hash;
-    var redirect = redirects[hash] || redirects[""] || "/";
-    window.document.title = 'Redirect to  ' +  redirect;
-    if (!redirects[hash]) {
-      redirect = redirect + window.location.hash;
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Hoe de vergelijkingen van Maxwell, randvoorwaarden aan grensvlakken en microscopische elektronenrespons optische lichtbreking verklaren">
+
+<title>Waarom breken glas en vloeistoffen licht, precies?</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../OpenCurveFavicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-da7e86903c5fe4a452363fffe26f908e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
     }
-    redirect = redirect + window.location.search;
-    window.location.replace(redirect);
-  </script>
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
 </head>
-<body>
-</body>
-</html>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo light-content">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Articles</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../mathematics.html"> 
+<span class="menu-text">Mathematics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../physics.html"> 
+<span class="menu-text">Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About / Privacy Policy</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../nl/index.html"> 
+<span class="menu-text"><img src="../../flags/nl.svg" class="nav-flag" alt=""> NL</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul>
+  <li><a href="#een-paar-onjuiste-verklaringen" id="toc-een-paar-onjuiste-verklaringen" class="nav-link active" data-scroll-target="#een-paar-onjuiste-verklaringen">Een paar onjuiste verklaringen</a></li>
+  <li><a href="#waarom-zijn-ze-onjuist" id="toc-waarom-zijn-ze-onjuist" class="nav-link" data-scroll-target="#waarom-zijn-ze-onjuist">Waarom zijn ze onjuist?</a></li>
+  <li><a href="#stap-1.-geen-deeltjes-geen-golven-het-zijn-allemaal-velden" id="toc-stap-1.-geen-deeltjes-geen-golven-het-zijn-allemaal-velden" class="nav-link" data-scroll-target="#stap-1.-geen-deeltjes-geen-golven-het-zijn-allemaal-velden">Stap 1. Geen deeltjes, geen golven: het zijn allemaal velden</a></li>
+  <li><a href="#stap-2.-de-veldvergelijkingen-van-maxwell" id="toc-stap-2.-de-veldvergelijkingen-van-maxwell" class="nav-link" data-scroll-target="#stap-2.-de-veldvergelijkingen-van-maxwell">Stap 2. De veldvergelijkingen van Maxwell</a></li>
+  <li><a href="#stap-3.-teken-de-vectoren" id="toc-stap-3.-teken-de-vectoren" class="nav-link" data-scroll-target="#stap-3.-teken-de-vectoren">Stap 3. Teken de vectoren</a></li>
+  <li><a href="#stap-4.-het-elektrische-veld-binnen-materialen" id="toc-stap-4.-het-elektrische-veld-binnen-materialen" class="nav-link" data-scroll-target="#stap-4.-het-elektrische-veld-binnen-materialen">Stap 4. Het elektrische veld binnen materialen</a></li>
+  <li><a href="#kort-samengevat-waarom-breken-glas-en-vloeistoffen-licht-precies" id="toc-kort-samengevat-waarom-breken-glas-en-vloeistoffen-licht-precies" class="nav-link" data-scroll-target="#kort-samengevat-waarom-breken-glas-en-vloeistoffen-licht-precies">Kort samengevat: waarom breken glas en vloeistoffen licht, precies?</a>
+  <ul class="collapse">
+  <li><a href="#beeldcredits-en-referenties" id="toc-beeldcredits-en-referenties" class="nav-link" data-scroll-target="#beeldcredits-en-referenties">Beeldcredits en referenties</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Waarom breken glas en vloeistoffen licht, precies?</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">natuurkunde</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Hoe de vergelijkingen van Maxwell, randvoorwaarden aan grensvlakken en microscopische elektronenrespons optische lichtbreking verklaren
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Publicatiedatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">30 juni 2019</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="column-screen">
+<p><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/beach-sea-sand-sunset-wine-morning-1363897-pxhere.com.webp" class="nolightbox" alt="Close-up van een cocktailglas met een zwart rietje, een koude drank en chips op een zonnig strandterras tijdens zonsondergang." style="width: 100%;"></p>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div class="author-sidebar">
+<p><a href="../../kj_photo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../../kj_photo.png" class="author-photo img-fluid"></a></p>
+<div class="author-name">
+<p><a href="../../nl/about.html"><strong>KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA</strong></a></p>
+</div>
+<div class="author-bio">
+<p>Heeft een Bachelor of Science (Honours)-graad in de wiskunde en de natuurkunde behaald aan de School of Mathematics and Statistics en de School of Physical Sciences van The Open University in Milton Keynes, Verenigd Koninkrijk. Studeert momenteel voor een MSc in de wiskunde met een sterke oriëntatie op theoretische natuurkunde (toegepaste wiskunde). Is lid van het Institute of Physics (IOP) en associate member van het Institute of Mathematics and its Applications (IMA).</p>
+</div>
+</div>
+</div></div><div class="lead-in">
+<p>De zomer is aangebroken, en je hebt een prachtig uitziende cocktail geserveerd gekregen. Condensdruppels op het glas verraden dat je je kunt zetten aan een broodnodige, bijzonder verfrissende traktatie. Maar net als je de kleurige vloeistof van zalige bevrediging ging opslurpen, vraagt je schokkend intelligente kind waarom het rietje in je drankje gebroken lijkt. En anders wel waarom de kop van deze beer op de verkeerde plek staat. Zeker, het antwoord is lichtbreking, maar waarom breken glas en vloeistoffen licht, precies?</p>
+</div>
+<div id="fig-bear" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Bezoekers die naar een ijsbeer kijken door een glazen wand van een aquarium, waar het ondergedompelde lijf horizontaal losgemaakt en verplaatst lijkt van de kop boven water.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-bear-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/808103800.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figuur&nbsp;1: Een ijsbeer gezien door het transparante ruit van een verblijf in de dierentuin: optische lichtbreking tussen water, glas en lucht verplaatst de kop zichtbaar ten opzichte van het ondergedompelde lijf."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/808103800.jpg" class="img-fluid figure-img" alt="Bezoekers die naar een ijsbeer kijken door een glazen wand van een aquarium, waar het ondergedompelde lijf horizontaal losgemaakt en verplaatst lijkt van de kop boven water."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-bear-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;1: Een ijsbeer gezien door het transparante ruit van een verblijf in de dierentuin: optische lichtbreking tussen water, glas en lucht verplaatst de kop zichtbaar ten opzichte van het ondergedompelde lijf.
+</figcaption>
+</figure>
+</div>
+<p>We geven je het antwoord. Maar voor we beginnen: TL;DR? Liever geen formules zien? Scroll dan door naar de laatste sectie, de korte samenvatting. Nieuwsgieriger? Lees dan vooral verder. Ik beloof: er wordt geen enkele berekening gedaan. En lees je door, dan weet je echte natuurkunde. Schokkend veel meer dan de meesten.</p>
+<section id="een-paar-onjuiste-verklaringen" class="level1">
+<h1>Een paar onjuiste verklaringen</h1>
+<p>Wat zou jij antwoorden? Hier een handjevol slechte voorbeelden die andere mensen (maar jij niet) hun kroost doorgaans vertellen:</p>
+<ol type="1">
+<li>Licht neemt de snelste route. Omdat zijn snelheid per materiaal verschilt, moet het van richting veranderen. Of: licht neemt het pad van de minste actie. Zelfde redenering.</li>
+<li>Wanneer licht het glas en de vloeistof binnengaat, stuitert het heen en weer tussen de moleculen en atomen van het materiaal. Door hun kristallijne of vloeibare rangschikking verandert de algehele richting van het licht. Vandaar: licht breekt.</li>
+<li>Licht bestaat uit deeltjes, zogenaamde fotonen, die door de atomen van het materiaal worden geabsorbeerd, waardoor hun elektronen tijdelijk hun omloopstraal rond de kern vergroten. Het moment dat ze terugvallen op hun oorspronkelijke baan, zenden ze een nieuw foton uit, in een richting die afhangt van en consistent is met het type atoom, oftewel het materiaal. Het algehele resultaat: de deeltjesbundel is van richting veranderd. Vandaar: licht breekt.</li>
+<li>Het principe van Huygens. Licht is een golf. Elk punt op zijn golffront kan de bron zijn van een cirkelvormig golfje. Teken ze, verbind de punten en je ziet het: licht breekt.</li>
+</ol>
+</section>
+<section id="waarom-zijn-ze-onjuist" class="level1">
+<h1>Waarom zijn ze onjuist?</h1>
+<ol type="1">
+<li>Oké, dit is niet onjuist, maar hoewel licht dit doet, verklaart het niet wat er werkelijk gebeurt. Het is een antwoord op een ander soort vraag. Om hier “die persoon” te zijn: wat betreft antwoord-op-de-gestelde-vraag is het uiteindelijk toch onjuist.</li>
+<li>Volgens deze logica zou licht veel meer uitgesmeerd moeten lijken, vanwege de probabilistische aard van het veronderstelde heen-en-weer stuiteren tussen chaotisch bewegende of trillende moleculen en atomen. De specifieke richting van het stotende licht is niet gegarandeerd even consistent als we desondanks in de echte wereld waarnemen. Het resulterende beeld zou een waas moeten zijn. Dat is het niet.</li>
+<li>Ook hier zou licht veel meer uitgesmeerd moeten lijken. De richting van het heruitgezonden foton is niet gegarandeerd de richting die we in de echte wereld waarnemen. Een foton kan in elke willekeurige richting her-uitgezonden worden, ongeacht het type atoom. De frequentie van het foton correleert met de atomaire configuratie, niet met zijn richting. Bovendien zijn “geabsorbeerd worden” en “her-uitgezonden worden” niet goed gedefinieerd. Wat betekent dat zelfs?</li>
+<li>Dit is een verfijnde. Op het eerste gezicht levert hij inderdaad een hoek op voor de uitgaande lichtbundel. Maar het principe van Huygens komt alleen met de waarnemingen overeen als je uit meerdere mogelijkheden kersen plukt. Zie <a href="#fig-huygens" class="quarto-xref">Figuur&nbsp;2</a> voor een korte uitleg.</li>
+</ol>
+<div id="fig-huygens" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram in vier panelen (a tot d) op verouderd papier met golfjes van Huygens die zich voortplanten aan een schuin grensvlak, latend zien hoe meerdere kruisingen van golfjes tot talloze uiteenlopende golffronten kunnen leiden in plaats van één nette bundel.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-huygens-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/Huygens.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figuur&nbsp;2: De golfjesconstructie van Huygens, en waarom het kiezen van één enkel voortplantend golffront een willekeurige geometrische voorkeur vereist boven meerdere kruisingen van golfjes."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/Huygens.jpg" class="img-fluid figure-img" alt="Diagram in vier panelen (a tot d) op verouderd papier met golfjes van Huygens die zich voortplanten aan een schuin grensvlak, latend zien hoe meerdere kruisingen van golfjes tot talloze uiteenlopende golffronten kunnen leiden in plaats van één nette bundel."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-huygens-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;2: De golfjesconstructie van Huygens, en waarom het kiezen van één enkel voortplantend golffront een willekeurige geometrische voorkeur vereist boven meerdere kruisingen van golfjes.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="stap-1.-geen-deeltjes-geen-golven-het-zijn-allemaal-velden" class="level1">
+<h1>Stap 1. Geen deeltjes, geen golven: het zijn allemaal velden</h1>
+<p>Wat laat licht dan breken? We moeten een paar mentale stappen zetten. Hier is de eerste, waaraan je gewoon zult moeten wennen.</p>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>De ruimte in het hele waarneembare universum is gevuld met velden. Velden zijn zelfs een <em>eigenschap</em> van de ruimte. Ruimte zonder velden bestaat niet. Waar ruimte is, komen velden. Punten in de meeste velden hebben niet alleen een waarde, maar ook een richting. Die heten <a href="https://en.wikipedia.org/wiki/Vector_field">vectorvelden</a>. Sommige heten <a href="https://en.wikipedia.org/wiki/Scalar_field">scalairvelden</a>; hun punten hebben geen richting, alleen waarden. Er zijn meer typen velden, zoals <a href="https://en.wikipedia.org/wiki/Tensor_field">tensorvelden</a> en <a href="https://en.wikipedia.org/wiki/Fermionic_field">fermionische velden</a>. Dit is <a href="https://en.wikipedia.org/wiki/Quantum_field_theory">kwantumveldentheorie</a> (QFT), de succesvolste en nauwkeurigste theorie tot op heden.</p>
+</div>
+</div>
+</div>
+<p>De volgende vraag is: over welke concrete velden hebben we het?<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> In 2012 produceerde de Large Hadron Collider bij <a href="https://en.wikipedia.org/wiki/CERN">CERN</a> een excitatie in het Higgsveld.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Die excitatie is wat wij het Higgs-deeltje noemen. Het veld bleek echt te bestaan. François Englert en Peter Higgs kregen twee Nobelprijzen voor het veertig jaar eerder voorstellen van het bestaan van het Higgsveld.</p>
+<p>Er zijn meer velden. Er is een <strong>elektronenveld</strong>. Meestal heeft het veld de waarde nul. Maar wanneer de waarden van een piepklein deel van dat veld op een onderscheidende frequentie oscilleren, noemen we dat een elektron.</p>
+<p>Er is ook een <strong>elektromagnetisch veld</strong>. Een stroom van miljarden lokale oscillaties over een bereik van frequenties noemen we een bundel zichtbaar licht. Het is soms praktisch om erover te praten als deeltjes (<strong>fotonen</strong>) en soms als golven (<strong>elektromagnetische straling</strong>).</p>
+<p>Er is ook een <strong>protonveld</strong> (of fundamenteler: kwark- en gluonvelden). Een redelijk lokale oscillatie is een proton, dat we doorgaans als een deeltje waarnemen.</p>
+<p>Dus: wat is licht, wat zijn elektronen, wat zijn protonen of kwarks? Zijn ze deeltje én golf? Nee, dat is een oude en misleidende vraag.</p>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>“Deeltjes” zijn geen echte deeltjes zoals minuscule kogellagers van zilver. Ze laten zich het beste beschrijven als een wiskundige functie, die wij de golffunctie noemen (aangeduid met het symbool <span class="math inline">\(\Psi\)</span>). Gemeten zijn het redelijk lokale oscillaties of excitaties op specifieke frequenties in velden die alle ruimte doordringen. Soms is het praktisch om ze te modelleren als deeltje of als golf, maar het is nauwkeuriger om ze te behandelen als wiskundige veldtoestanden.</p>
+</div>
+</div>
+</div>
+<div id="fig-fields-0" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Drie gestapelde horizontale rechthoekige vlakken die het protonveld in rood, het elektronenveld in geel en het elektromagnetische veld in groen voorstellen.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fields-0-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-0.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figuur&nbsp;3: Drie velden van de ruimte getekend gestapeld voor de duidelijkheid: het protonveld (boven), het elektronenveld (midden) en het elektromagnetische veld (onder)."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-0.png" class="img-fluid figure-img" alt="Drie gestapelde horizontale rechthoekige vlakken die het protonveld in rood, het elektronenveld in geel en het elektromagnetische veld in groen voorstellen."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fields-0-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;3: Drie velden van de ruimte getekend gestapeld voor de duidelijkheid: het protonveld (boven), het elektronenveld (midden) en het elektromagnetische veld (onder).
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="stap-2.-de-veldvergelijkingen-van-maxwell" class="level1">
+<h1>Stap 2. De veldvergelijkingen van Maxwell</h1>
+<p>James Clerk Maxwell toonde aan dat een elektrisch veld en een magnetisch veld twee aspecten zijn van hetzelfde ruimtevullende elektromagnetische veld, en dat licht een elektromagnetische storing is.</p>
+<div style="width: 40%; float: right; margin: 0 0 1rem 1.5rem;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/James_Clerk_Maxwell.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="James Clerk Maxwell (1831–1879), Schots wiskundig natuurkundige."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/James_Clerk_Maxwell.png" class="img-fluid figure-img" alt="Gegraveerd zwart-wit portret van de Schotse natuurkundige James Clerk Maxwell met volle baard en formele kleding."></a></p>
+<figcaption>James Clerk Maxwell (1831–1879), Schots wiskundig natuurkundige.</figcaption>
+</figure>
+</div>
+</div>
+<p>Hij formuleerde vier fundamentele differentiaalvergelijkingen. We bekijken er twee:</p>
+<p><span class="math display">\[\mathbf{\nabla} \cdot \mathbf{E} = \frac{\rho}{\varepsilon_0},\]</span></p>
+<p><span class="math display">\[\mathbf{\nabla} \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}.\]</span></p>
+<p>De eerste vergelijking (de wet van Gauss) toont hoe het elektrische veld <span class="math inline">\(\mathbf{E}\)</span> wordt beïnvloed door een ladingdichtheid <span class="math inline">\(\rho\)</span>. De parameter <span class="math inline">\(\varepsilon_0\)</span> staat voor de permittiviteit van de lege ruimte. Binnen materie verandert deze waarde in:</p>
+<p><span class="math display">\[\varepsilon_\text{air} \quad \text{en} \quad \varepsilon_\text{mat}.\]</span></p>
+<p>Deze twee permittiviteitswaarden spelen een doorslaggevende rol in waarom licht breekt aan een grensvlak.</p>
+<div id="fig-fields-a" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram van drie gestapelde veldvlakken met lokale excitaties in de proton- en elektronvelden die geïnduceerde verstoringen veroorzaken in het groene elektromagnetische veld eronder.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fields-a-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-a.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figuur&nbsp;4: Protonen en elektronen, die atomen vormen, beïnvloeden het omringende elektromagnetische veld."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-a.jpg" class="img-fluid figure-img" alt="Diagram van drie gestapelde veldvlakken met lokale excitaties in de proton- en elektronvelden die geïnduceerde verstoringen veroorzaken in het groene elektromagnetische veld eronder."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fields-a-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;4: Protonen en elektronen, die atomen vormen, beïnvloeden het omringende elektromagnetische veld.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="stap-3.-teken-de-vectoren" class="level1">
+<h1>Stap 3. Teken de vectoren</h1>
+<p>Kijk naar <a href="#fig-model-01" class="quarto-xref">Figuur&nbsp;5</a>. De oranje vector geeft de richting van licht binnen een materiaal aan. Maxwell demonstreerde dat licht een elektrische veldoscillatie <span class="math inline">\(\mathbf{E}_\text{mat}\)</span> heeft die loodrecht op zijn voortplantingsrichting staat (groene pijl).</p>
+<div id="fig-model-01" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Technische illustratie met een oranje gestippelde lichtstraal die door een lichtblauw materiaal naar een grensvlak met lucht reist, met een loodrechte groene elektrische veldvector.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-model-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model01.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figuur&nbsp;5: Licht binnen het materiaal nadert het grensvlak onder een hoek, met zijn elektrische veldvector loodrecht op zijn voortplantingsvector."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model01.png" class="img-fluid figure-img" alt="Technische illustratie met een oranje gestippelde lichtstraal die door een lichtblauw materiaal naar een grensvlak met lucht reist, met een loodrechte groene elektrische veldvector."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-model-01-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;5: Licht binnen het materiaal nadert het grensvlak onder een hoek, met zijn elektrische veldvector loodrecht op zijn voortplantingsvector.
+</figcaption>
+</figure>
+</div>
+<p>De elektrische veldvector heeft twee fundamentele componenten: een component parallel aan het oppervlak (<span class="math inline">\(\mathbf{E}_\parallel\)</span>) en een component loodrecht op het oppervlak (<span class="math inline">\(\mathbf{E}_\perp\)</span>), zoals getoond in <a href="#fig-model-02" class="quarto-xref">Figuur&nbsp;6</a>.</p>
+<div id="fig-model-02" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Vectordiagram dat de groene elektrische veldvector ontbindt in een blauwe horizontale vector parallel aan het oppervlak en een rode verticale vector loodrecht op het oppervlak.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-model-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model02.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figuur&nbsp;6: De elektrische veldvector ontbonden in componenten parallel (\mathbf{E}_{\text{mat}\parallel}) en loodrecht (\mathbf{E}_{\text{mat}\perp}) aan het grensvlak."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model02.png" class="img-fluid figure-img" alt="Vectordiagram dat de groene elektrische veldvector ontbindt in een blauwe horizontale vector parallel aan het oppervlak en een rode verticale vector loodrecht op het oppervlak."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-model-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;6: De elektrische veldvector ontbonden in componenten parallel (<span class="math inline">\(\mathbf{E}_{\text{mat}\parallel}\)</span>) en loodrecht (<span class="math inline">\(\mathbf{E}_{\text{mat}\perp}\)</span>) aan het grensvlak.
+</figcaption>
+</figure>
+</div>
+<p>Aan het grensvlak tussen het materiaal en lucht vereisen elektromagnetische randvoorwaarden dat:</p>
+<p><span class="math display">\[\mathbf{E}_{\text{mat}\parallel} = \mathbf{E}_{\text{air}\parallel},\]</span></p>
+<p><span class="math display">\[\varepsilon_\text{mat} \mathbf{E}_{\text{mat}\perp} = \varepsilon_\text{air} \mathbf{E}_{\text{air}\perp}.\]</span></p>
+<p>Omdat de optische permittiviteit van dichte materie groter is dan die van lucht:</p>
+<p><span class="math display">\[\varepsilon_\text{mat} &gt; \varepsilon_\text{air}.\]</span></p>
+<div style="width: 45%; float: right; margin: 0 0 1rem 1.5rem;">
+<p><a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Equation.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Equation.png" class="img-fluid" alt="Vergelijkingsopstelling die demonstreert dat, omdat epsilon-mat groter is dan epsilon-air, E-air-loodrecht evenredig groter moet zijn dan E-mat-loodrecht."></a></p>
+</div>
+<p>Dat schrijft direct voor dat de loodrechte vectorcomponent in lucht groter moet zijn dan in het materiaal:</p>
+<p><span class="math display">\[\mathbf{E}_{\text{air}\perp} &gt; \mathbf{E}_{\text{mat}\perp}.\]</span></p>
+<p>Deze verandering in de normaalcomponent verandert de totale resulterende elektrische veldvector in lucht, zoals geïllustreerd in <a href="#fig-model-03" class="quarto-xref">Figuur&nbsp;7</a>.</p>
+<div id="fig-model-03" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram waarin de verticale rode component in lucht uitdijt, resulterend in een steilere en langere groene elektrische veldvector E-air, vergeleken met de lichtere E-mat-vector.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-model-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model03.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10" title="Figuur&nbsp;7: Omdat \varepsilon_\text{mat} > \varepsilon_\text{air}, zet de loodrechte component van het elektrische veld in lucht uit om continuïteit aan het grensvlak te garanderen, waarmee de resulterende veldvector \mathbf{E}_\text{air} kantelt."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model03.png" class="img-fluid figure-img" alt="Diagram waarin de verticale rode component in lucht uitdijt, resulterend in een steilere en langere groene elektrische veldvector E-air, vergeleken met de lichtere E-mat-vector."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-model-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;7: Omdat <span class="math inline">\(\varepsilon_\text{mat} &gt; \varepsilon_\text{air}\)</span>, zet de loodrechte component van het elektrische veld in lucht uit om continuïteit aan het grensvlak te garanderen, waarmee de resulterende veldvector <span class="math inline">\(\mathbf{E}_\text{air}\)</span> kantelt.
+</figcaption>
+</figure>
+</div>
+<p>Omdat licht loodrecht op zijn elektrische veldvector moet voortplanten, onthult het construeren van de straal loodrecht op het nieuwe elektrische veld in lucht de gebroken transmissiehoek (<a href="#fig-model-04" class="quarto-xref">Figuur&nbsp;8</a>).</p>
+<div id="fig-model-04" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Straaldiagram met de nieuwe doorgelaten oranje gestippelde lichtstraal die de lucht in komt onder een zichtbaar gewijzigde, gebogen hoek die loodrecht staat op de nieuwe groene E-air-vector.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-model-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model04.png" class="lightbox" data-gallery="quarto-lightbox-gallery-11" title="Figuur&nbsp;8: De doorgelaten lichtstraal in lucht buigt af van de normaal, precies zoals de maxwelliaanse continuïteit aan het grensvlak bepaalt."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model04.png" class="img-fluid figure-img" alt="Straaldiagram met de nieuwe doorgelaten oranje gestippelde lichtstraal die de lucht in komt onder een zichtbaar gewijzigde, gebogen hoek die loodrecht staat op de nieuwe groene E-air-vector."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-model-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;8: De doorgelaten lichtstraal in lucht buigt af van de normaal, precies zoals de maxwelliaanse continuïteit aan het grensvlak bepaalt.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="stap-4.-het-elektrische-veld-binnen-materialen" class="level1">
+<h1>Stap 4. Het elektrische veld binnen materialen</h1>
+<p>Wat veroorzaakt dat de permittiviteit <span class="math inline">\(\varepsilon_\text{mat}\)</span> tussen materialen verschilt?</p>
+<p>Wanneer een elektromagnetische golf door een medium gaat, drijft zijn elektrische veld oscillaties aan in de elektronenwolken van de atomen waaruit het bestaat (<a href="#fig-fields-b" class="quarto-xref">Figuur&nbsp;9</a>). Die oscillerende elektronen genereren hun eigen secundaire elektrische velden, die zich superponeren op de oorspronkelijke golf. Het macroscopische gevolg van deze microscopische interactie is een gewijzigde netto-permittiviteit <span class="math inline">\(\varepsilon_\text{mat}\)</span>.</p>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>Licht verandert de elektromagnetische configuratie van het medium, en die veranderde configuratie schrijft op haar beurt de baan en fasesnelheid van het licht voor.</p>
+</div>
+</div>
+</div>
+<div id="fig-fields-b" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Drie gestapelde veldvlakken met inkomende groene foton-golfvectoren eronder die polarisatierimpels induceren over de elektron- en elektromagnetische velden.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fields-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-b.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-12" title="Figuur&nbsp;9: Licht dat een materiaal doorkruist polariseert het elektronenveld, waarmee de lokale elektromagnetische omgeving verandert."><img src="../../posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-b.jpg" class="img-fluid figure-img" alt="Drie gestapelde veldvlakken met inkomende groene foton-golfvectoren eronder die polarisatierimpels induceren over de elektron- en elektromagnetische velden."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fields-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;9: Licht dat een materiaal doorkruist polariseert het elektronenveld, waarmee de lokale elektromagnetische omgeving verandert.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="kort-samengevat-waarom-breken-glas-en-vloeistoffen-licht-precies" class="level1">
+<h1>Kort samengevat: waarom breken glas en vloeistoffen licht, precies?</h1>
+<p>De ruimte bevat een alomtegenwoordig elektromagnetisch veld. We splitsen dit veld wiskundig in een elektrisch en een magnetisch deelveld.</p>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>Elektronen in glas en vloeistoffen worden aangedreven door het elektrische veld van inkomend licht. De bewegende elektronen induceren op hun beurt hun eigen, tegenwerkende elektrische velden. Aan het grensvlak met lucht vereisen elektromagnetische randvoorwaarden dat het parallelle elektrische veld continu blijft, terwijl de loodrechte component schaalt met de permittiviteit. Omdat materie een hogere permittiviteit heeft dan lucht, verandert de loodrechte component, waarmee het netto elektrische veld kantelt. Omdat licht loodrecht op zijn elektrische veld voortplant, buigt de bundel.</p>
+</div>
+</div>
+</div>
+<p>Of, in gewone taal: licht duwt via het elektrische veld op elektronen; de elektronen duwen terug; en de lichtbundel past zijn baan dienovereenkomstig aan.</p>
+<hr>
+<section id="beeldcredits-en-referenties" class="level3">
+<h3 class="anchored" data-anchor-id="beeldcredits-en-referenties">Beeldcredits en referenties</h3>
+<ul>
+<li><em>Afbeelding bovenaan: cocktails en snacks op een strandterras bij zonsondergang via PxHere (CC0 Public Domain).</em></li>
+<li><em>Foto van de ijsbeer bij het verblijf in de dierentuin via het OpenCurve-archief.</em></li>
+<li><em>Portret van James Clerk Maxwell, gegraveerd door G. J. Stodart (1890), publiek domein.</em></li>
+<li><em>Veldmodeldiagrammen en vectorillustraties van grensvlakken door KJ Runia.</em></li>
+</ul>
+
+
+</section>
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Voetnoten</h2>
+
+<ol>
+<li id="fn1"><p>Het Higgsveld is een scalair veld: zijn punten hebben een grootte maar geen richting.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Het Higgs-boson zelf vervalt extreem snel in andere deeltjes, die door instrumentatie gedetecteerd worden.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/opencurve\.info");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>
+(() => {
+  // Taalwisselaar in de navbar. Op NL-pagina's wordt de "NL"-link
+  // een "EN"-link naar de Engelse tegenhanger; op EN-pagina's wijst
+  // de "NL"-link naar de Nederlandse tegenhanger. Dekoppeling loopt
+  // via slug-map.json; zonder entry valt de link terug op de
+  // homepage van de andere taal.
+  const link = Array.from(document.querySelectorAll('a.nav-link'))
+    .find(a => ['NL', 'EN'].includes(a.querySelector('.menu-text')?.textContent.trim()));
+  if (!link) return;
+  const span = link.querySelector('.menu-text');
+  const norm = p => {
+    let q = p.replace(/\/index\.html$/, '/');
+    if (!q.endsWith('/')) q += '/';
+    return q;
+  };
+  const key = norm(window.location.pathname);
+  const isNL = key === '/nl/' || key.startsWith('/nl/');
+  // Navbar vertalen op NL-pagina's: labels én bestemmingen.
+  if (isNL) {
+    const NL_NAV = {
+      'Articles': ['Artikelen', '/nl/'],
+      'Mathematics': ['Wiskunde', '/nl/wiskunde.html'],
+      'Physics': ['Natuurkunde', '/nl/natuurkunde.html'],
+      'About / Privacy Policy': ['Over mij / privacyverklaring', '/nl/about.html'],
+    };
+    document.querySelectorAll('a.nav-link').forEach(a => {
+      const s = a.querySelector('.menu-text');
+      const t = s && s.textContent.trim();
+      if (t && NL_NAV[t]) {
+        s.textContent = NL_NAV[t][0];
+        a.setAttribute('href', NL_NAV[t][1]);
+      }
+    });
+  }
+  fetch('/slug-map.json')
+    .then(r => r.ok ? r.json() : {})
+    .catch(() => ({}))
+    .then(map => {
+      const target = map[key];
+      // Een .html-URL mag geen trailing slash hebben (dat is een
+      // bestand, geen map); strip die zodat een foute map-entry de
+      // navbar niet breekt.
+      const cleanTarget = target ? target.replace(/\.html\/$/, '.html') : target;
+      if (isNL) {
+        span.innerHTML = '<img src="/flags/gb.svg" class="nav-flag" alt=""> EN';
+        link.setAttribute('href', cleanTarget || '/index.html');
+      } else {
+        link.setAttribute('href', cleanTarget || '/nl/');
+      }
+      // hreflang: koppel de taalversies van deze pagina in de
+      // <head> (self, tegenhanger, x-default) voor SEO.
+      const selfPath = window.location.pathname;
+      const canon = p => p.replace(/\.html\/$/, '.html');
+      const abs = p => 'https://opencurve.info' + canon(p);
+      const mk = (lang, href) => {
+        const l = document.createElement('link');
+        l.rel = 'alternate';
+        l.hreflang = lang;
+        l.href = href;
+        document.head.appendChild(l);
+      };
+      mk(isNL ? 'nl' : 'en', abs(selfPath));
+      if (target) {
+        mk(isNL ? 'en' : 'nl', abs(target));
+        if (!isNL) mk('x-default', abs(target));
+      }
+    });
+})();
+</script>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

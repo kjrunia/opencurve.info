@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Waarom het klassieke planetair model van het atoom fout is, en wat de kwantummechanica ons werkelijk vertelt">
+
+<title>Dit is geen atoom</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../OpenCurveFavicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-da7e86903c5fe4a452363fffe26f908e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo light-content">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Articles</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../mathematics.html"> 
+<span class="menu-text">Mathematics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../physics.html"> 
+<span class="menu-text">Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About / Privacy Policy</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../nl/index.html"> 
+<span class="menu-text"><img src="../../flags/nl.svg" class="nav-flag" alt=""> NL</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul>
+  <li><a href="#oude-ideeën" id="toc-oude-ideeën" class="nav-link active" data-scroll-target="#oude-ideeën">Oude ideeën</a></li>
+  <li><a href="#klassieke-mechanica-versus-kwantummechanica" id="toc-klassieke-mechanica-versus-kwantummechanica" class="nav-link" data-scroll-target="#klassieke-mechanica-versus-kwantummechanica">Klassieke mechanica versus kwantummechanica</a></li>
+  <li><a href="#golffuncties" id="toc-golffuncties" class="nav-link" data-scroll-target="#golffuncties">Golffuncties</a></li>
+  <li><a href="#beeld-van-een-atoom" id="toc-beeld-van-een-atoom" class="nav-link" data-scroll-target="#beeld-van-een-atoom">Beeld van een atoom</a></li>
+  <li><a href="#tenzij-we-kijken" id="toc-tenzij-we-kijken" class="nav-link" data-scroll-target="#tenzij-we-kijken">Tenzij we kijken</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Dit is geen atoom</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">natuurkunde</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Waarom het klassieke planetair model van het atoom fout is, en wat de kwantummechanica ons werkelijk vertelt
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Publicatiedatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">20 februari 2020</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="column-screen">
+<p><img src="../../posts/this-is-not-an-atom/ceci-n’est-pas-un-atome-e1588445176858.jpeg.webp" class="nolightbox" alt="Klassieke illustratie van een planetair Bohr-atoommodel met rode en blauwe bollen als de kern en een draaiende elektronenbanen, vergezeld van het cursieve schrift 'Ceci n'est pas un atome' op een perkamentachtergrond." style="width: 100%;"></p>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div class="author-sidebar">
+<p><a href="../../kj_photo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../../kj_photo.png" class="author-photo img-fluid"></a></p>
+<div class="author-name">
+<p><a href="../../nl/about.html"><strong>KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA</strong></a></p>
+</div>
+<div class="author-bio">
+<p>Heeft een Bachelor of Science (Honours)-graad in de wiskunde en de natuurkunde behaald aan de School of Mathematics and Statistics en de School of Physical Sciences van The Open University in Milton Keynes, Verenigd Koninkrijk. Studeert momenteel voor een MSc in de wiskunde met een sterke oriëntatie op theoretische natuurkunde (toegepaste wiskunde). Is lid van het Institute of Physics (IOP) en associate member van het Institute of Mathematics and its Applications (IMA).</p>
+</div>
+</div>
+</div></div><div class="lead-in">
+<p>Tegenwoordig weten veel mensen dat alles om ons heen, de stoel waarop we zitten, het scherm waar we naar kijken, een samenstelling is van allerlei verschillende moleculen en dat die op hun beurt zijn opgebouwd uit allerlei verschillende atomen. Inderdaad: al in de oudheid hypostuleerden Griekse filosofen zoals Democritus dat materie bestaat uit piepkleine, fysiek ondeelbare entiteiten, die ze vervolgens <a href="https://en.wiktionary.org/wiki/atom#Etymology">atomen</a> noemden.</p>
+</div>
+<p>Maar we weten ook dat de Grieken niet geheel correct waren: het atoom zelf is samengesteld uit elektronen, protonen en neutronen. We weten ook dat de laatste twee zijn opgebouwd uit nog kleinere dingen: quarks en gluonen.</p>
+<p>Wat echter weinig mensen weten, is dat dit klassieke beeld:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/this-is-not-an-atom/GIF-not-an-atom.gif.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Een verouderd beeld van een atoom. Verscheidene piepkleine bolletjes vliegen in vaste banen rond."><img src="../../posts/this-is-not-an-atom/GIF-not-an-atom.gif.webp" class="img-fluid figure-img" alt="Een verouderd beeld van een atoom. Verscheidene piepkleine bolletjes vliegen in vaste banen rond."></a></p>
+<figcaption>Een verouderd beeld van een atoom. Verscheidene piepkleine bolletjes vliegen in vaste banen rond.</figcaption>
+</figure>
+</div>
+<p>absoluut <em>niet</em> is wat een atoom is!</p>
+<section id="oude-ideeën" class="level1">
+<h1>Oude ideeën</h1>
+<p>Hing je rond op de verkeerde straathoeken, dan kan je verteld zijn dat elektronen rond de kern zoeven als piepkleine planeten rond de Zon of piepkleine manen rond een planeet. Is dat het geval, dan is er tegen je gelogen.</p>
+<p>Hing je rond op weer andere onfrisse straathoeken, dan kan je verteld zijn dat kwantummechanica iets magisch, spiritueels is, en de deuropening naar een dieper begrip van liefde, bewustzijn en healing. Zelfs telepathie. Wederom: er is tegen je gelogen.</p>
+<p>Toegegeven, van de beroemde natuurkundige Richard Feynman wordt vaak het citaat gegeven dat niemand kwantummechanica begrijpt. In een specifieke zin is dat waar. Deeltjes gedragen zich niet als alledaagse objecten en dat is een vreemd feit. Bovendien vertellen de wiskundige beschrijvingen van deeltjes ons wat ze <em>doen</em>, maar niet wat ze <em>zijn</em>. We kennen alle vergelijkingen, maar we weten niet wat ze betekenen, in tegenstelling tot het kennen van de betekenis van de woorden ‘microscopisch piepklein bolletje’.</p>
+<p>Dat betekent echter niet dat we geen moeite zouden moeten doen om deeltjes voorspelbaar, nuttig en minder mysterieus en esoterisch te maken. Het betekent niet dat we de kracht van een goede theorie van kwantumgedrag niet kunnen benutten.</p>
+<p>Sterker nog: precies dat doen we al met aanzienlijk succes sinds de kwantummechanica in de jaren 1920 gestalte kreeg. Vandaar het bestaan van je mobiele telefoon, computers, camera’s en de zelfscan bij de supermarkt.</p>
+<p>Dus, laten we het vet eraf snijden en ter zake komen.</p>
+</section>
+<section id="klassieke-mechanica-versus-kwantummechanica" class="level1">
+<h1>Klassieke mechanica versus kwantummechanica</h1>
+<p>Op de middelbare school kregen we Newtoniaanse mechanica. We werden verteld dat de wereld geregeerd wordt door de wetten van Newton, waarvan de machtigste de tweede is: kracht is massa keer versnelling,</p>
+<p><span class="math display">\[F = ma.\]</span></p>
+<p>We leerden dat wanneer een object beweegt, het beweegt volgens de tweede wet van Newton. De schoonheid van zijn mechanica was dat natuurkundigen en ingenieurs nu de toekomst (en het verleden) konden voorspellen van, laten we zeggen, een blok over een helling, op basis van slechts een paar bekende beginvoorwaarden.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/this-is-not-an-atom/inclined-plane-analysis.png.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Hellingsvlak-problemen zijn het vast onderdeel van de natuurkundeles in de bovenbouw"><img src="../../posts/this-is-not-an-atom/inclined-plane-analysis.png.webp" class="img-fluid figure-img" alt="Hellingsvlak-problemen zijn het vast onderdeel van de natuurkundeles in de bovenbouw"></a></p>
+<figcaption>Hellingsvlak-problemen zijn het vast onderdeel van de natuurkundeles in de bovenbouw</figcaption>
+</figure>
+</div>
+<p>Algemener, en in natuurkundejargon: de Newtoniaanse mechanica is in staat de <em>toestand van een systeem</em> in de tijd te beschrijven met wiskundig oneindige precisie, op basis van een voldoende verzameling beginvoorwaarden. We noemen dit een deterministische theorie, omdat het mogelijk is het verleden en de toekomst van de toestand van een systeem te bepalen. Dankzij deze eigenschap konden zelfs ruimtevaartuigen zoals de Apollo Lunar Module en de Marsrover Curiosity succesvol op hun buitenaardse bestemmingen aankomen.</p>
+<p>In de kwantummechanica bestuderen we het gedrag van subatomair spul, zoals elektronen en quarks. Na vele wendingen door de geschiedenis bleek dat we het verleden en de toekomst van, zeg, een elektron niet daadwerkelijk kunnen bepalen, niet zoals we dat konden voor blokken en ballen in de Newtoniaanse mechanica. Waarom niet? Omdat het simpelweg geen piepklein blok of bolletje is. Het is in die zin niet eens een deeltje (aangenomen dat een deeltje is als een piepklein bolletje)! Het is een <em>golffunctie</em>, een wiskundige uitdrukking die alle mogelijke toestanden van een ‘deeltje’ beschrijft. Een heel ander beest.</p>
+<p><em>Mogelijke</em> toestanden? Ja, in de kwantummechanica zijn de dingen niet zo deterministisch. Het blijkt dat bijvoorbeeld de tweede wet van Newton niet geldt om de toestand van een elektron te beschrijven. Het is fundamenteel onmogelijk te voorspellen of terug te berekenen waar een elektron op een willekeurig tijdstip zal zijn. Of hoe hard hij beweegt op een bepaald moment. Het beste wat we kunnen doen is de <em>kans</em> berekenen dat hij hier of daar is, of met deze of die snelheid zoeft. Met andere woorden: de toestand van een elektron kan alleen in termen van kansen worden beschreven.</p>
+<p>Het blijkt ook dat de kansen van deze verzameling mogelijke toestanden in de tijd kunnen veranderen. Gelukkig is er, net als in de Newtoniaanse mechanica, een vergelijking voor. In de kwantummechanica heet het analoog van de tweede wet van Newton de vergelijking van Schrödinger. Ze vertelt je hoe een golffunctie, oftewel de verzameling van alle mogelijke toestanden van een deeltje, in de tijd verandert. In zijn meest compacte vorm<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> gaat ze zo:</p>
+<p><span class="math display">\[i\hbar \dfrac{\partial}{\partial t}\Psi = \hat{H}\Psi.\]</span></p>
+<p>Je hoeft de symbolen niet te begrijpen, maar hier zie je dat er ook in de kwantummechanica een prachtige vergelijking in het centrum staat, en dit is die<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>. Ze vertelt je de evolutie van <span class="math inline">\(\Psi\)</span>, het symbool voor de golffunctie.</p>
+<p>Deterministische theorieën, zoals de Newtoniaanse mechanica, worden ‘klassiek’ genoemd, in tegenstelling tot de kwantummechanica, die over waarschijnlijkheids-golffuncties gaat<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>.</p>
+</section>
+<section id="golffuncties" class="level1">
+<h1>Golffuncties</h1>
+<p>Zoals we in de vorige sectie leerden, is een deeltje geen deeltje. Toegegeven, we spreken nog steeds van een ‘deeltje’, maar dat is bij gebrek aan een betere term. Het is een artefact van de beperkte kennis van de mens over het heelal in die tijd. Het idee van een deeltje paste simpelweg tussen de dingen die we al kenden. We kunnen ons een klein bolletje voorstellen omdat we zijn opgegroeid met kleine bolletjes. Of knikkers, of wat dan ook. Toegegeven: soms lijken deeltjes wél op deeltjes, wat we in de laatste sectie bespreken.</p>
+<p>Niettemin bewezen experimenten uit het begin van de twintigste eeuw dat piepkleine bolletjes beslist het verkeerde idee waren. Daarom zijn onze beste beschrijvingen van ‘deeltjes’ tegenwoordig inderdaad golffuncties, wiskundige uitdrukkingen. De fundamentele vraag is of de golffunctie het deeltje ís of slechts een wiskundige weergave ervan. Deze vraag is nog niet beantwoord; echter, de persoonlijke mening van de auteur van deze post is dat het na ongeveer een eeuw hoogst succesvolle kwantummechanica misschien tijd wordt om de golffunctie te gaan zien als dát wat een ‘deeltje’ is.</p>
+<p>Zomaar even om het verschil tussen een deeltje en een golf te illustreren, kijk naar dit puntachtige deeltje. De horizontale as is de <span class="math inline">\(x\)</span>-coördinaat in de ruimte en de verticale as de <span class="math inline">\(y\)</span>-coördinaat in de ruimte.</p>
+<div style="width: 60%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/this-is-not-an-atom/IMG_0642.jpg.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Puntachtig deeltje geplot op een cartesisch raster"><img src="../../posts/this-is-not-an-atom/IMG_0642.jpg.webp" class="img-fluid figure-img" alt="Puntachtig deeltje geplot op een cartesisch raster"></a></p>
+<figcaption>Puntachtig deeltje geplot op een cartesisch raster</figcaption>
+</figure>
+</div>
+</div>
+<p>Zeg me nu: waar in de ruimte bevindt het deeltje zich? Je had het antwoord vermoedelijk meteen. Het is op coördinaat <span class="math inline">\((2, 3)\)</span>. Goed.</p>
+<p>Kijk nu naar deze (tweedimensionale) golf.</p>
+<div style="width: 65%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/this-is-not-an-atom/IMG_0643.jpg.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Tweedimensionaal golfpatroon over een ruimtelijk oppervlak"><img src="../../posts/this-is-not-an-atom/IMG_0643.jpg.webp" class="img-fluid figure-img" alt="Tweedimensionaal golfpatroon over een ruimtelijk oppervlak"></a></p>
+<figcaption>Tweedimensionaal golfpatroon over een ruimtelijk oppervlak</figcaption>
+</figure>
+</div>
+</div>
+<p>Dus, zeg me: waar in de ruimte bevindt de golf zich? Wellicht vind je het lastiger de golf aan één specifieke verzameling coördinaten te koppelen. Dat komt omdat hij op meerdere plekken tegelijk is. Hij heeft geen specifieke positie. In natuurkundetaal heet dit een superpositie.</p>
+<p>Dit geldt ook voor een elektron (of elk ander ‘deeltje’). Het is in een superpositie, en niet alleen wat zijn positie betreft: het is óok in een superpositie wat zijn energie, momentum en een paar andere eigenschappen betreft. Met andere woorden: het is overal tegelijk op meerdere energieniveaus tegelijk, zoevend op allerlei snelheden tegelijk.</p>
+<p>Merk echter op dat de golffunctie absoluut niet hetzelfde is als een simpele sinusgolf in de gewone ruimte, die hier slechts werd getoond omwille van de duidelijkheid<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>.</p>
+<p>Misschien kun je nu waarderen hoe revolutionair de kwantummechanica werkelijk is vergeleken met de eenvoudige mechanica van de blokken en piepkleine bolletjes van het alledaagse leven.</p>
+</section>
+<section id="beeld-van-een-atoom" class="level1">
+<h1>Beeld van een atoom</h1>
+<p>We zijn dus aangekomen bij het correcte beeld van een atoom. We leerden al dat een elektron geen puntachtig deeltje is; het is een golffunctie. Hoe zien golffuncties er dan uit? Nou, ze zijn wolkachtig maar geen wolken, uitgesmeerd door de ruimte, maar zowel zonder grootte als zonder locatie. Ze hebben geen specifieke positie, geen specifiek momentum, geen specifieke energiewaarde. Ze bevinden zich in een superpositie van al deze mogelijke toestanden. De kansen van deze toestanden kunnen in de tijd oscilleren, zoals de vergelijking van Schrödinger voorschrijft.</p>
+<p>Dat helpt niet zoveel, of wel?</p>
+<p>Nou, wees niet bevreesd. Dillon Berger, promovendus Theoretische Deeltjesfysica aan UC Irvine, maakte een prachtige animatie van een doorsnede van een waterstofatoom met behulp van de vergelijking van Schrödinger. De contourlijnen stellen de golffunctie van het elektron voor. De kleuren geven de kans aan dat het elektron zich in die specifieke toestand bevindt. Let op: er is maar één elektron in een waterstofatoom. Dus ja: het is vrijwel overal tegelijk, terwijl het óok in de tijd oscilleert. (In deze animatie is de tijd met een biljoen maal vertraagd. De kern, een proton, is te klein, dus die is onzichtbaar.)</p>
+<div style="max-width: 550px; margin: 1.5rem auto;">
+<blockquote class="twitter-tweet blockquote">
+<a href="https://twitter.com/inertialobservr/status/1225944506412879873"></a>
+</blockquote>
+<script async="" src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</div>
+<p>Die hele analogie van piepkleine bolletjes of planeten die rond de kern wentelen? Spoel het je systeem door. Voorgoed.</p>
+</section>
+<section id="tenzij-we-kijken" class="level1">
+<h1>Tenzij we kijken</h1>
+<p>Nu even, zou je kunnen zeggen. Waarom spreken professionele natuurkundigen dan nog steeds over deeltjes? En wat bedoelde je daarnet, toen je zei dat ze geen grootte hebben? Hoe verklaar je dan het feit dat in de wetenschappelijke tabellen die we op de middelbare school zagen, werkelijke, fysische grootten van deeltjes staan vermeld? En hoe verklaar je dit klassieke beeld van de uitslag van een nevelvat die het bestaan van een subatomair deeltje demonstreert? Dat spoor lijkt zeker gemaakt door een puntachtig deeltje en helemaal niet door een golf.</p>
+<div style="width: 75%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/this-is-not-an-atom/608px-PositronDiscovery.jpg.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Bron: Anderson, Carl D. (1933). “The Positive Electron”. Physical Review 43 (6): 491–494"><img src="../../posts/this-is-not-an-atom/608px-PositronDiscovery.jpg.webp" class="img-fluid figure-img" alt="Bron: Anderson, Carl D. (1933). “The Positive Electron”. Physical Review 43 (6): 491–494"></a></p>
+<figcaption>Bron: Anderson, Carl D. (1933). “The Positive Electron”. <em>Physical Review</em> <strong>43</strong> (6): 491–494</figcaption>
+</figure>
+</div>
+</div>
+<p>Je staat er volkomen recht op het hele golffunctieverhaal te betwijfelen in het licht van deze empirische bevindingen. Je bent daarmee ook aangekomen bij een mysterie dat in het hart van de kwantummechanica ligt, een Nobelprijs waard, en dat uiteraard een naam heeft: <em>het meetprobleem</em>.</p>
+<p>Het blijkt dat deeltjes inderdaad golffuncties zijn, <em>maar alleen als we niet kijken.</em> Zodra we metingen doen, bijvoorbeeld om hun positie te bepalen, vinden we ze niet op alle plekken tegelijk, zoals een golf. In plaats daarvan vinden we ze op één specifieke locatie, precies zoals we van een écht deeltje zouden verwachten!</p>
+<p>Dit is wat het beroemde dubbelspleetexperiment aantoonde. In <a href="../../nl/het-dubbelspleetexperiment/">een andere post</a> bespraken we dit.</p>
+<p>Daarom heb je tot op heden misschien gehoord van de ‘golf-deeltjesdualiteit’ van de subatomaire wereld. De golffunctie is de meest volledige beschrijving van een deeltje. Zodra we metingen doen, zien we slechts een plakje van zijn oorspronkelijke golffunctie, een louter scherf van de verzameling van alle mogelijke toestanden.</p>
+<p>Daarom toont Dillon Bergers animatie een waterstofatoom dat volledig met rust wordt gelaten. Dit is zijn fundamentele staat van zijn: zijn elektron is een golffunctie in superpositie, oscillerend in de tijd volgens de vergelijking van Schrödinger. En zodra het met zijn omgeving interactieert, zal slechts een metaforische snee van zijn volledige bestaan verschijnen (een snee die overeenkomt met de vermomming van een écht deeltje).</p>
+<p>Hoe dit gebeurt, of er werkelijk gebeurt wanneer we metingen doen, is nog steeds in debat. We zullen zeker dieper ingaan op een verscheidenheid aan opvattingen over hoe dit verschijnsel aan te pakken in een andere post. Verwacht binnenkort een post over de Kopenhaagse interpretatie van de kwantummechanica, de Many-Worlds-interpretatie, en anderen.</p>
+<p>Nu heb je in ieder geval een beter mentaal beeld van een atoom. Waarschijnlijk.</p>
+
+
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Voetnoten</h2>
+
+<ol>
+<li id="fn1"><p>Hoewel er, technisch gesproken, met Newtons notatie in plaats van die van Leibniz een nog compactere vorm is: <span class="math inline">\(i \hbar \dot{\Psi} = \hat{H} \Psi.\)</span><a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Er zijn uiteraard andere manieren om de tijdevolutie van de golffunctie te berekenen, zoals in Heisenbergs matrixmechanica, Feynmans padintegraalformulering en Diracs formulering waarin matrixmechanica en de vergelijking van Schrödinger gecombineerd zijn. Deze wordt echter steevast op undergraduateniveau onderwezen.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Merk op dat de vergelijking van Schrödinger deterministisch is. Het is de golffunctie zelf die kansen oplevert, of, als je, net als ik, een precisiekenner bent, het is de <em>norm kwadraat</em> van de golffunctie die kansdichtheden oplevert (door de norm kwadraat te integreren over een volume, oppervlak of afstand).<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>En inderdaad, wie een <a href="../../nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/">eerdere post</a> over lichtbreking in glas las, weet dat ‘deeltjes’ in de kwantumveldentheorie oscillaties zijn in hun respectieve driedimensionale kwantumvelden. De golffunctie speelt een centrale rol in deze hoogst succesvolle theorie. Ten tweede is de golffunctie een zogenaamde complexe functie en bestaat dus in de zogenaamde complexe ruimte <span class="math inline">\(\mathbb{C}\)</span>, niet in de ‘gewone’ getallenruimte <span class="math inline">\(\mathbb{R}\)</span> waar we allemaal mee zijn opgegroeid. Ten slotte, aan de snijkant van onze wetenschappelijke kennis: er is eigenlijk maar één golffunctie, de golffunctie van het heelal. Elk veld en deeltje erin zijn slechts onderdelen van die golffunctie, die als kleine, individuele golffuncties beschouwd kunnen worden om het beheersbaar te houden.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/opencurve\.info");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>
+(() => {
+  // Taalwisselaar in de navbar. Op NL-pagina's wordt de "NL"-link
+  // een "EN"-link naar de Engelse tegenhanger; op EN-pagina's wijst
+  // de "NL"-link naar de Nederlandse tegenhanger. Dekoppeling loopt
+  // via slug-map.json; zonder entry valt de link terug op de
+  // homepage van de andere taal.
+  const link = Array.from(document.querySelectorAll('a.nav-link'))
+    .find(a => ['NL', 'EN'].includes(a.querySelector('.menu-text')?.textContent.trim()));
+  if (!link) return;
+  const span = link.querySelector('.menu-text');
+  const norm = p => {
+    let q = p.replace(/\/index\.html$/, '/');
+    if (!q.endsWith('/')) q += '/';
+    return q;
+  };
+  const key = norm(window.location.pathname);
+  const isNL = key === '/nl/' || key.startsWith('/nl/');
+  // Navbar vertalen op NL-pagina's: labels én bestemmingen.
+  if (isNL) {
+    const NL_NAV = {
+      'Articles': ['Artikelen', '/nl/'],
+      'Mathematics': ['Wiskunde', '/nl/wiskunde.html'],
+      'Physics': ['Natuurkunde', '/nl/natuurkunde.html'],
+      'About / Privacy Policy': ['Over mij / privacyverklaring', '/nl/about.html'],
+    };
+    document.querySelectorAll('a.nav-link').forEach(a => {
+      const s = a.querySelector('.menu-text');
+      const t = s && s.textContent.trim();
+      if (t && NL_NAV[t]) {
+        s.textContent = NL_NAV[t][0];
+        a.setAttribute('href', NL_NAV[t][1]);
+      }
+    });
+  }
+  fetch('/slug-map.json')
+    .then(r => r.ok ? r.json() : {})
+    .catch(() => ({}))
+    .then(map => {
+      const target = map[key];
+      // Een .html-URL mag geen trailing slash hebben (dat is een
+      // bestand, geen map); strip die zodat een foute map-entry de
+      // navbar niet breekt.
+      const cleanTarget = target ? target.replace(/\.html\/$/, '.html') : target;
+      if (isNL) {
+        span.innerHTML = '<img src="/flags/gb.svg" class="nav-flag" alt=""> EN';
+        link.setAttribute('href', cleanTarget || '/index.html');
+      } else {
+        link.setAttribute('href', cleanTarget || '/nl/');
+      }
+      // hreflang: koppel de taalversies van deze pagina in de
+      // <head> (self, tegenhanger, x-default) voor SEO.
+      const selfPath = window.location.pathname;
+      const canon = p => p.replace(/\.html\/$/, '.html');
+      const abs = p => 'https://opencurve.info' + canon(p);
+      const mk = (lang, href) => {
+        const l = document.createElement('link');
+        l.rel = 'alternate';
+        l.hreflang = lang;
+        l.href = href;
+        document.head.appendChild(l);
+      };
+      mk(isNL ? 'nl' : 'en', abs(selfPath));
+      if (target) {
+        mk(isNL ? 'en' : 'nl', abs(target));
+        if (!isNL) mk('x-default', abs(target));
+      }
+    });
+})();
+</script>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

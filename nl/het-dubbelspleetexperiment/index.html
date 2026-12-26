@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Hoe het afvuren van deeltjes door twee nauwe spleten de klassieke intuïtie brak en de golf-deeltjesnatuur van de werkelijkheid onthulde">
+
+<title>Het dubbelspleetexperiment</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../OpenCurveFavicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-da7e86903c5fe4a452363fffe26f908e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo light-content">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Articles</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../mathematics.html"> 
+<span class="menu-text">Mathematics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../physics.html"> 
+<span class="menu-text">Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About / Privacy Policy</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../nl/index.html"> 
+<span class="menu-text"><img src="../../flags/nl.svg" class="nav-flag" alt=""> NL</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul>
+  <li><a href="#de-opstelling" id="toc-de-opstelling" class="nav-link active" data-scroll-target="#de-opstelling">De opstelling</a></li>
+  <li><a href="#youngs-interferentie-experiment" id="toc-youngs-interferentie-experiment" class="nav-link" data-scroll-target="#youngs-interferentie-experiment">Youngs interferentie-experiment</a></li>
+  <li><a href="#of-toch-deeltjes" id="toc-of-toch-deeltjes" class="nav-link" data-scroll-target="#of-toch-deeltjes">Of toch deeltjes?</a></li>
+  <li><a href="#twee-plekken-tegelijk" id="toc-twee-plekken-tegelijk" class="nav-link" data-scroll-target="#twee-plekken-tegelijk">Twee plekken tegelijk?</a></li>
+  <li><a href="#velden" id="toc-velden" class="nav-link" data-scroll-target="#velden">Velden</a></li>
+  <li><a href="#maar-zeg-het-me-nu-gewoon-zitten-ze-op-twee-plekken" id="toc-maar-zeg-het-me-nu-gewoon-zitten-ze-op-twee-plekken" class="nav-link" data-scroll-target="#maar-zeg-het-me-nu-gewoon-zitten-ze-op-twee-plekken">Maar, zeg het me nu gewoon: zitten ze op twee plekken?</a>
+  <ul class="collapse">
+  <li><a href="#afbeeldingscredits-en-referenties" id="toc-afbeeldingscredits-en-referenties" class="nav-link" data-scroll-target="#afbeeldingscredits-en-referenties">Afbeeldingscredits en referenties</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Het dubbelspleetexperiment</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">natuurkunde</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Hoe het afvuren van deeltjes door twee nauwe spleten de klassieke intuïtie brak en de golf-deeltjesnatuur van de werkelijkheid onthulde
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Publicatiedatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">2 mei 2020</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="column-screen">
+<p><img src="../../posts/the-double-slit-experiment/sand-984114.jpg" class="nolightbox" alt="Close-up van fijn woestijnzand gevormd in zachte, vloeiende golfpatronen onder warm zonlicht, als knipoog naar de dualiteit van korrels en golven." style="width: 100%;"></p>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div class="author-sidebar">
+<p><a href="../../kj_photo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../../kj_photo.png" class="author-photo img-fluid"></a></p>
+<div class="author-name">
+<p><a href="../../nl/about.html"><strong>KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA</strong></a></p>
+</div>
+<div class="author-bio">
+<p>Heeft een Bachelor of Science (Honours)-graad in de wiskunde en de natuurkunde behaald aan de School of Mathematics and Statistics en de School of Physical Sciences van The Open University in Milton Keynes, Verenigd Koninkrijk. Studeert momenteel voor een MSc in de wiskunde met een sterke oriëntatie op theoretische natuurkunde (toegepaste wiskunde). Is lid van het Institute of Physics (IOP) en associate member van het Institute of Mathematics and its Applications (IMA).</p>
+</div>
+</div>
+</div></div><div class="lead-in">
+<p>Meer dan driehonderd jaar geleden waren chagrijnige oude heren met pruiken uit de zeventiende eeuw of staartjes met zwarte linten uit de achttiende verdeeld in twee kampen. Ze bekvechten over wat voor soort verschijnsel licht is. “Licht is golven”, zeiden <a href="https://en.wikipedia.org/wiki/Christiaan_Huygens">Huygens</a>, <a href="https://en.wikipedia.org/wiki/Robert_Hooke">Hooke</a>, <a href="https://en.wikipedia.org/wiki/Leonhard_Euler">Euler</a> en vrienden. “Nee nee, licht is deeltjes”, zeiden <a href="https://en.wikipedia.org/wiki/Isaac_Newton">Newton</a>, <a href="https://en.wikipedia.org/wiki/Pierre-Simon_Laplace">Laplace</a> en collega’s. Sneller vooruit naar 1990 en zelfs mijn natuurkundedocent op de middelbare school bekent dat hij nog steeds niet zeker was van het juiste antwoord.</p>
+</div>
+<p>Zijn verwarring is begrijpelijk. Hoewel hij de juiste manier van denken had kunnen kennen, is de oorzaak van dit troebele water te herleiden tot de inmiddels beroemde reeks dubbelspleetexperimenten.</p>
+<p>Dus, ga met me mee door de spleten van de wetenschap te tuimelen, de waanzinnige wereld van de kwantumfysica in, waar bewezen werd dat één ding zich op twee plekken tegelijk bevond. Of toch niet?</p>
+<section id="de-opstelling" class="level1">
+<h1>De opstelling</h1>
+<p>Stel dat je een jachtgeweer had dat in één schot een wolk van talloze piepkleine loden korreltjes kon verspreiden. Mik je op een scherm met twee dunne spleten, zodat er slechts enkele doorheen kunnen, welk schotpatroon zou je dan verwachten op een scherm daarachter?</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/double-slit-drawing.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figuur 1. Een scherm met twee spleten"><img src="../../posts/the-double-slit-experiment/double-slit-drawing.jpeg" class="img-fluid figure-img" alt="Figuur 1. Een scherm met twee spleten"></a></p>
+<figcaption>Figuur 1. Een scherm met twee spleten</figcaption>
+</figure>
+</div>
+</div>
+<p>Ik ben er behoorlijk zeker van dat je antwoord sterk zal correleren met de situatie zoals afgebeeld in Figuur 2.</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/pellets.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figuur 2. Het scherm met de dubbele spleten en een scherm daarachter met het typische inslagpatroon van korreltjes of deeltjes"><img src="../../posts/the-double-slit-experiment/pellets.jpeg" class="img-fluid figure-img" alt="Figuur 2. Het scherm met de dubbele spleten en een scherm daarachter met het typische inslagpatroon van korreltjes of deeltjes"></a></p>
+<figcaption>Figuur 2. Het scherm met de dubbele spleten en een scherm daarachter met het typische inslagpatroon van korreltjes of deeltjes</figcaption>
+</figure>
+</div>
+</div>
+<p>Dit is precies wat je zou verwachten als de dingen waarmee je schiet piepkleine korreltjes zijn, of piepkleine <em>deeltjes</em>. Geen verrassing hier.</p>
+<p>Stel je nu voor dat we het scherm met de twee spleten langzaam half in een vijver zouden dompelen. Watergolven rollen langzaam richting het eerste scherm, zoals afgebeeld in Figuur 3.</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/Water-waves-1.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figuur 3. Beide schermen staan nu deels onder water. Watergolven naderen het eerste scherm."><img src="../../posts/the-double-slit-experiment/Water-waves-1.jpeg" class="img-fluid figure-img" alt="Figuur 3. Beide schermen staan nu deels onder water. Watergolven naderen het eerste scherm."></a></p>
+<figcaption>Figuur 3. Beide schermen staan nu deels onder water. Watergolven naderen het eerste scherm.</figcaption>
+</figure>
+</div>
+</div>
+<p>Hoe zouden die golven eruitzien nadat ze door de spleten zijn gegaan? Van bovenaf bekeken zou het eruitzien als Figuur 4.</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/Water-waves-2.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figuur 4. Als de golven door de twee spleten gaan, veranderen ze in twee cirkelvormig uitspreidende golven, zoals twee stenen in een vijver."><img src="../../posts/the-double-slit-experiment/Water-waves-2.jpeg" class="img-fluid figure-img" alt="Figuur 4. Als de golven door de twee spleten gaan, veranderen ze in twee cirkelvormig uitspreidende golven, zoals twee stenen in een vijver."></a></p>
+<figcaption>Figuur 4. Als de golven door de twee spleten gaan, veranderen ze in twee cirkelvormig uitspreidende golven, zoals twee stenen in een vijver.</figcaption>
+</figure>
+</div>
+</div>
+<p>De twee spleten transformeren de golven in twee cirkelvormig uitspreidende golven. Als twee stenen die in een vijver worden gegooid. Je kunt zien hoe de golven elkaar zullen kruisen. Je verwacht misschien dat er op deze kruispunten een interactie plaatsvindt, en je zou gelijk hebben.</p>
+<p>Laten we in feite eens naar een echte vijver kijken. In de animatie van Figuur 5 zie je duidelijk hoe deze twee circulaire golven met elkaar interfereren. Ontmoeten twee toppen elkaar, dan versterken ze elkaars amplitude, terwijl twee dalen die elkaar ontmoeten elkaars dal-igheid versterken (ook amplitude, maar dan in de andere richting). En waar een top een dal ontmoet, heffen ze elkaar op!</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/Interference-in-water.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figuur 5. Twee circulaire golven in een echte vijver."><img src="../../posts/the-double-slit-experiment/Interference-in-water.gif" class="img-fluid figure-img" alt="Figuur 5. Twee circulaire golven in een echte vijver."></a></p>
+<figcaption>Figuur 5. Twee circulaire golven in een echte vijver.</figcaption>
+</figure>
+</div>
+</div>
+<p>Kijk nu naar de animatie van Figuur 6 en let vooral op wat het tweede scherm ontvangt: plekken waar de golven het scherm raken zijn wit en plekken waar helemaal geen golven zijn, zijn zwart.</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/double_slit.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figuur 6. De witte gebieden zijn waar de (versterkte) golven het tweede scherm raken, de zwarte gebieden zijn de delen waar geen golven aanwezig zijn door onderlinge opheffing"><img src="../../posts/the-double-slit-experiment/double_slit.gif" class="img-fluid figure-img" alt="Figuur 6. De witte gebieden zijn waar de (versterkte) golven het tweede scherm raken, de zwarte gebieden zijn de delen waar geen golven aanwezig zijn door onderlinge opheffing"></a></p>
+<figcaption>Figuur 6. De witte gebieden zijn waar de (versterkte) golven het tweede scherm raken, de zwarte gebieden zijn de delen waar geen golven aanwezig zijn door onderlinge opheffing</figcaption>
+</figure>
+</div>
+</div>
+<p>Dus nu weten we wat er gebeurt als er golven naar de twee spleten geworpen zouden worden. In tegenstelling tot wat je ziet wanneer je korreltjes naar het scherm zou schieten, zou je zien wat afgebeeld staat in Figuur 7.</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/Water-waves-3.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figuur 7. De dubbelspleetopstelling met het typische patroon op het tweede scherm wanneer er golven doorheen zijn gegaan"><img src="../../posts/the-double-slit-experiment/Water-waves-3.jpeg" class="img-fluid figure-img" alt="Figuur 7. De dubbelspleetopstelling met het typische patroon op het tweede scherm wanneer er golven doorheen zijn gegaan"></a></p>
+<figcaption>Figuur 7. De dubbelspleetopstelling met het typische patroon op het tweede scherm wanneer er golven doorheen zijn gegaan</figcaption>
+</figure>
+</div>
+</div>
+<p>We hebben nu dus twee opties. Is wat we op de spleten afschieten deeltjes, dan krijgen we wat links staat in Figuur 8. Richten we golven op de spleten, dan krijgen we wat rechts staat in Figuur 8.</p>
+<div style="width: 85%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/Particles-and-waves-prediction.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-9" title="Figuur 8. Gingen er deeltjes door de spleten, dan zie je het patroon links. Zijn het golven, dan krijg je het patroon rechts."><img src="../../posts/the-double-slit-experiment/Particles-and-waves-prediction.jpeg" class="img-fluid figure-img" alt="Figuur 8. Gingen er deeltjes door de spleten, dan zie je het patroon links. Zijn het golven, dan krijg je het patroon rechts."></a></p>
+<figcaption>Figuur 8. Gingen er deeltjes door de spleten, dan zie je het patroon links. Zijn het golven, dan krijg je het patroon rechts.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="youngs-interferentie-experiment" class="level1">
+<h1>Youngs interferentie-experiment</h1>
+<p>Thomas Young was een veelweter en arts. In de jaren 1790 schreef hij een proefschrift over de fysische en wiskundige eigenschappen van geluid. In 1800 presenteerde hij aan de Royal Society, de nationale academie van wetenschappen van het VK, zijn theorie dat licht óok een golf is. Hij werd met groot scepticisme ontvangen, want de gelijken van Newton en Laplace waren voorstanders van de theorie dat licht uit deeltjes bestaat.</p>
+<p>Young toonde vervolgens aan dat zij ongelijk hadden. Een opmerkelijk feit is dat hij helemaal geen twee spleten gebruikte. Hij liet een bundel zonlicht door een speldgaatje gaan om zo een heel piepklein bundeltje zonlicht te verkrijgen. Vervolgens plaatste hij een ‘kaartje’ vóór het speldgaatje, waardoor hij het kleine bundeltje in wezen in twee nog kleinere bundels splitste die vervolgens met elkaar interfereren. Het resulterende lichtpatroon zou eruit hebben gezien zoals getoond in Figuur 9.</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/558px-Double_slit_interference_sunlight.png" class="lightbox" data-gallery="quarto-lightbox-gallery-10" title="Figuur 9. Het patroon dat Young produceerde door zonlicht te splitsen"><img src="../../posts/the-double-slit-experiment/558px-Double_slit_interference_sunlight.png" class="img-fluid figure-img" alt="Figuur 9. Het patroon dat Young produceerde door zonlicht te splitsen"></a></p>
+<figcaption>Figuur 9. Het patroon dat Young produceerde door zonlicht te splitsen</figcaption>
+</figure>
+</div>
+</div>
+<p>Was licht uit deeltjes geweest, dan zou je een volkomen ander patroon hebben gezien. Dit resultaat correspondeert echter volkomen met de golftheorie van licht. Young concludeerde daarom dat licht inderdaad een golfverschijnsel is. Hij noemde dit de belangrijkste van zijn prestaties.</p>
+<p>Dit markeerde het begin van de acceptatie van de golftheorie van licht (johoe voor Huygens en vrienden) en het vertrek van de deeltjestheorie van licht (jammer dan voor Newton en vr… nou ja, collega’s, in ieder geval).</p>
+</section>
+<section id="of-toch-deeltjes" class="level1">
+<h1>Of toch deeltjes?</h1>
+<p>Max Planck, Albert Einstein en een paar andere collega’s zouden later aantonen dat licht evengoed uit deeltjes bestaat. In <a href="../../nl/de-formule-waar-albert-einstein-de-nobelprijs-mee-won/">een eerdere post</a>, <em>De formule waarmee Albert Einstein de Nobelprijs won en die ons de hele tijd van zonnebrand zou moeten weerhouden</em>, bespraken we Einsteins bevinding die hem de Nobelprijs opleverde.</p>
+<p>Kortom: Max Planck en Albert Einstein toonden aan dat bepaald gedrag van licht alleen verklaard kon worden als het bestond uit kleine pakketjes energie, kwanta zoals ze gelabeld werden.</p>
+<div style="width: 40%; float: right; margin: 0 0 1rem 1.5rem;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-double-slit-experiment/206px-Double-slit_experiment_results_Tanamura_2.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-11" title="Figuur 10. Individuele elektronen die zich op het detectiescherm ophopen"><img src="../../posts/the-double-slit-experiment/206px-Double-slit_experiment_results_Tanamura_2.jpg" class="img-fluid figure-img" alt="Figuur 10. Individuele elektronen die zich op het detectiescherm ophopen"></a></p>
+<figcaption>Figuur 10. Individuele elektronen die zich op het detectiescherm ophopen</figcaption>
+</figure>
+</div>
+</div>
+<p>Daarbij vonden experimentatoren nog een eigenaardigheid. In de jaren 1960 werd over het algemeen verwacht dat elektronen zich gedroegen als deeltjes, als korreltjes of kogellagers. Dus in plaats van licht vuurden ze telkens één elektron af op een splitter en lieten een scherm daarachter het elektron opvangen. Wat ze aanvankelijk zagen was te verwachten: een paar (11) losse stipjes op het scherm zoals getoond in Figuur 10. Maar terwijl de individuele elektronen bleven worden afgevuurd, één na de ander, begon zich een verbijsterend patroon af te tekenen, het soort dat je zou verwachten bij interfererende golven! Wacht, wat?</p>
+<p>Zijn het dan tóch golven? Maar het waren individuele elektronen! Hoe?</p>
+<p>Zoals te verwachten deden experimentatoren hetzelfde met individuele fotonen, de lichtkwanta waar Max Planck en Einstein het over hadden. Er werd extreem laag-intensief licht opgewekt tot het punt waar afzonderlijke fotonen op het scherm werden afgevuurd. Hetzelfde resultaat. In eerste instantie lijken ze zich als deeltjes te gedragen, maar dan ontstaat dit golfpatroon.</p>
+</section>
+<section id="twee-plekken-tegelijk" class="level1">
+<h1>Twee plekken tegelijk?</h1>
+<p>Theoretici theoriseerden vervolgens dat de enige verklaring was dat één enkel elektron en één enkel foton op de een of andere manier tegelijk door de twee spleten gingen, waardoor een soort zelfinterferentie ontstond zodat dit golfpatroon zou verschijnen én tegelijk een deeltjespatroon behouden bleef.</p>
+<p>Om deze theorie te toetsen plaatsten mensen deeltjesdetectoren bij de twee spleten om te zien of het enkele elektron of het enkele foton inderdaad tegelijk door beide spleten vloog.</p>
+<p>Het resultaat was opnieuw verbijsterend: het golfpatroon verdween en wat ze ervoor terugkregen was het patroon dat je zou verwachten als de deeltjes échte deeltjes waren, het patroon leek op het patroon in Figuur 2. Tegelijkertijd detecteerden ze het deeltje nooit bij beide detectoren. Ze werden uitsluitend ooit door één detector gedetecteerd, alsof het deeltjes waren.</p>
+<p>Zodra ze echter de detectoren verwijderden, ontstond het golfpatroon weer.</p>
+<p>En ook als ze slechts één detector bij één spleet plaatsten, verdween het golfpatroon weer en verscheen het deeltjespatroon.</p>
+<p>Het was alsof het elektron en het foton wisten wanneer er naar ze gekeken werd en dan besloten zich anders te gedragen.</p>
+<p>Dit heet het <em>meetprobleem</em>. In de volgende post bespreken we dit uitgebreider.</p>
+<p>Mensen begonnen nu te spreken over de <em>golf-deeltjesdualiteit</em> van elementaire deeltjes. Zijn deeltjes nu échte deeltjes of golven? Het zijn allebei, zei men nu. Soms zijn het golven, soms deeltjes.</p>
+</section>
+<section id="velden" class="level1">
+<h1>Velden</h1>
+<p>Tegenwoordig is het heersende theoretische paradigma uiteraard de kwantumveldentheorie: wiskundige veldbeschrijvingen die het gedrag van ‘deeltjes’ zoals het elektron, het foton en een hele dierentuin van elementaire bestanddelen van onze werkelijkheid vatten. De succesvolste kwantumveldentheorie tot op heden heet het Standaardmodel van de deeltjesfysica. In <a href="../../nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/">een eerdere post</a>, <em>Waarom breken glas en vloeistoffen licht nu precies?</em>, duiken we een beetje de kwantumveldentheorie in.</p>
+<p>Kortom, de vraag of licht uit deeltjes of golven bestaat is inmiddels beantwoord: het zijn velden. Hetzelfde geldt voor elektronen. En alle andere elementaire ‘deeltjes’. Het is allemaal velden.</p>
+<p>Zolang er geen interactie met de buitenwereld plaatsvindt, zoals met detectoren, zijn een foton of elektron onderdeel van de golffuncties van hun respectieve elektromagnetische en elektronvelden, geregeerd door de vergelijking van Schrödinger. Ze lijken erg sterk op golven. Zodra ze echter met iets interacteren, zoals een detector, wordt er een deeltje gedetecteerd, slechts een plakje van de volledige golffunctie van een foton of elektron.</p>
+<p>Ik beloof je dat we deze laatste twee alinea’s in een latere post uitvoerig uitpakken. We hebben er al een beetje over uitgeweid in <a href="../../nl/dit-is-geen-atoom/">Dit is geen atoom</a>.</p>
+</section>
+<section id="maar-zeg-het-me-nu-gewoon-zitten-ze-op-twee-plekken" class="level1">
+<h1>Maar, zeg het me nu gewoon: zitten ze op twee plekken?</h1>
+<p>Nee, zelfs niet technisch gesproken. Taalkundig dan? Ook nee. Die uitspraak is vermoedelijk het resultaat van het door elkaar halen, of van het gebrek aan een betere manier om zowel metaforische als fysische beschrijvingen te geven van wat er gaande is. Het verraadt ook het nog altijd aanwezige, verouderde beeld van wat fotonen en elektronen geacht werden te zijn. Zouden elektronen zich op twee plekken tegelijk bevinden, dan verbeeld je je ze nog steeds als piepkleine korreltjes, waarvan twee kopieën door beide spleten vliegen die op de een of andere manier met elkaar interfereren. En zo is het gewoon niet.</p>
+<p>De juiste uitdrukking is dat elektronen, fotonen en dergelijke <em>geen definitieve locatie hebben</em>: hun bestaan is simpelweg in de ruimte verspreid volgens de golffunctie, waarvan de tijdevolutie op zijn beurt gehoorzaamt aan de vergelijking van Schrödinger. Lees zeker ook <a href="../../nl/dit-is-geen-atoom/">Dit is geen atoom</a>, waar dit in meer detail wordt uitgelegd.</p>
+<p>Best mind-bending, toch? Mooi. Welkom bij de club. Grote geesten vóór jou hebben de tijd moeten nemen om hun hoofd rond het dubbelspleetexperiment te buigen. Nu ben jij er één van.</p>
+<hr>
+<section id="afbeeldingscredits-en-referenties" class="level3">
+<h3 class="anchored" data-anchor-id="afbeeldingscredits-en-referenties">Afbeeldingscredits en referenties</h3>
+<ul>
+<li><em>Afbeelding bovenaan door <a href="https://pixabay.com/photos/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=984114">Free-Photos</a> via Pixabay.</em></li>
+<li><em>Zonlicht-diffractiepatroon door Aleksandr Berdnikov onder <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>.</em></li>
+<li><em>Single electron build-up series. Results of a double-slit experiment performed by Dr.&nbsp;Tonomura showing the build-up of an interference pattern of single electrons. Numbers of electrons are 11 (a), 200 (b), 6000 (c), 40000 (d), 140000 (e). Door <a href="https://commons.wikimedia.org/wiki/File:Double-slit_experiment_results_Tanamura_2.jpg">Belsazar</a> onder <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en">CC BY-SA 3.0</a>.</em></li>
+</ul>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/opencurve\.info");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>
+(() => {
+  // Taalwisselaar in de navbar. Op NL-pagina's wordt de "NL"-link
+  // een "EN"-link naar de Engelse tegenhanger; op EN-pagina's wijst
+  // de "NL"-link naar de Nederlandse tegenhanger. Dekoppeling loopt
+  // via slug-map.json; zonder entry valt de link terug op de
+  // homepage van de andere taal.
+  const link = Array.from(document.querySelectorAll('a.nav-link'))
+    .find(a => ['NL', 'EN'].includes(a.querySelector('.menu-text')?.textContent.trim()));
+  if (!link) return;
+  const span = link.querySelector('.menu-text');
+  const norm = p => {
+    let q = p.replace(/\/index\.html$/, '/');
+    if (!q.endsWith('/')) q += '/';
+    return q;
+  };
+  const key = norm(window.location.pathname);
+  const isNL = key === '/nl/' || key.startsWith('/nl/');
+  // Navbar vertalen op NL-pagina's: labels én bestemmingen.
+  if (isNL) {
+    const NL_NAV = {
+      'Articles': ['Artikelen', '/nl/'],
+      'Mathematics': ['Wiskunde', '/nl/wiskunde.html'],
+      'Physics': ['Natuurkunde', '/nl/natuurkunde.html'],
+      'About / Privacy Policy': ['Over mij / privacyverklaring', '/nl/about.html'],
+    };
+    document.querySelectorAll('a.nav-link').forEach(a => {
+      const s = a.querySelector('.menu-text');
+      const t = s && s.textContent.trim();
+      if (t && NL_NAV[t]) {
+        s.textContent = NL_NAV[t][0];
+        a.setAttribute('href', NL_NAV[t][1]);
+      }
+    });
+  }
+  fetch('/slug-map.json')
+    .then(r => r.ok ? r.json() : {})
+    .catch(() => ({}))
+    .then(map => {
+      const target = map[key];
+      // Een .html-URL mag geen trailing slash hebben (dat is een
+      // bestand, geen map); strip die zodat een foute map-entry de
+      // navbar niet breekt.
+      const cleanTarget = target ? target.replace(/\.html\/$/, '.html') : target;
+      if (isNL) {
+        span.innerHTML = '<img src="/flags/gb.svg" class="nav-flag" alt=""> EN';
+        link.setAttribute('href', cleanTarget || '/index.html');
+      } else {
+        link.setAttribute('href', cleanTarget || '/nl/');
+      }
+      // hreflang: koppel de taalversies van deze pagina in de
+      // <head> (self, tegenhanger, x-default) voor SEO.
+      const selfPath = window.location.pathname;
+      const canon = p => p.replace(/\.html\/$/, '.html');
+      const abs = p => 'https://opencurve.info' + canon(p);
+      const mk = (lang, href) => {
+        const l = document.createElement('link');
+        l.rel = 'alternate';
+        l.hreflang = lang;
+        l.href = href;
+        document.head.appendChild(l);
+      };
+      mk(isNL ? 'nl' : 'en', abs(selfPath));
+      if (target) {
+        mk(isNL ? 'en' : 'nl', abs(target));
+        if (!isNL) mk('x-default', abs(target));
+      }
+    });
+})();
+</script>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

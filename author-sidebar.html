@@ -118,6 +118,10 @@ ul.task-list li input[type="checkbox"] {
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./nl/index.html"> 
+<span class="menu-text"><img src="./flags/nl.svg" class="nav-flag" alt=""> NL</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -146,7 +150,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="author-sidebar">
 <p><a href="./kj_photo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="./kj_photo.png" class="author-photo img-fluid"></a></p>
 <div class="author-name">
-<p><a href="./en/about.html"><strong>KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA</strong></a></p>
+<p><a href="./about.html"><strong>KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA</strong></a></p>
 </div>
 <div class="author-bio">
 <p>Holds a Bachelor of Science (Honours) degree in Mathematics and Physics from the School of Mathematics and Statistics and the School of Physical Sciences at The Open University, Walton Hall, Milton Keynes in the United Kingdom. Studies currently for an MSc in Mathematics with a strong orientation towards theoretical physics (applied mathematics). Is a Member of the Institute of Physics (IOP) and an Associate Member of the Institute of Mathematics and its Applications (IMA).</p>
@@ -554,6 +558,76 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<script>
+(() => {
+  // Taalwisselaar in de navbar. Op NL-pagina's wordt de "NL"-link
+  // een "EN"-link naar de Engelse tegenhanger; op EN-pagina's wijst
+  // de "NL"-link naar de Nederlandse tegenhanger. Dekoppeling loopt
+  // via slug-map.json; zonder entry valt de link terug op de
+  // homepage van de andere taal.
+  const link = Array.from(document.querySelectorAll('a.nav-link'))
+    .find(a => ['NL', 'EN'].includes(a.querySelector('.menu-text')?.textContent.trim()));
+  if (!link) return;
+  const span = link.querySelector('.menu-text');
+  const norm = p => {
+    let q = p.replace(/\/index\.html$/, '/');
+    if (!q.endsWith('/')) q += '/';
+    return q;
+  };
+  const key = norm(window.location.pathname);
+  const isNL = key === '/nl/' || key.startsWith('/nl/');
+  // Navbar vertalen op NL-pagina's: labels én bestemmingen.
+  if (isNL) {
+    const NL_NAV = {
+      'Articles': ['Artikelen', '/nl/'],
+      'Mathematics': ['Wiskunde', '/nl/wiskunde.html'],
+      'Physics': ['Natuurkunde', '/nl/natuurkunde.html'],
+      'About / Privacy Policy': ['Over mij / privacyverklaring', '/nl/about.html'],
+    };
+    document.querySelectorAll('a.nav-link').forEach(a => {
+      const s = a.querySelector('.menu-text');
+      const t = s && s.textContent.trim();
+      if (t && NL_NAV[t]) {
+        s.textContent = NL_NAV[t][0];
+        a.setAttribute('href', NL_NAV[t][1]);
+      }
+    });
+  }
+  fetch('/slug-map.json')
+    .then(r => r.ok ? r.json() : {})
+    .catch(() => ({}))
+    .then(map => {
+      const target = map[key];
+      // Een .html-URL mag geen trailing slash hebben (dat is een
+      // bestand, geen map); strip die zodat een foute map-entry de
+      // navbar niet breekt.
+      const cleanTarget = target ? target.replace(/\.html\/$/, '.html') : target;
+      if (isNL) {
+        span.innerHTML = '<img src="/flags/gb.svg" class="nav-flag" alt=""> EN';
+        link.setAttribute('href', cleanTarget || '/index.html');
+      } else {
+        link.setAttribute('href', cleanTarget || '/nl/');
+      }
+      // hreflang: koppel de taalversies van deze pagina in de
+      // <head> (self, tegenhanger, x-default) voor SEO.
+      const selfPath = window.location.pathname;
+      const canon = p => p.replace(/\.html\/$/, '.html');
+      const abs = p => 'https://opencurve.info' + canon(p);
+      const mk = (lang, href) => {
+        const l = document.createElement('link');
+        l.rel = 'alternate';
+        l.hreflang = lang;
+        l.href = href;
+        document.head.appendChild(l);
+      };
+      mk(isNL ? 'nl' : 'en', abs(selfPath));
+      if (target) {
+        mk(isNL ? 'en' : 'nl', abs(target));
+        if (!isNL) mk('x-default', abs(target));
+      }
+    });
+})();
+</script>
 <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
 (function() {
   let previousOnload = window.onload;

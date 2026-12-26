@@ -1,18 +1,774 @@
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-  <title>Redirect</title>
-  <script type="text/javascript">
-    var redirects = {"":"../../posts/how-do-polarised-sunglasses-work/index.html"};
-    var hash = window.location.hash.startsWith('#') ? window.location.hash.slice(1) : window.location.hash;
-    var redirect = redirects[hash] || redirects[""] || "/";
-    window.document.title = 'Redirect to  ' +  redirect;
-    if (!redirects[hash]) {
-      redirect = redirect + window.location.hash;
-    }
-    redirect = redirect + window.location.search;
-    window.location.replace(redirect);
-  </script>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Hoe kwantumvelden, oscillerende elektronenwolken en verticale polarisatie verblindende schittering van wegen, water en schermen wegfilteren">
+
+<title>Even een minuutje: hoe werken gepolariseerde zonnebrillen?</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../OpenCurveFavicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-da7e86903c5fe4a452363fffe26f908e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
 </head>
-<body>
-</body>
-</html>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo light-content">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Articles</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../mathematics.html"> 
+<span class="menu-text">Mathematics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../physics.html"> 
+<span class="menu-text">Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About / Privacy Policy</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../nl/index.html"> 
+<span class="menu-text"><img src="../../flags/nl.svg" class="nav-flag" alt=""> NL</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul>
+  <li><a href="#binnenin-de-bril" id="toc-binnenin-de-bril" class="nav-link active" data-scroll-target="#binnenin-de-bril">Binnenin de bril</a></li>
+  <li><a href="#waarom-zijn-gepolariseerde-zonnebrillen-verticaal-gepolariseerd" id="toc-waarom-zijn-gepolariseerde-zonnebrillen-verticaal-gepolariseerd" class="nav-link" data-scroll-target="#waarom-zijn-gepolariseerde-zonnebrillen-verticaal-gepolariseerd">Waarom zijn gepolariseerde zonnebrillen verticaal gepolariseerd?</a></li>
+  <li><a href="#piloten" id="toc-piloten" class="nav-link" data-scroll-target="#piloten">Piloten</a></li>
+  <li><a href="#bioscoop" id="toc-bioscoop" class="nav-link" data-scroll-target="#bioscoop">Bioscoop</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Even een minuutje: hoe werken gepolariseerde zonnebrillen?</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">natuurkunde</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Hoe kwantumvelden, oscillerende elektronenwolken en verticale polarisatie verblindende schittering van wegen, water en schermen wegfilteren
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Publicatiedatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">2 augustus 2019</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="column-screen">
+<p><img src="../../posts/how-do-polarised-sunglasses-work/blue-sunglasses.webp" class="nolightbox" alt="Portret van bovenaf van een ontspannen vrouw met helder turquoise haar die een donkere zonnebril draagt, liggend aan de rand van een zwembad." style="width: 100%;"></p>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div class="author-sidebar">
+<p><a href="../../kj_photo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../../kj_photo.png" class="author-photo img-fluid"></a></p>
+<div class="author-name">
+<p><a href="../../nl/about.html"><strong>KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA</strong></a></p>
+</div>
+<div class="author-bio">
+<p>Heeft een Bachelor of Science (Honours)-graad in de wiskunde en de natuurkunde behaald aan de School of Mathematics and Statistics en de School of Physical Sciences van The Open University in Milton Keynes, Verenigd Koninkrijk. Studeert momenteel voor een MSc in de wiskunde met een sterke oriëntatie op theoretische natuurkunde (toegepaste wiskunde). Is lid van het Institute of Physics (IOP) en associate member van het Institute of Mathematics and its Applications (IMA).</p>
+</div>
+</div>
+</div></div><div class="lead-in">
+<p>Volgens ons beste begrip van het waarneembare universum is dat gevuld met een alomtegenwoordig elektromagnetisch veld. Bepaalde storingen van dat veld corresponderen met wat wij (elektromagnetische) straling noemen, waarvan we het zichtbare deel licht noemen, of lichtdeeltjes, of fotonen. Deze storingen kunnen specifieke maar uiteenlopende frequenties hebben, die we, wanneer zichtbaar, kunnen waarnemen als rood, geel, groen, blauw of violet. Elk foton heeft een frequentie: een zekere waarde die in de loop van de tijd op en neer gaat. Het blijkt dat ontdekken wát er precies in de tijd verandert, de sleutel is tot het antwoord op de vraag hoe gepolariseerde zonnebrillen werken.</p>
+</div>
+<p>Traditioneel is het nuttig om het elektromagnetische veld wiskundig in twee componenten te splitsen: het magnetische en het elektrische deelveld. Voor een wat diepere bespreking van dit onderwerp, zie <a href="../../nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/">Waarom breken glas en vloeistoffen licht, precies?</a> Geometrisch staan deze deelvelden loodrecht op elkaar. Kijk maar naar <a href="#fig-em-field" class="quarto-xref">Figuur&nbsp;1</a>.</p>
+<div id="fig-em-field" class="img-border quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram in vijf delen met 3D-veldvolume, loodrechte elektrische en magnetische vlakken, oscillerende golfvectoren en meerdere fotonoriëntaties.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-em-field-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/how-do-polarised-sunglasses-work/electromagnetic-field-5.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figuur&nbsp;1: Een cartoon van het elektromagnetische veld. Het bestaat uit vijf delen (a–e), hieronder beschreven."><img src="../../posts/how-do-polarised-sunglasses-work/electromagnetic-field-5.png" class="img-border img-fluid figure-img" alt="Diagram in vijf delen met 3D-veldvolume, loodrechte elektrische en magnetische vlakken, oscillerende golfvectoren en meerdere fotonoriëntaties."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-em-field-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;1: Een cartoon van het elektromagnetische veld. Het bestaat uit vijf delen (a–e), hieronder beschreven.
+</figcaption>
+</figure>
+</div>
+<p><strong>Deel a.</strong> Een driedimensionaal elektromagnetisch veld (EM-veld) doordringt het waarneembare universum. Hier is het afgebeeld als een eindig blok, maar dat is slechts een cartoonachtige metafoor. In werkelijkheid heeft het de vorm van het universum, en het is schijnbaar oneindig, of, om preciezer te zijn: het is overal waar je maar kunt kijken.</p>
+<p><strong>Deel b.</strong> Zoals gezegd blijkt het erg nuttig om het EM-veld wiskundig in twee componenten te splitsen: de magnetische en elektrische deelvelden, hier afgebeeld als twee vlakken die loodrecht op elkaar staan.</p>
+<p><strong>Deel c.</strong> Wanneer een foton door de ruimte reist, wordt dáár het EM-veld verstoord. Het is een lokale verandering van elektrische en magnetische waarden, heen en weer in de tijd. Zeer belangrijk om te benoemen: er gaat niets in de ruimte op en neer of links en rechts; het is slechts een cartoon die veranderende waarden van de betreffende deelvelden uitbeeldt. Het enige wat werkelijk door de ruimte voert, is de baan van het foton, weergegeven door een oranje pijl.</p>
+<p><strong>Deel d.</strong> Voor onze gepolariseerde zonnebrillen is alleen het elektrische deelveld relevant, dus hebben we de magnetische pijlen weggelaten; alleen de elektrische pijlen staan getekend.</p>
+<p><strong>Deel e.</strong> Natuurlijk bestaat geen lichtbundel uit slechts één foton. In werkelijkheid suist een bundel miljarden fotonen door de ruimte. De oriëntatie van hun EM-componenten staat onder allerlei hoeken.</p>
+<section id="binnenin-de-bril" class="level1">
+<h1>Binnenin de bril</h1>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div id="fig-filter" class="img-border quarto-float quarto-figure quarto-figure-center anchored" alt="Schematische illustratie van drie horizontale rijen atomen met oranje kernen en diffuse elektronenwolken, met pijlen die laten zien dat de oscillatie vooral verticaal plaatsvindt.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-filter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/how-do-polarised-sunglasses-work/polarized-filter.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figuur&nbsp;2: Een cartoon van atomen in de gepolariseerde filter van zonnebrillen. Gemiddeld staan ze in een keten op een rij zodanig dat de elektronenwolk vooral op en neer kan bewegen, niet links en rechts. Het materiaal is verticaal gepolariseerd."><img src="../../posts/how-do-polarised-sunglasses-work/polarized-filter.jpg" class="img-border img-fluid figure-img" alt="Schematische illustratie van drie horizontale rijen atomen met oranje kernen en diffuse elektronenwolken, met pijlen die laten zien dat de oscillatie vooral verticaal plaatsvindt."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-filter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;2: Een cartoon van atomen in de gepolariseerde filter van zonnebrillen. Gemiddeld staan ze in een keten op een rij zodanig dat de elektronenwolk vooral op en neer kan bewegen, niet links en rechts. Het materiaal is verticaal gepolariseerd.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>De atomen van gepolariseerde zonnebrillen staan zo in een keten van atomen op een rij dat ze de meeste bewegingsruimte hebben in de verticale richting, zoals afgebeeld in <a href="#fig-filter" class="quarto-xref">Figuur&nbsp;2</a>. Inkomende fotonen dragen hun energie, via het EM-veld, over aan de wiegelende elektronenwolk, die nog meer begint te wiegelen, maar alleen in de verticale richting. Die laatste activeert het EM-veld met een verticaal gerichte component van het elektrische deelveld, waardoor de verticaal gepolariseerde delen van de inkomende lichtbundel worden voortgeplant.</p>
+<p>Fotonen met een horizontale polarisatie, dat wil zeggen met een horizontaal gericht elektrisch deelveld, doen de lange ketens van de atomen van de zonnebril in de horizontale richting wiegelen. Hun energie wordt verdeeld over miljarden atomen, horizontaal, en wordt slechts als warmte gedissipeerd: te laag voor voortplanting van licht. Kortom, dit soort fotonen verdwijnt simpelweg en de zonnebril wordt een beetje warm.</p>
+<p>Tot slot: fotonen met een storing van het elektrische deelveld onder een hoek tussen horizontaal en verticaal in, komen soms door, en dissiperen soms.</p>
+</section>
+<section id="waarom-zijn-gepolariseerde-zonnebrillen-verticaal-gepolariseerd" class="level1">
+<h1>Waarom zijn gepolariseerde zonnebrillen verticaal gepolariseerd?</h1>
+<p>Wanneer licht een oppervlak raakt, bestaat het uitgaande of gereflecteerde licht vooral uit fotonen met dezelfde elektrische oriëntatie als die van het reflecterende oppervlak. Wegen en water reflecteren dus vooral horizontaal gepolariseerd licht. Tijdens het besturen van een voertuig wil je verblindende schittering door reflecties van de weg of het water natuurlijk voorkomen.</p>
+</section>
+<section id="piloten" class="level1">
+<h1>Piloten</h1>
+<p>Computerschermen zenden ook gepolariseerd licht uit. Houd je een gepolariseerde zonnebril ervoor en draai je hem, dan wordt het licht van het scherm op een gegeven moment geblokkeerd.</p>
+<div style="width: 70%; margin: 1.5rem auto;">
+<div id="fig-rotation" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Demonstratie waarin een gepolariseerde zonnebril 90 graden voor een computerscherm wordt gedraaid en volledig zwart wordt door kruispolarisatie.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-rotation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/how-do-polarised-sunglasses-work/Polarized-sunglasses.gif" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figuur&nbsp;3: Een gepolariseerde zonnebril die 90 graden gedraaid wordt voor een LCD-monitor, waarmee wordt gedemonstreerd dat kruispolarisatie het doorgelaten licht volledig dooft."><img src="../../posts/how-do-polarised-sunglasses-work/Polarized-sunglasses.gif" class="img-fluid figure-img" alt="Demonstratie waarin een gepolariseerde zonnebril 90 graden voor een computerscherm wordt gedraaid en volledig zwart wordt door kruispolarisatie."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-rotation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;3: Een gepolariseerde zonnebril die 90 graden gedraaid wordt voor een LCD-monitor, waarmee wordt gedemonstreerd dat kruispolarisatie het doorgelaten licht volledig dooft.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Daarom dragen piloten <a href="https://www.faa.gov/pilots/safety/pilotsafetybrochures/media/sunglasses.pdf">geen gepolariseerde zonnebrillen</a>: een lichte draai van het hoofd zou het onmogelijk maken om snel en betrouwbaar vitale informatie van hun instrumenten af te lezen. Dus, ondanks wat dure merken je graag willen laten geloven, is een zonnebril met gepolariseerde filters die zoiets heet als “aviator sunglasses” nutteloos in de echte luchtvaart.</p>
+<p>Om te controleren of jouw zonnebril echte gepolariseerde filters heeft, kantel hem voor een ingeschakeld computerscherm. Zo weet je welke bril je thuis moet laten voordat je een vliegtuig gaat besturen.</p>
+</section>
+<section id="bioscoop" class="level1">
+<h1>Bioscoop</h1>
+<p>Voor het kijken naar een 3D-film in de bioscoop is een ander type gepolariseerde bril nodig. Dus, in tegenstelling tot wat veel mensen je misschien verteld hebben: het is níet zo dat het ene lens verticaal gepolariseerd is en het andere horizontaal. Klopt, je linkeroog moet net iets andere beelden ontvangen dan je rechteroog, maar dat wordt bereikt op een veel vindingvollere manier.</p>
+<p>Omdat je het publiek de film wilt kunnen laten kijken ondanks hun (soms onwillekeurige) hoofdbewegingen, benutten zowel de filmprojector als de 3D-brillen slim <a href="https://en.wikipedia.org/wiki/Polarized_3D_system#Circularly_polarized_glasses">cirkelpolarisatie</a>. Anders zou, op het moment dat je je hoofd liefdevol naar de schouder van je metgezel laat zakken, een simplistische links-rechtscombinatie van horizontale en verticale polarisatie elke filmster op het grote zilveren scherm veranderen in een vaag en plat personage.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/opencurve\.info");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>
+(() => {
+  // Taalwisselaar in de navbar. Op NL-pagina's wordt de "NL"-link
+  // een "EN"-link naar de Engelse tegenhanger; op EN-pagina's wijst
+  // de "NL"-link naar de Nederlandse tegenhanger. Dekoppeling loopt
+  // via slug-map.json; zonder entry valt de link terug op de
+  // homepage van de andere taal.
+  const link = Array.from(document.querySelectorAll('a.nav-link'))
+    .find(a => ['NL', 'EN'].includes(a.querySelector('.menu-text')?.textContent.trim()));
+  if (!link) return;
+  const span = link.querySelector('.menu-text');
+  const norm = p => {
+    let q = p.replace(/\/index\.html$/, '/');
+    if (!q.endsWith('/')) q += '/';
+    return q;
+  };
+  const key = norm(window.location.pathname);
+  const isNL = key === '/nl/' || key.startsWith('/nl/');
+  // Navbar vertalen op NL-pagina's: labels én bestemmingen.
+  if (isNL) {
+    const NL_NAV = {
+      'Articles': ['Artikelen', '/nl/'],
+      'Mathematics': ['Wiskunde', '/nl/wiskunde.html'],
+      'Physics': ['Natuurkunde', '/nl/natuurkunde.html'],
+      'About / Privacy Policy': ['Over mij / privacyverklaring', '/nl/about.html'],
+    };
+    document.querySelectorAll('a.nav-link').forEach(a => {
+      const s = a.querySelector('.menu-text');
+      const t = s && s.textContent.trim();
+      if (t && NL_NAV[t]) {
+        s.textContent = NL_NAV[t][0];
+        a.setAttribute('href', NL_NAV[t][1]);
+      }
+    });
+  }
+  fetch('/slug-map.json')
+    .then(r => r.ok ? r.json() : {})
+    .catch(() => ({}))
+    .then(map => {
+      const target = map[key];
+      // Een .html-URL mag geen trailing slash hebben (dat is een
+      // bestand, geen map); strip die zodat een foute map-entry de
+      // navbar niet breekt.
+      const cleanTarget = target ? target.replace(/\.html\/$/, '.html') : target;
+      if (isNL) {
+        span.innerHTML = '<img src="/flags/gb.svg" class="nav-flag" alt=""> EN';
+        link.setAttribute('href', cleanTarget || '/index.html');
+      } else {
+        link.setAttribute('href', cleanTarget || '/nl/');
+      }
+      // hreflang: koppel de taalversies van deze pagina in de
+      // <head> (self, tegenhanger, x-default) voor SEO.
+      const selfPath = window.location.pathname;
+      const canon = p => p.replace(/\.html\/$/, '.html');
+      const abs = p => 'https://opencurve.info' + canon(p);
+      const mk = (lang, href) => {
+        const l = document.createElement('link');
+        l.rel = 'alternate';
+        l.hreflang = lang;
+        l.href = href;
+        document.head.appendChild(l);
+      };
+      mk(isNL ? 'nl' : 'en', abs(selfPath));
+      if (target) {
+        mk(isNL ? 'en' : 'nl', abs(target));
+        if (!isNL) mk('x-default', abs(target));
+      }
+    });
+})();
+</script>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

@@ -1,18 +1,956 @@
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-  <title>Redirect</title>
-  <script type="text/javascript">
-    var redirects = {"":"../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/index.html"};
-    var hash = window.location.hash.startsWith('#') ? window.location.hash.slice(1) : window.location.hash;
-    var redirect = redirects[hash] || redirects[""] || "/";
-    window.document.title = 'Redirect to  ' +  redirect;
-    if (!redirects[hash]) {
-      redirect = redirect + window.location.hash;
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Hoe Einstein, Podolsky en Rosen de kwantummechanica uitdaagden, en hoe John Bell een stelling bedacht om lokaal realisme te testen">
+
+<title>Kwantumverstrengeling: de EPR-paradox en de stelling van Bell</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../OpenCurveFavicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-da7e86903c5fe4a452363fffe26f908e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
     }
-    redirect = redirect + window.location.search;
-    window.location.replace(redirect);
-  </script>
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
 </head>
-<body>
-</body>
-</html>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo light-content">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Articles</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../mathematics.html"> 
+<span class="menu-text">Mathematics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../physics.html"> 
+<span class="menu-text">Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About / Privacy Policy</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../nl/index.html"> 
+<span class="menu-text"><img src="../../flags/nl.svg" class="nav-flag" alt=""> NL</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul>
+  <li><a href="#korte-samenvatting" id="toc-korte-samenvatting" class="nav-link active" data-scroll-target="#korte-samenvatting">Korte samenvatting</a></li>
+  <li><a href="#de-epr-paradox" id="toc-de-epr-paradox" class="nav-link" data-scroll-target="#de-epr-paradox">De EPR-paradox</a></li>
+  <li><a href="#de-ongelijkheden-van-bell" id="toc-de-ongelijkheden-van-bell" class="nav-link" data-scroll-target="#de-ongelijkheden-van-bell">De ongelijkheden van Bell</a></li>
+  <li><a href="#de-stelling-van-bell" id="toc-de-stelling-van-bell" class="nav-link" data-scroll-target="#de-stelling-van-bell">De stelling van Bell</a></li>
+  <li><a href="#experimentele-uitkomsten" id="toc-experimentele-uitkomsten" class="nav-link" data-scroll-target="#experimentele-uitkomsten">Experimentele uitkomsten</a></li>
+  <li><a href="#conclusies" id="toc-conclusies" class="nav-link" data-scroll-target="#conclusies">Conclusies</a>
+  <ul class="collapse">
+  <li><a href="#afbeeldingscredits-en-referenties" id="toc-afbeeldingscredits-en-referenties" class="nav-link" data-scroll-target="#afbeeldingscredits-en-referenties">Afbeeldingscredits en referenties</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Kwantumverstrengeling: de EPR-paradox en de stelling van Bell</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">natuurkunde</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Hoe Einstein, Podolsky en Rosen de kwantummechanica uitdaagden, en hoe John Bell een stelling bedacht om lokaal realisme te testen
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Publicatiedatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">10 juni 2020</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="column-screen">
+<p><img src="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/John_bell_2.jpg" class="nolightbox" alt="Zwart-witfoto van de theoretisch natuurkundige John Stewart Bell, glimlachend met de handen op de heupen voor een schoolbord vol natuurkunde-vergelijkingen bij CERN." style="width: 100%;"></p>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div class="author-sidebar">
+<p><a href="../../kj_photo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../../kj_photo.png" class="author-photo img-fluid"></a></p>
+<div class="author-name">
+<p><a href="../../nl/about.html"><strong>KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA</strong></a></p>
+</div>
+<div class="author-bio">
+<p>Heeft een Bachelor of Science (Honours)-graad in de wiskunde en de natuurkunde behaald aan de School of Mathematics and Statistics en de School of Physical Sciences van The Open University in Milton Keynes, Verenigd Koninkrijk. Studeert momenteel voor een MSc in de wiskunde met een sterke oriëntatie op theoretische natuurkunde (toegepaste wiskunde). Is lid van het Institute of Physics (IOP) en associate member van het Institute of Mathematics and its Applications (IMA).</p>
+</div>
+</div>
+</div></div><div class="lead-in">
+<p>Wanneer de toestand van een subatomair deeltje niet door een golffunctie beschreven kan worden zonder de toestand van een ander subatomair deeltje mee te nemen, spreken we van kwantumverstrengeling. Het is het bijzondere geval waarin beide deeltjes alleen maar door één en dezelfde golffunctie beschreven kunnen worden. Ze zijn niet langer aparte entiteiten en hebben geen aparte golffuncties. De verbluffende consequentie is dat het uitvoeren van een meting aan het ene deeltje onmiddellijk effect heeft op de meting van het andere deeltje, hoe ver ze ook van elkaar verwijderd zijn. In dit artikel, het tweede deel van onze miniserie over kwantumverstrengeling, bespreken we de EPR-paradox die Einstein en collega’s naar voren brachten. Daarna bespreken we de stelling van Bell, die natuurkundigen in staat stelde Einsteins voorstel te toetsen. Had Einstein gelijk?</p>
+</div>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div id="fig-spins" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Tekening van een wazige blauwe bol met een pijl die rechtsslidraai aangeeft, naast driedimensionale assen x, y en z op een textuurachtergrond.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-spins-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spins-EN.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figuur&nbsp;1: Een weergave van de spin van een elektron. Let wel: dit is niet hoe een elektron er werkelijk uitziet, noch hoe zijn spin eruitziet. De kwantumwereld is simpelweg te vreemd om accuraat af te beelden met ‘klassieke’ begrippen zoals hier gedaan. We tekenden hier een vaag bolvormig ding dat schijnbaar ronddraait, wat het niet is en wat hij niet doet. Maar het is het beste wat we hebben. Hoewel, het beste dat we hebben is eigenlijk iets anders: een wiskundige uitdrukking, de golffunctie."><img src="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spins-EN.jpg" class="img-fluid figure-img" alt="Tekening van een wazige blauwe bol met een pijl die rechtsslidraai aangeeft, naast driedimensionale assen x, y en z op een textuurachtergrond."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-spins-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;1: Een weergave van de spin van een elektron. Let wel: dit is niet hoe een elektron er werkelijk uitziet, noch hoe zijn spin eruitziet. De kwantumwereld is simpelweg te vreemd om accuraat af te beelden met ‘klassieke’ begrippen zoals hier gedaan. We tekenden hier een vaag bolvormig ding dat schijnbaar ronddraait, wat het niet is en wat hij niet doet. Maar het is het beste wat we hebben. Hoewel, het beste dat we hebben is eigenlijk iets anders: een wiskundige uitdrukking, de golffunctie.
+</figcaption>
+</figure>
+</div>
+</div>
+<section id="korte-samenvatting" class="level1">
+<h1>Korte samenvatting</h1>
+<p>Allereerst een korte samenvatting van de <a href="../../nl/kwantumverstrengeling-niet-lokaliteit-en-de-toestand-van-een-tweedeeltjessysteem/">vorige post</a>:</p>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<ol type="1">
+<li>We gebruikten de eigenschap spin als manier om tussen de twee verstrengelde elektronen te onderscheiden;</li>
+<li>De oriëntatie van de spin van een elektron wordt uitgedrukt als spin omhoog (tegen de klok in) of spin omlaag (met de klok mee) langs de meetas;</li>
+<li>Je kunt naar believen kiezen langs welke as je de spin wilt meten, in drie dimensies;</li>
+<li>Welke as je ook kiest, de uitkomst is altijd spin omhoog of spin omlaag (er bestaat geen spin-een-beetje-naar-rechts, bijvoorbeeld);</li>
+<li>We kunnen deeltjes zodanig verstrengelen dat ze óf altijd tegengestelde spin opleveren óf altijd identieke spin; eenmaal zo geprepareerd wijken ze bij meting nooit af van deze correlatie;</li>
+<li>We gebruikten de tegengesteld-spin-verstrengeling in ons voorbeeld en doen dat hier opnieuw;</li>
+<li>De kwantummechanica stelt dat vóór meting geen van beide elektronen een specifieke spin heeft: de golffunctie bevat alle mogelijke meetuitkomsten, in dit geval met betrekking tot zowel spin omhoog als spin omlaag (wat gekarakteriseerd kan worden als nog geen definitieve spin hebben);<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></li>
+<li>Zodra je de spin van het ene elektron langs een bepaalde as meet, klapt de spin van het andere elektron onmiddellijk naar de tegengestelde oriëntatie langs diezelfde as, ongeacht de ruimtelijke afstand tussen de twee verstrengelde deeltjes.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="de-epr-paradox" class="level1">
+<h1>De EPR-paradox</h1>
+<p>Hoewel Einstein de kwantummechanica begreep als weinig anderen, en terwijl hij deze voorspellingen en resultaten accepteerde, waren de niet-lokale implicaties van kwantumverstrengeling hem een doorn in het oog. Punt 8 van de vorige sectie beviel hem niet. Er lijkt nul tijdsvertraging te zijn tussen het beïnvloeden van een deeltje in Amsterdam (door zijn spin te meten) en het beïnvloeden van zijn verstrengelde deeltje in Boston. Dat schendt een cruciale consequentie van Einsteins speciale relativiteitstheorie: geen signaal of stukje informatie, wat dan ook in dit heelal eigenlijk, kan de lichtsnelheid overschrijden<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> want anders <em>zou causaliteit niet bestaan</em>. Met andere woorden: konden informatie of signalen sneller dan het licht reizen, dan zou een gevolg kunnen plaatsvinden vóórdat zijn oorzaak had plaatsgevonden. Zacht uitgedrukt: dat lijkt niet het heelal waarin jij en ik leven.</p>
+<p>Einstein, Podolsky en Rosen (EPR) hypostuleerden daarom dat er iets anders, iets geheims gaande was in de natuur, ver uit het zicht van theoretische en experimentele natuurkundigen. De kwantummechanica zoals die toen bekend was moest <em>incompleet</em> zijn. Uiteraard erkenden ze de successen ervan, maar als het op kwantumverstrengeling aankwam, beweerden ze dat er iets ontbrak in de theorie van het beschrijven van de natuur via golffuncties.</p>
+<p>Om het schijnbare sneller-dan-licht-signaal op te lossen, stelden ze voor dat er <em>eigenlijk</em> gaande was dat de deeltjes altijd al in een specifieke toestand verkeerden. <em>Toen het elektronenpaar van elkaar werd gescheiden, hadden ze vanaf het begin, vanaf het moment van hun creatie, altijd al óf spin omhoog óf spin omlaag.</em></p>
+<p>Stel dat er een paar handschoenen werd gemaakt. Zoals alle handschoenparen waren ze altijd elkaars tegengestelde wat ‘handigheid’ betreft.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> De één was altijd links, de ander altijd rechts. En was de eerste toevallig rechts, dan was de ander links. (Anders hou je een handschoen van een ander paar vast.)</p>
+<p>Stel dat de machine die het paar maakte elke handschoen in een apart doosje deed. We kunnen niet zien welke handschoen in welk doosje ging totdat we het openmaken. De doosjes werden naar Amsterdam en Boston gestuurd. De experimenteel natuurkundigen openen het doosje in Amsterdam: het is de rechter! En dus <em>weten we nu meteen</em> dat die in Boston de linker is. Geen magie, geen niet-lokaliteit, geen lichtsnelheid-schende streken.</p>
+<div id="fig-gloves" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Illustratie van een wereldbol met transparante doosjes in Boston en Amsterdam, elk met één handschoen, gescheiden door de oceaan.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gloves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Gloves.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figuur&nbsp;2: Een paar handschoenen in aparte doosjes illustreert Einsteins intuïtieve klassieke beeld van verborgen variabelen."><img src="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Gloves.jpg" class="img-fluid figure-img" alt="Illustratie van een wereldbol met transparante doosjes in Boston en Amsterdam, elk met één handschoen, gescheiden door de oceaan."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gloves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;2: Een paar handschoenen in aparte doosjes illustreert Einsteins intuïtieve klassieke beeld van verborgen variabelen.
+</figcaption>
+</figure>
+</div>
+<p>Dit was volgens Einstein en zijn vrienden wat er bij elektronen aan de hand was. Een elektronenpaar had altijd al specifieke spins bij aanvang. Het is pas in Amsterdam en Boston dat we het ‘doosje openen’, oftewel hun spin meten. Het is nu slechts logisch dat je, zodra je weet welke spin het Amsterdamse elektron heeft, <em>onmiddellijk</em> weet welke spin het Bostonse elektron heeft.</p>
+<p>Zo zei Einstein: niet-lokaliteit is een illusie. Het zijn gewoon gewone lokale natuurwetten en een beetje logisch denken. Ten eerste is de spin-oriëntatie slechts voor ons verborgen en niet principieel onzeker. Ten tweede is er geen spookachtige werking op afstand,<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> zoals hij het beroemd omschreef.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
+<p>In het alledaagse jargon noemen natuurkundigen dit een lokale versie van de theorie van de ‘verborgen variabelen’. ‘Verborgen variabelen’ slaan op de dingen die we nog niet kunnen zien (zoals de spin-oriëntatie of andere variabelen die daarop invloed hebben) omdat onze kwantummechanische beschrijving (de golffunctie) incompleet is; ze zijn er echter wél, ze bestáán, ze bestaan niet <em>nog niet</em>, volgens de theorie van de verborgen variabelen.</p>
+</section>
+<section id="de-ongelijkheden-van-bell" class="level1">
+<h1>De ongelijkheden van Bell</h1>
+<p>Helaas overleed Albert Einstein in 1955. En Niels Bohr, de andere grote natuurkundige met wie hij placht te debatteren over de fundamentele aard van de kwantummechanica, overleed in 1962. In beide gevallen te vroeg om het paper van John Stuart Bell uit 1964, “On the Einstein Podolsky Rosen Paradox”, te kunnen lezen.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> Bell realiseerde zich dat Einsteins voorstel in beginsel toetsbaar was. Het leverde een duidelijke voorspelling op, de ongelijkheid van Bell genaamd.</p>
+<p>Hier moeten we aantekenen dat door de jaren heen meer dan één ongelijkheid van Bell door natuurkundigen naar voren is gebracht.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> Om de ongelijkheid van Bell uit te leggen passen we een versie toe van <a href="https://en.wikipedia.org/wiki/N._David_Mermin">David Mermins</a> oorspronkelijke versie, zoals beschreven in zijn fantastische <em>Boojums All the Way Through: Communicating Science in a Prosaic Age</em>.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></p>
+<p>Herinner je uit punt 3 van eerder dat we de spin-oriëntatie van een elektron langs elke willekeurige as kunnen meten. We gaan langs <em>drie</em> assen meten. Deze assen staan onder een hoek van 120° ten opzichte van elkaar.</p>
+<div id="fig-spin-axes" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Illustratie van een centraal wazig deeltje met drie lineaire meetassen gelabeld as 1, as 2 en as 3, gerangschikt onder hoeken van 120 graden.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-spin-axes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-axes-EN.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figuur&nbsp;3: Drie meetassen gescheiden door hoeken van 120 graden."><img src="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-axes-EN.jpg" class="img-fluid figure-img" alt="Illustratie van een centraal wazig deeltje met drie lineaire meetassen gelabeld as 1, as 2 en as 3, gerangschikt onder hoeken van 120 graden."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-spin-axes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;3: Drie meetassen gescheiden door hoeken van 120 graden.
+</figcaption>
+</figure>
+</div>
+<p>De eerste as is de spin-oriëntatie langs de verticale as, die we met de volgende symbolen voor spin omhoog en spin omlaag aanduiden:</p>
+<p><span class="math display">\[\uparrow \quad \downarrow\]</span></p>
+<p>De spin-oriëntaties omhoog en omlaag worden ook langs deze tweede as gemeten:</p>
+<p><span class="math display">\[\nwarrow \quad \searrow\]</span></p>
+<p>En de spin-oriëntaties langs de derde as worden aangeduid met:</p>
+<p><span class="math display">\[\nearrow \quad \swarrow\]</span></p>
+<p>Stel je nu twee verstrengelde elektronen voor die in de ruimte van elkaar gescheiden zijn. De gebruikelijke kwantummechanische beschrijving van elk elektron is dat ze zich in een superpositie van spins omhoog en spins omlaag bevinden voor alle drie de assen.</p>
+<p>Behalve, zegt Einstein, nee, nee, niet echt: verborgen achter het ‘sluier van superpositie’ bevinden ze zich in feite al in definitieve, specifieke spin-oriëntaties voor elk van de drie assen. We weten alleen nog niet welke, totdat we ze meten!</p>
+<p>Hij zegt dat het elektron in Amsterdam <em>mogelijk al in de volgende specifieke spintoestanden verkeert:</em></p>
+<p><span class="math display">\[\left( \uparrow \searrow \swarrow \right)_A\]</span></p>
+<p>Dus langs as 1 is het spin omhoog, langs as 2 spin omlaag en langs as 3 óok spin omlaag.</p>
+<p>Einstein vervolgt dat het verstrengelde elektron in Boston <em>per definitie al in de tegengestelde toestanden moet verkeren:</em></p>
+<p><span class="math display">\[\left( \downarrow \nwarrow \nearrow \right)_B\]</span></p>
+<p>En zo, concludeert Einstein, krijg je zodra je daadwerkelijk in Amsterdam langs de eerste as meet, <em>natuurlijk de tegengestelde spin</em> in Boston. Puur logisch!</p>
+<p>Bells inzicht was dat als je dit hele betoog voor alle mogelijke combinaties zou uitwerken, je een voorspelling kon krijgen van een verhouding van uitkomsten. Dit is hoe dat gaat.</p>
+<p>Ten eerste: meet je in Amsterdam langs as 1, dan betekent dat niet dat je in Boston langs diezelfde as moet meten. Je kunt er prima voor kiezen langs as 3 te meten. Met de twee voorbeelden hierboven zouden je resultaten simpelweg zijn dat je in Amsterdam spin omhoog krijgt en in Boston óok spin omhoog:</p>
+<p><span class="math display">\[\left( \uparrow \right)_A \text{ en } \left( \nearrow \right)_B\]</span></p>
+<p>Bell betoogde vervolgens: tel je het aantal keren dat je op deze manier de combinaties omhoog-omhoog, omlaag-omlaag en uiteraard omhoog-omlaag en omlaag-omhoog krijgt, dan zou je verhoudingen van deze combinaties moeten krijgen die met het experiment overeenkomen. Komen die verhoudingen echter níet uit de experimenten, dan is Einsteins hypothese onjuist. In dat geval is er iets heel anders aan de hand. De elektronen waren <em>niet</em> al in een specifieke toestand, wat op zijn beurt betekent dat <em>het niet-lokale meeteffect bij kwantumverstrengeling wel degelijk bestaat!</em></p>
+</section>
+<section id="de-stelling-van-bell" class="level1">
+<h1>De stelling van Bell</h1>
+<p>Laten we ze allemaal bij elkaar zetten. Neem eerst ons voorbeeld hierboven:</p>
+<p><span class="math display">\[\left( \uparrow \searrow \swarrow \right)_A \quad \text{en} \quad \left( \downarrow \nwarrow \nearrow \right)_B\]</span></p>
+<p>Meet je in Amsterdam langs as 1 en in Boston langs as 1, dan krijg je spin omhoog, spin omlaag. Meet je in Amsterdam langs as 1 en in Boston langs as 2, dan krijg je spin omhoog, spin omhoog. En zo verder, enzovoort! We hebben het in een tabel gezet:</p>
+<div style="width: 60%; margin: 1.5rem auto;">
+<div id="fig-combinations" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Handgeschreven 3-bij-3-raster met detectorcombinaties voor waarnemers A en B over drie meetassen.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-combinations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-01.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figuur&nbsp;4: Alle negen meet-ascombinaties tussen Amsterdam (A) en Boston (B)."><img src="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-01.jpg" class="img-fluid figure-img" alt="Handgeschreven 3-bij-3-raster met detectorcombinaties voor waarnemers A en B over drie meetassen."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-combinations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;4: Alle negen meet-ascombinaties tussen Amsterdam (A) en Boston (B).
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Hier zie je alle mogelijke combinaties van meetuitkomsten langs de drie mogelijke assen van de elektronen in Amsterdam (A) en Boston (B). We gebruikten U voor spin omhoog en D voor spin omlaag.</p>
+<p>Bell zegt vervolgens: als Einstein gelijk had en de toestanden van de spin-oriëntaties langs deze drie assen waren er al, dan zijn dit de verwachte uitkomsten.</p>
+<p>Laten we ons richten op het aantal UD- of DU-combinaties, oftewel op het aantal keren dat we tegengestelde spin-oriëntaties aantreffen, ongeacht langs welke assen ze gemeten zijn. We hebben ze geel gemarkeerd.</p>
+<div style="width: 60%; margin: 1.5rem auto;">
+<div id="fig-comb-02" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Een 3-bij-3-raster met vijf cellen geel gemarkeerd, combinaties aangevend waarbij spinmetingen tegengestelde resultaten opleveren (UD of DU).">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-comb-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-02.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figuur&nbsp;5: Tegengestelde spin-uitkomsten geel gemarkeerd voor de eerste toestandsconfiguratie."><img src="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-02.jpg" class="img-fluid figure-img" alt="Een 3-bij-3-raster met vijf cellen geel gemarkeerd, combinaties aangevend waarbij spinmetingen tegengestelde resultaten opleveren (UD of DU)."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-comb-02-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;5: Tegengestelde spin-uitkomsten geel gemarkeerd voor de eerste toestandsconfiguratie.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Precies vijf van de negen keer vind je tegengestelde spinrichtingen.</p>
+<p>Laten we andere spincombinaties controleren. Stel dat het elektron in Amsterdam stiekem in de volgende spintoestanden verkeert, <span class="math inline">\(\left( \downarrow \nwarrow \swarrow \right)_A\)</span>, en het elektron in Boston dan de tegengestelde is, <span class="math inline">\(\left( \uparrow \searrow \nearrow \right)_B\)</span>. Tellen we opnieuw het aantal keren dat we tegengestelde spins krijgen, dan vinden we, weer, vijf van de negen.</p>
+<div style="width: 60%; margin: 1.5rem auto;">
+<div id="fig-comb-03" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Een 3-bij-3-raster voor een andere spintoewijzing met vijf cellen geel gemarkeerd voor tegengestelde spin-uitkomsten.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-comb-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-03.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figuur&nbsp;6: Tegengestelde spin-uitkomsten geel gemarkeerd voor een alternatieve toestandsconfiguratie."><img src="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-03.jpg" class="img-fluid figure-img" alt="Een 3-bij-3-raster voor een andere spintoewijzing met vijf cellen geel gemarkeerd voor tegengestelde spin-uitkomsten."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-comb-03-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;6: Tegengestelde spin-uitkomsten geel gemarkeerd voor een alternatieve toestandsconfiguratie.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Stel, puur voor de volledigheid, dat die in Amsterdam volledig spin omlaag is, <span class="math inline">\(\left( \downarrow \searrow \swarrow \right)_A\)</span>, en die in Boston zijn tegengestelde, <span class="math inline">\(\left( \uparrow \nwarrow \nearrow \right)_B\)</span>. In dat geval zouden we in negen van de negen keer tegengestelde spins krijgen.</p>
+<div style="width: 60%; margin: 1.5rem auto;">
+<div id="fig-comb-04" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Een 3-bij-3-raster met alle negen cellen geel gemarkeerd, 100 procent tegengestelde spin-uitkomsten representerend.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-comb-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-04.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figuur&nbsp;7: Alle negen uitkomsten leveren tegengestelde spins op wanneer de begintoestanden volledig uniform zijn."><img src="../../posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-04.jpg" class="img-fluid figure-img" alt="Een 3-bij-3-raster met alle negen cellen geel gemarkeerd, 100 procent tegengestelde spin-uitkomsten representerend."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-comb-04-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;7: Alle negen uitkomsten leveren tegengestelde spins op wanneer de begintoestanden volledig uniform zijn.
+</figcaption>
+</figure>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>En zo stelt deze specifieke ongelijkheid van Bell dat de kans (<span class="math inline">\(P\)</span>) op het vinden van tegengestelde spins langs alle drie de assen minstens <span class="math inline">\(\dfrac{5}{9}\)</span> oftewel ~55,6% is (en hoogstens 1 oftewel 100%). Met andere woorden:</p>
+<p><span class="math display">\[P(\text{tegengesteld}) \geq \dfrac{5}{9}.\]</span></p>
+<p>Wordt deze ongelijkheid door het experiment geschonden, dan is de onderliggende lokale theorie van verborgen variabelen bewezen onjuist.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="experimentele-uitkomsten" class="level1">
+<h1>Experimentele uitkomsten</h1>
+<p>In de afgelopen decennia zijn vele experimenten uitgevoerd om meerdere versies van de ongelijkheid van Bell te toetsen. Meestal betroffen deze tests fotonen in plaats van elektronen en metingen van polarisatie in plaats van spin.</p>
+<p>Stuart Freedman en John Clauser voerden in 1972 de eerste experimentele Bell-test uit, toetsend een versie van de zogenaamde CH74-ongelijkheid.<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
+<p>De meest gevierde test werd in 1982 uitgevoerd door Alain Aspect en collega’s. Zoals Bell oorspronkelijk had voorgesteld, konden ze de twee detectors willekeurig van meetoriëntatie laten wisselen terwijl de verstrengelde fotonen onderweg waren, wat elke sneller-dan-licht-communicatie tussen de detectors uitsloot.<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a></p>
+<p>Bij alle tests werden de ongelijkheden van Bell ondubbelzinnig geschonden. In plaats daarvan was de statistische uitkomst volledig congruent met de voorspellingen van de kwantummechanica. De conclusie is onontkoombaar: Einsteins lokale theorie van verborgen variabelen was onjuist. Er is niets lokaals aan het meten van verstrengelde deeltjes.</p>
+<p>In onze specifieke drie-as-opstelling onder hoeken van 120° voorspelt de kwantummechanica dat de kans op het meten van tegengestelde spins langs willekeurig gekozen assen gelijk is aan:</p>
+<p><span class="math display">\[P(\text{tegengesteld}) = \cos^2\left(\frac{120^\circ}{2}\right) = \cos^2(60^\circ) = \left(\frac{1}{2}\right)^2 = 0.25 \quad (25\%),\]</span></p>
+<p>oftewel 50% over de bijpassende en niet-bijpassende deelverzamelingen, wat duidelijk de klassieke ondergrens van <span class="math inline">\(\dfrac{5}{9} \approx 55.6\%\)</span> schendt.</p>
+</section>
+<section id="conclusies" class="level1">
+<h1>Conclusies</h1>
+<p>In de kwantummechanica hebben deeltjes die nog niet gemeten zijn geen definitieve, specifieke toestand. In plaats daarvan worden ze het best beschreven door een golffunctie die alle mogelijke toekomstige toestanden omvat die ze eenmaal gemeten kunnen aannemen.</p>
+<p>Wanneer een deeltje alleen in tandem met een ander deeltje beschreven kan worden, oftewel wanneer beide deeltjes alleen door één en dezelfde golffunctie beschreven kunnen worden, zijn ze maximaal kwantumverstrengeld.<a href="#fn12" class="footnote-ref" id="fnref12" role="doc-noteref"><sup>12</sup></a></p>
+<p>Als hun verstrengeling inhoudt dat hun spins altijd op een bepaalde manier met elkaar correleren, hetzij identieke spins hetzij tegengestelde spins, dan heeft een meting aan het ene deeltje, waardoor het in één van de mogelijke definitieve toestanden klapt, een <em>onmiddellijk</em> effect op de toestand van het andere deeltje: het stort ter plekke in de correlerende, definitieve toestand.</p>
+<p>Einstein vond dit niets, want het leek te impliceren dat signalen sneller dan het licht tussen deeltjes reisden. Hij postuleerde dat deeltjes altijd al in definitieve toestanden verkeerden vanaf het moment dat ze gescheiden werden, waarbij de natuur die waarden simpelweg voor ons verborgen hield.</p>
+<p>John Bell toonde aan dat Einsteins hypothese tot meetbare statistische grenzen leidt. Decennia van experimentele tests bevestigden dat de natuur deze grenzen schendt. Deeltjes dragen geen vooraf bepaalde lokale eigenschappen met zich mee vóór waarneming.</p>
+<p>En als dat waar is, dan is niet-lokaliteit een inherent kenmerk van de kwantummechanica.</p>
+<p>Niemand kent het ultieme fysische mechanisme hierachter. Theoretische modellen die dit verkennen omvatten niet-lokale verborgen variabelen (zoals de pilootgolftheorie van De Broglie-Bohm) en moderne meetkundige conjecturen zoals ER=EPR van Juan Maldacena en Leonard Susskind.</p>
+<p>Einsteins ongemak met deze intrinsieke onbepaaldheid leidde tot zijn beroemde uitspraak: “God does not play dice.”</p>
+<p>Maar alle experimenten tot op heden suggereren dat de natuur wél dobbelt, en ze werpt de dobbelstenen daar waar klassieke intuïtie ze niet meer volgen kan.</p>
+<hr>
+<section id="afbeeldingscredits-en-referenties" class="level3">
+<h3 class="anchored" data-anchor-id="afbeeldingscredits-en-referenties">Afbeeldingscredits en referenties</h3>
+<ul>
+<li><em>Afbeelding bovenaan: theoretisch natuurkundige John Stewart Bell bij CERN, juni 1982. Foto: CERN (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</em></li>
+<li><em>Spinillustratie en handschoendiagram door KJ Runia.</em></li>
+</ul>
+
+
+</section>
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Voetnoten</h2>
+
+<ol>
+<li id="fn1"><p>Analoog toonde het <a href="../../nl/het-dubbelspleetexperiment/">dubbelspleetexperiment</a> aan dat deeltjes vóór meting nog geen specifieke locatie hebben.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Of, als hun verstrengeling zodanig was geprepareerd dat ze altijd identieke spin hebben, dan zou het andere elektron onmiddellijk naar de identieke spin-oriëntatie langs dezelfde meetas klappen.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>In een vacuüm.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>‘Handigheid’ is in deze context een vorm van de meer gegeneraliseerde term <a href="https://en.wikipedia.org/wiki/Chirality">chiraliteit</a>.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>In het Duits schreef hij <em>spukhafte Fernwirkung</em>.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Einstein, A., Podolsky, B. and Rosen, N. (1935) “Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?”, <em>Physical Review</em>, 47(10), pp.&nbsp;777–780. doi: <a href="https://doi.org/10.1103/PhysRev.47.777">10.1103/PhysRev.47.777</a>.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Bell, J. S. (1964) “On the Einstein Podolsky Rosen Paradox”, <em>Physics Physique Fizika</em>, 1(3), pp.&nbsp;195–200. doi: <a href="https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195">10.1103/PhysicsPhysiqueFizika.1.195</a>.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>Naast zijn <a href="https://en.wikipedia.org/wiki/Bell's_theorem#Original_Bell's_inequality">oorspronkelijke ongelijkheid</a> is er bijvoorbeeld de veelgebruikte <a href="https://en.wikipedia.org/wiki/CHSH_inequality">CHSH-ongelijkheid</a>.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>Mermin, N. D. (1990) <em>Boojums all the way through: communicating science in a prosaic age</em>. Cambridge: Cambridge University Press.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p>Freedman, S. J. and Clauser, J. F. (1972) “Experimental Test of Local Hidden-Variable Theories”, <em>Physical Review Letters</em>, 28(14), pp.&nbsp;938–941. doi: <a href="https://doi.org/10.1103/PhysRevLett.28.938">10.1103/PhysRevLett.28.938</a>.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p>Aspect, A., Dalibard, J. and Gérard, R. (1982) “Experimental Test of Bell’s Inequalities Using Time-Varying Analyzers”, <em>Physical Review Letters</em>, 49(25), pp.&nbsp;1804–1807. doi: <a href="https://doi.org/10.1103/PhysRevLett.49.1804">10.1103/PhysRevLett.49.1804</a>.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn12"><p>In de echte wereld interactieert macroscopische materie continu met biljoenen omringende deeltjes, wat onmiddellijke kwantumdecoherentie veroorzaakt die macroscopische systemen verhindert verstrengelde toestanden te behouden.<a href="#fnref12" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/opencurve\.info");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>
+(() => {
+  // Taalwisselaar in de navbar. Op NL-pagina's wordt de "NL"-link
+  // een "EN"-link naar de Engelse tegenhanger; op EN-pagina's wijst
+  // de "NL"-link naar de Nederlandse tegenhanger. Dekoppeling loopt
+  // via slug-map.json; zonder entry valt de link terug op de
+  // homepage van de andere taal.
+  const link = Array.from(document.querySelectorAll('a.nav-link'))
+    .find(a => ['NL', 'EN'].includes(a.querySelector('.menu-text')?.textContent.trim()));
+  if (!link) return;
+  const span = link.querySelector('.menu-text');
+  const norm = p => {
+    let q = p.replace(/\/index\.html$/, '/');
+    if (!q.endsWith('/')) q += '/';
+    return q;
+  };
+  const key = norm(window.location.pathname);
+  const isNL = key === '/nl/' || key.startsWith('/nl/');
+  // Navbar vertalen op NL-pagina's: labels én bestemmingen.
+  if (isNL) {
+    const NL_NAV = {
+      'Articles': ['Artikelen', '/nl/'],
+      'Mathematics': ['Wiskunde', '/nl/wiskunde.html'],
+      'Physics': ['Natuurkunde', '/nl/natuurkunde.html'],
+      'About / Privacy Policy': ['Over mij / privacyverklaring', '/nl/about.html'],
+    };
+    document.querySelectorAll('a.nav-link').forEach(a => {
+      const s = a.querySelector('.menu-text');
+      const t = s && s.textContent.trim();
+      if (t && NL_NAV[t]) {
+        s.textContent = NL_NAV[t][0];
+        a.setAttribute('href', NL_NAV[t][1]);
+      }
+    });
+  }
+  fetch('/slug-map.json')
+    .then(r => r.ok ? r.json() : {})
+    .catch(() => ({}))
+    .then(map => {
+      const target = map[key];
+      // Een .html-URL mag geen trailing slash hebben (dat is een
+      // bestand, geen map); strip die zodat een foute map-entry de
+      // navbar niet breekt.
+      const cleanTarget = target ? target.replace(/\.html\/$/, '.html') : target;
+      if (isNL) {
+        span.innerHTML = '<img src="/flags/gb.svg" class="nav-flag" alt=""> EN';
+        link.setAttribute('href', cleanTarget || '/index.html');
+      } else {
+        link.setAttribute('href', cleanTarget || '/nl/');
+      }
+      // hreflang: koppel de taalversies van deze pagina in de
+      // <head> (self, tegenhanger, x-default) voor SEO.
+      const selfPath = window.location.pathname;
+      const canon = p => p.replace(/\.html\/$/, '.html');
+      const abs = p => 'https://opencurve.info' + canon(p);
+      const mk = (lang, href) => {
+        const l = document.createElement('link');
+        l.rel = 'alternate';
+        l.hreflang = lang;
+        l.href = href;
+        document.head.appendChild(l);
+      };
+      mk(isNL ? 'nl' : 'en', abs(selfPath));
+      if (target) {
+        mk(isNL ? 'en' : 'nl', abs(target));
+        if (!isNL) mk('x-default', abs(target));
+      }
+    });
+})();
+</script>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

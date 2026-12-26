@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2020-04-27">
+<meta name="description" content="Waarom één van de simpelste wiskundige regels nog altijd één van de moeilijkste is om te bewijzen">
+
+<title>Het vermoeden van Collatz</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../OpenCurveFavicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-da7e86903c5fe4a452363fffe26f908e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo light-content">
+    <img src="../../logo-horizontal.png" alt="OpenCurve: A bit of maths and physics for everyone" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Articles</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../mathematics.html"> 
+<span class="menu-text">Mathematics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../physics.html"> 
+<span class="menu-text">Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About / Privacy Policy</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../nl/index.html"> 
+<span class="menu-text"><img src="../../flags/nl.svg" class="nav-flag" alt=""> NL</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul>
+  <li><a href="#de-regels" id="toc-de-regels" class="nav-link active" data-scroll-target="#de-regels">De regels</a></li>
+  <li><a href="#voorbeeld" id="toc-voorbeeld" class="nav-link" data-scroll-target="#voorbeeld">Voorbeeld</a></li>
+  <li><a href="#visualisatie" id="toc-visualisatie" class="nav-link" data-scroll-target="#visualisatie">Visualisatie</a></li>
+  <li><a href="#de-visualisatie-van-edmund-harriss" id="toc-de-visualisatie-van-edmund-harriss" class="nav-link" data-scroll-target="#de-visualisatie-van-edmund-harriss">De visualisatie van Edmund Harriss</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Het vermoeden van Collatz</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">wiskunde</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Waarom één van de simpelste wiskundige regels nog altijd één van de moeilijkste is om te bewijzen
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Publicatiedatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">27 april 2020</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="column-screen">
+<p><img src="../../posts/the-collatz-conjecture/featured-image-collatz-harriss.webp" class="nolightbox" alt="Abstracte organische, op zeeschepsels lijkende vertakkende structuur die de banen van Collatzreeksen voorstelt" style="width: 100%;"></p>
+</div>
+
+<div class="no-row-height column-margin column-container"><div class="">
+<div class="author-sidebar">
+<p><a href="../../kj_photo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../../kj_photo.png" class="author-photo img-fluid"></a></p>
+<div class="author-name">
+<p><a href="../../nl/about.html"><strong>KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA</strong></a></p>
+</div>
+<div class="author-bio">
+<p>Heeft een Bachelor of Science (Honours)-graad in de wiskunde en de natuurkunde behaald aan de School of Mathematics and Statistics en de School of Physical Sciences van The Open University in Milton Keynes, Verenigd Koninkrijk. Studeert momenteel voor een MSc in de wiskunde met een sterke oriëntatie op theoretische natuurkunde (toegepaste wiskunde). Is lid van het Institute of Physics (IOP) en associate member van het Institute of Mathematics and its Applications (IMA).</p>
+</div>
+</div>
+</div></div><div class="lead-in">
+<p>Dit vermoeden is waarschijnlijk één van de makkelijkst te begrijpen uit de geschiedenis van de wiskunde die nog niet bewezen is. De schoonheid ervan is dat een leerling uit de bovenbouw van de basisschool de berekeningen best zou kunnen doen, terwijl tot op heden zelfs de grootste wiskundige geesten niet hebben kunnen bewijzen of en waarom het vermoeden van Collatz waar is of niet. Van de grote, in 1996 overleden Hongaarse wiskundige Paul Erdős wordt het citaat toegeschreven: “Mathematics may not be ready for such problems.”<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+</div>
+<section id="de-regels" class="level1">
+<h1>De regels</h1>
+<p>Er is enige controverse over of de productieve Duitse wiskundige Lothar Collatz in 1937, twee jaar na zijn promotie, daadwerkelijk de eerste was die op het idee kwam. Het staat ook bekend als het ‘<span class="math inline">\(3n + 1\)</span>-probleem’, het vermoeden van Ulam, het probleem van Kakutani, het vermoeden van Thwaites, het algoritme van Hasse, of het probleem van Syracuse. Had je de indruk dat de meeste van deze namen naar andere, echte personen verwijzen, dan heb je gelijk.</p>
+<p>Aangezien de regels van het vermoeden zo simpel zijn, is het goed mogelijk dat veel mensen onafhankelijk van elkaar hetzelfde idee hebben gehad.</p>
+<p>Dit zijn de regels:</p>
+<ol type="1">
+<li>Neem een willekeurig positief geheel getal, een positief geheel getal, zoals dat heet.</li>
+<li>Doe één van de volgende dingen:
+<ul>
+<li>is het getal even, deel dan door 2;</li>
+<li>is het getal oneven, vermenigvuldig dan met 3 en tel er 1 bij op.</li>
+</ul></li>
+<li>Neem de uitkomst en doe één van de volgende dingen:
+<ul>
+<li>is de uitkomst 1, stop dan;</li>
+<li>is de uitkomst niet 1, ga dan terug en doe stap 2 opnieuw, maar deze keer met de uitkomst als startgetal voor één van de twee bewerkingen, enzovoort.</li>
+</ul></li>
+</ol>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>Het vermoeden van Collatz luidt als volgt: vanaf welk positief geheel getal je ook start, ongeacht het aantal stappen, je zult altijd 1 als einduitslag krijgen.</p>
+</div>
+</div>
+</div>
+<p><em>(Merk op dat je, zou je de stappen met 1 blijven uitvoeren, in slechts drie stappen zou terugkomen op 1, tot in der eeuwigheid. Dat is gewoon saai en zinloos, dus stop bij 1.)</em></p>
+</section>
+<section id="voorbeeld" class="level1">
+<h1>Voorbeeld</h1>
+<p>Laten we het uitproberen. We starten met 10:</p>
+<ul>
+<li>10 is even; gedeeld door 2 is 5.</li>
+<li>5 is oneven; maal 3 plus 1 is 16.</li>
+<li>16 is even; gedeeld door 2 is 8.</li>
+<li>8 is even; gedeeld door 2 is 4.</li>
+<li>4 is even; gedeeld door 2 is 2.</li>
+<li>2 is even; gedeeld door 2 is 1. We zijn er!</li>
+</ul>
+<p>Dat kostte ons 6 stappen. Je kunt zelf een paar getallen proberen als je wilt. Nou ja, laat je computer, mobiele telefoon of tablet het saaie werk maar doen, wat kan via <a href="https://tools.opencurve.info/collatzconjecture/">onze online calculator</a>.</p>
+</section>
+<section id="visualisatie" class="level1">
+<h1>Visualisatie</h1>
+<p>Zoals je vermoedelijk via de link hierboven zag, kunnen we de stappen die het Collatzalgoritme voortbrengt ook visualiseren. We tonen snel een paar alternatieven voordat we doorgaan naar de beroemdste, de <a href="#de-visualisatie-van-edmund-harriss">visualisatie van Edmund Harriss</a> (waarvoor we een JavaScript-applet schreven, joehoe!).</p>
+<p>Stel dat we het verloop van de uitkomsten van ons voorbeeld plotten. We startten met 10. Zoals je ziet fluctueren de waarden wat voordat ze naar 1 dalen:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-collatz-conjecture/10-progression.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Verloopplot van de Collatzreeks beginnend bij 10"><img src="../../posts/the-collatz-conjecture/10-progression.png" class="img-fluid figure-img" alt="Verloopplot van de Collatzreeks beginnend bij 10"></a></p>
+<figcaption>Verloopplot van de Collatzreeks beginnend bij 10</figcaption>
+</figure>
+</div>
+<p>Kijk eens naar de volgende. We startten bij 8000. Het numerieke verloop is:</p>
+<p><span class="math display">\[8000 \to 4000 \to 2000 \to 1000 \to 500\]</span> <span class="math display">\[\to 250 \to 125 \to 376 \to 188 \to 94\]</span> <span class="math display">\[\to 47 \to 142 \to 71 \to 214 \to \dots\]</span> <span class="math display">\[\to 4 \to 2 \to 1\]</span></p>
+<p>Dat zijn veel getallen voordat het algoritme tot 1 leidt. Honderdenveertien stappen, om precies te zijn. Dit is hoe het eruitziet:</p>
+<div style="width: 80%; margin: 1.5rem auto;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-collatz-conjecture/8000-progression.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Verloopplot van de Collatzreeks beginnend bij 8000"><img src="../../posts/the-collatz-conjecture/8000-progression.png" class="img-fluid figure-img" alt="Verloopplot van de Collatzreeks beginnend bij 8000"></a></p>
+<figcaption>Verloopplot van de Collatzreeks beginnend bij 8000</figcaption>
+</figure>
+</div>
+</div>
+<p>Zoals je ziet fluctueert de hele plot behoorlijk. Het is, eerlijk gezegd, een beetje een rommelige boel. Er is geen duidelijk patroon anders dan dat het uiteindelijk naar 1 convergeert. Aangezien de waarden heel snel behoorlijk groot kunnen worden, plotten we dezelfde grafiek in een semi-logaritmisch raster. De <span class="math inline">\(y\)</span>-as is logaritmisch, de <span class="math inline">\(x\)</span>-as blijft lineair.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-collatz-conjecture/8000-progression-semi-log.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Verloopplot van de reeks beginnend bij 8000 op een semi-logaritmische schaal"><img src="../../posts/the-collatz-conjecture/8000-progression-semi-log.png" class="img-fluid figure-img" alt="Verloopplot van de reeks beginnend bij 8000 op een semi-logaritmische schaal"></a></p>
+<figcaption>Verloopplot van de reeks beginnend bij 8000 op een semi-logaritmische schaal</figcaption>
+</figure>
+</div>
+<p>Puur om onszelf te amuseren, laten we de stapvolgorde omkeren, zodat de plot gespiegeld wordt en convergeert naar de waarde 1 in de linksonderhoek:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-collatz-conjecture/8000-progression-semi-log-reversed.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Omgekeerde verloopplot op semi-logaritmische schaal, convergerend naar 1"><img src="../../posts/the-collatz-conjecture/8000-progression-semi-log-reversed.jpg" class="img-fluid figure-img" alt="Omgekeerde verloopplot op semi-logaritmische schaal, convergerend naar 1"></a></p>
+<figcaption>Omgekeerde verloopplot op semi-logaritmische schaal, convergerend naar 1</figcaption>
+</figure>
+</div>
+<p>Aangezien we niet weten hoeveel stappen het kan duren voordat een reeks getallen eindigt op 1, veranderen we ook de <span class="math inline">\(x\)</span>-as naar een logaritmische schaal. We krijgen dit:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-collatz-conjecture/8000-progression-log-reversed.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Omgekeerde verloopplot met beide assen op logaritmische schalen"><img src="../../posts/the-collatz-conjecture/8000-progression-log-reversed.jpg" class="img-fluid figure-img" alt="Omgekeerde verloopplot met beide assen op logaritmische schalen"></a></p>
+<figcaption>Omgekeerde verloopplot met beide assen op logaritmische schalen</figcaption>
+</figure>
+</div>
+<p>Met deze kunnen we waarschijnlijk een heleboel reksen visualiseren! Tot slot plotten we nu een <em>reeks van reeksen</em>!</p>
+<p>Ten eerste lieten we onze JavaScript-applet de reeks berekenen beginnend bij 10000. Daarna lieten we hem de reeks berekenen beginnend bij 9999. Enzovoort, omlaag, tot hij bij 4 komt. En dat alles vervolgens in één keer plotten! Om te voorkomen dat het te dicht wordt, omdat verschillende reksen elkaar overlappen, voegen we aan elke plot wat transparantie toe. Is hetzelfde ‘pad’ gevolgd, dan verschijnt dat pad ‘donkerder’. Dit is het resultaat:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-collatz-conjecture/10000-progression-log-reversed.PNG" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Overlay-plot van Collatzreeksbanen van 4 tot 10000 op dubbel logaritmische schaal"><img src="../../posts/the-collatz-conjecture/10000-progression-log-reversed.PNG" class="img-fluid figure-img" alt="Overlay-plot van Collatzreeksbanen van 4 tot 10000 op dubbel logaritmische schaal"></a></p>
+<figcaption>Overlay-plot van Collatzreeksbanen van 4 tot 10000 op dubbel logaritmische schaal</figcaption>
+</figure>
+</div>
+<p>Dit wordt bijna een vorm van kunst. Zou je deze plot inlijsten, zonder de titels, assen en schalen, alleen de plot, dan heb je een geometrisch kunstwerk met als titel ‘Het vermoeden van Collatz’ of zoiets.</p>
+<p>Met <a href="https://tools.opencurve.info/collatzconjecture/collatzcollection.html">deze applet</a> kun je je eigen ‘kunst’ genereren zoals hierboven.</p>
+</section>
+<section id="de-visualisatie-van-edmund-harriss" class="level1">
+<h1>De visualisatie van Edmund Harriss</h1>
+<p><a href="https://maxwelldemon.com/">Edmund Harriss</a>, een wiskundige werkzaam aan de University of Arkansas, bedacht een prachtige visualisatie van verlopen van Collatzreeksen, die <a href="https://youtu.be/LqKpkdRRLZw">te zien was</a> op het wiskundige YouTube-kanaal Numberphile.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../posts/the-collatz-conjecture/screenshot-Collatz-Numberphile.jpeg" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Een screenshot van de video van Numberphile met een deels handgemaakte versie van de visualisatie van Edmund Harriss"><img src="../../posts/the-collatz-conjecture/screenshot-Collatz-Numberphile.jpeg" class="img-fluid figure-img" alt="Een screenshot van de video van Numberphile met een deels handgemaakte versie van de visualisatie van Edmund Harriss"></a></p>
+<figcaption>Een screenshot van de video van Numberphile met een deels handgemaakte versie van de visualisatie van Edmund Harriss</figcaption>
+</figure>
+</div>
+<p>De visualisatieregels zijn simpel. Terwijl het algoritme de Collatzregels doorloopt, gaat het als volgt: is de huidige stap twee keer de waarde van de volgende stap, roteer dan een vaste hoeveelheid met de klok mee, anders roteer de helft van die vaste hoeveelheid tegen de klok in (en, wederom, stop bij waarde 1).</p>
+<p>Het resultaat is een bundel draden die lijkt op een of ander organisch wezen: rommelig en schijnbaar gerandomiseerd binnen zekere randvoorwaarden, net als de natuur.</p>
+<p>We schreven een JavaScript-applet die een benadering van zijn visualisatie produceert, die gebruikt is om de kopafbeelding te genereren. Je kunt hem <a href="https://tools.opencurve.info/collatzconjecture/collatz-harriss.html">hier</a> zelf proberen.</p>
+<p>Nu we op verschillende manieren het rommelige karakter hebben gevisualiseerd waarin Collatzreeksen verlopen, is het misschien niet verrassend dat het lastig is gebleken de code te kraken. Nou ja, de onderliggende wiskundige code dan, niet de JavaScript-code.</p>
+<hr>
+
+
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Voetnoten</h2>
+
+<ol>
+<li id="fn1"><p>Guy, Richard K. (2004). “E17: Permutation Sequences”. <em>Unsolved problems in number theory</em> (3rd ed.). Springer-Verlag. pp.&nbsp;336–7. ISBN 0-387-20860-7. Zbl <a href="https://zbmath.org/?format=complete&amp;q=an:1058.11001">1058.11001</a>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/opencurve\.info");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>
+(() => {
+  // Taalwisselaar in de navbar. Op NL-pagina's wordt de "NL"-link
+  // een "EN"-link naar de Engelse tegenhanger; op EN-pagina's wijst
+  // de "NL"-link naar de Nederlandse tegenhanger. Dekoppeling loopt
+  // via slug-map.json; zonder entry valt de link terug op de
+  // homepage van de andere taal.
+  const link = Array.from(document.querySelectorAll('a.nav-link'))
+    .find(a => ['NL', 'EN'].includes(a.querySelector('.menu-text')?.textContent.trim()));
+  if (!link) return;
+  const span = link.querySelector('.menu-text');
+  const norm = p => {
+    let q = p.replace(/\/index\.html$/, '/');
+    if (!q.endsWith('/')) q += '/';
+    return q;
+  };
+  const key = norm(window.location.pathname);
+  const isNL = key === '/nl/' || key.startsWith('/nl/');
+  // Navbar vertalen op NL-pagina's: labels én bestemmingen.
+  if (isNL) {
+    const NL_NAV = {
+      'Articles': ['Artikelen', '/nl/'],
+      'Mathematics': ['Wiskunde', '/nl/wiskunde.html'],
+      'Physics': ['Natuurkunde', '/nl/natuurkunde.html'],
+      'About / Privacy Policy': ['Over mij / privacyverklaring', '/nl/about.html'],
+    };
+    document.querySelectorAll('a.nav-link').forEach(a => {
+      const s = a.querySelector('.menu-text');
+      const t = s && s.textContent.trim();
+      if (t && NL_NAV[t]) {
+        s.textContent = NL_NAV[t][0];
+        a.setAttribute('href', NL_NAV[t][1]);
+      }
+    });
+  }
+  fetch('/slug-map.json')
+    .then(r => r.ok ? r.json() : {})
+    .catch(() => ({}))
+    .then(map => {
+      const target = map[key];
+      // Een .html-URL mag geen trailing slash hebben (dat is een
+      // bestand, geen map); strip die zodat een foute map-entry de
+      // navbar niet breekt.
+      const cleanTarget = target ? target.replace(/\.html\/$/, '.html') : target;
+      if (isNL) {
+        span.innerHTML = '<img src="/flags/gb.svg" class="nav-flag" alt=""> EN';
+        link.setAttribute('href', cleanTarget || '/index.html');
+      } else {
+        link.setAttribute('href', cleanTarget || '/nl/');
+      }
+      // hreflang: koppel de taalversies van deze pagina in de
+      // <head> (self, tegenhanger, x-default) voor SEO.
+      const selfPath = window.location.pathname;
+      const canon = p => p.replace(/\.html\/$/, '.html');
+      const abs = p => 'https://opencurve.info' + canon(p);
+      const mk = (lang, href) => {
+        const l = document.createElement('link');
+        l.rel = 'alternate';
+        l.hreflang = lang;
+        l.href = href;
+        document.head.appendChild(l);
+      };
+      mk(isNL ? 'nl' : 'en', abs(selfPath));
+      if (target) {
+        mk(isNL ? 'en' : 'nl', abs(target));
+        if (!isNL) mk('x-default', abs(target));
+      }
+    });
+})();
+</script>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>
