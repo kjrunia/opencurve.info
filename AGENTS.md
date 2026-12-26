@@ -52,7 +52,8 @@ zijn in het Engels; de repository is van de auteur (kjrunia).
 
 ## Nederlandstalige sectie (nl/)
 
-Stand: 26 december 2026 — aanwezig in de working tree, nog niet gecommit.
+Stand: 26 december 2026 — **gepubliceerd** op https://opencurve.info
+(main `a08c98d`, gh-pages `49e8316`).
 
 ### Doel en aanpak
 
@@ -164,8 +165,9 @@ NL-slug van de Kopenhaagse post was al als `/nl/`-alias op de Engelse post
 gebruikt; die aliases zijn uit de frontmatter van de Engelse post
 verwijderd en de echte NL-pagina claimt die URL's nu. Inmiddels gold hetzelfde voor álle NL-posts die een bestaande `/nl/`-alias-slug hergebruiken (bewijs-dat-wortel-2-irrationaal-is t/m happy-birthday-mr-einstein-happy-pi-day-to-you); bij elk van die artikelen zijn de `/nl/`-aliases uit de Engelse frontmatter verwijderd.
 
-**Status (26-12-2026): ALLE artikelen zijn vertaald.** Alle 40 NL-posts
-bestaan; `slug-map.json` bevat 40 paren (beide richtingen). Let op: de
+**Status (26-12-2026): ALLE artikelen zijn vertaald én gepubliceerd.**
+Alle 40 NL-posts bestaan; `slug-map.json` bevat 44 paren / 88 entries
+(40 artikelen + homepages + about + 2 categoriepagina's, beide richtingen). Let op: de
 EN-bron `posts/the-formula-that-got-albert-einstein-the-nobel-prize/`
 heeft een `index.md` (gewone Markdown) in plaats van `index.qmd`; Quarto
 rendert die EN-post dus niet op de site. De NL-versie is een gewone
