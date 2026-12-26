@@ -1,0 +1,159 @@
+---
+title: "De normaalkracht bij een versnelde rotatie in een vlak, met poolcoördinaten"
+description: "Het afleiden van een analytische uitdrukking voor de normaalkracht op een schuivende massa over een cilinder, waarbij tweede afgeleiden door integratie verdwijnen"
+date: "2019-06-28"
+categories: [natuurkunde, wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/finding-the-normal-force-in-planar-non-uniform-circular-motion-using-polar-coordinates/deck-1082048.webp" class="nolightbox" alt="Bovenaanzicht van een opgerold turquoise touw dat netjes in een platte spiraal op verweerde grijze houten dekdelen ligt." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+In deze post leiden we een uitdrukking af voor de normaalkracht op een uniforme massa in versnelde rotatie in een vlak, met poolcoördinaten. Deze uitdrukking vinden is enorm nuttig om te bepalen onder welke fysieke omstandigheden een massa het contact verliest en van zijn cirkelbaan af vliegt. We onderzoeken hieronder het cilinder-en-touw-systeem. Een uitdrukking vinden die puur in termen van de positiehoek $\theta$ is, is niet meteen vanzelfsprekend: in stap 7 introduceren we een integratietruc om de tweede afgeleide $\ddot{\theta}$ te elimineren.
+:::
+
+# Notatie
+
+We gebruiken de fluxienotatie van Newton (puntnotatie) voor compacte tijdsafgeleiden: is $\mathbf{x}$ een verplaatsingsvector, dan worden zijn eerste en tweede afgeleide naar de tijd geschreven als $\dot{\mathbf{x}}$ en $\ddot{\mathbf{x}}$. Waar expliciet naar de tijd geïntegreerd wordt, gebruiken we de notatie van Leibniz $\left(\dfrac{\mathrm{d}\mathbf{x}}{\mathrm{d}t}\text{ en }\dfrac{\mathrm{d}^2\mathbf{x}}{\mathrm{d}t^2}\right)$.
+
+# Opdracht
+
+Beschouw het mechanische systeem in @fig-system. Een puntmassa $m$ zit vast aan een licht, onrekbaar touw dat over een vaste cilinder met straal $R$ ligt. Op $t = 0$ rust de massa op het horizontale middelpunt ($\theta = 0$). Op het vrije uiteinde van het touw werkt een constante trekracht $\mathbf{P}$, verticaal naar beneden gericht. Op tijdstip $t > 0$ schuift de massa over het cirkeloppervlak met een coefficient voor kinetische wrijving $\mu$. De hoek die de massa aflegt, aangezien vanuit het middelpunt van de cilinder, noemen we $\theta$.
+
+Ons doel is de normaalkracht $\mathbf{N}$ op $m$ te berekenen als functie van $\theta$, en daarmee aan te tonen dat de straal $R$ van de cilinder het loskom-criterium niet beïnvloedt.
+
+![Het fysische systeem in de begintoestand $t = 0$ (links) en na hoekverplaatsing $\theta$ op tijdstip $t > 0$ (rechts).](/posts/finding-the-normal-force-in-planar-non-uniform-circular-motion-using-polar-coordinates/System_1-1.jpg){#fig-system fig-alt="Handgetekend schema van een massa m op de omtrek van een ronde cilinder met straal R, verbonden met een touw dat met kracht P getrokken wordt, op begintijd t gelijk 0 en met verplaatste hoek theta op tijdstip t groter dan 0."}
+
+### Stap 1. Krachtendiagrammen en eenheidsvectoren
+
+We definiëren onze basis met de standaard vlakke polaire eenheidsvectoren: de radiale eenheidsvector $\mathbf{e}_r$, die van de oorsprong naar buiten wijst, en de tangentiele eenheidsvector $\mathbf{e}_\theta$, die in de richting van toenemende $\theta$ wijst (@fig-forces).
+
+![Vrij krachtendiagram van massa $m$ met de werkende krachten en de polaire eenheidsvectoren $\mathbf{e}_r$ en $\mathbf{e}_\theta$.](/posts/finding-the-normal-force-in-planar-non-uniform-circular-motion-using-polar-coordinates/System_1-2.jpg){#fig-forces fig-alt="Vrij krachtvectordiagram met de werkende krachten op massa m: normaalkracht N, touwspanning P, wrijvingskracht F en het naar beneden gericht gewicht W, samen met radiale en tangentiele eenheidsvectoren."}
+
+De krachten die op massa $m$ werken, zijn:
+
+* $\mathbf{P}$: de trekracht die langs het touw werkt;
+* $\mathbf{N}$: de contact-normaalkracht die het cilinderoppervlak op $m$ uitoefent;
+* $\mathbf{F}$: de wrijvingskracht die de relatieve beweging tegenwerkt;
+* $\mathbf{W}$: de zwaartekracht (het gewicht);
+* $\mathbf{e}_r$: de eenheidsvector in de radiale richting;
+* $\mathbf{e}_\theta$: de eenheidsvector in de transversale (tangentiele) richting.
+
+### Stap 2. De tweede wet van Newton toepassen
+
+De tweede wet van Newton in vectorvorm toepassend:
+
+$$\sum \mathbf{F} = m \ddot{\mathbf{r}},$$
+
+$$m \ddot{\mathbf{r}} = \mathbf{P} + \mathbf{N} + \mathbf{F} + \mathbf{W}.$$
+
+### Stap 3. Krachten in polaire componenten uitdrukken
+
+Het touw trekt puur in de tangentiele richting:
+
+$$\mathbf{P} = |\mathbf{P}| \mathbf{e}_\theta = P \mathbf{e}_\theta.$$
+
+De normaalkracht werkt puur langs de naar buiten gerichte normaal (de radiale richting):
+
+$$\mathbf{N} = |\mathbf{N}| \mathbf{e}_r = N \mathbf{e}_r.$$
+
+Kinetische wrijving werkt de tangentiele snelheid tegen:
+
+$$\mathbf{F} = -\mu N \mathbf{e}_\theta.$$
+
+De neerwaartse zwaartekracht $\mathbf{W}$ moet ontbonden worden langs $(-\mathbf{e}_r)$ en $(-\mathbf{e}_\theta)$, zoals geïllustreerd in @fig-weight:
+
+![Geometrische ontbinding van de zwaartekrachtvector $\mathbf{W}$ in radiale en tangentiele polaire componenten.](/posts/finding-the-normal-force-in-planar-non-uniform-circular-motion-using-polar-coordinates/System_1-3.jpg){#fig-weight fig-alt="Geometrisch krachtontbindingsdiagram met gewichtsvector W met grootte mg, gesplitst in een naar binnen gerichte radiale component mg sin theta en een achterwaartse tangentiele component mg cos theta."}
+
+$$\mathbf{W} = -mg \sin\theta \, \mathbf{e}_r - mg \cos\theta \, \mathbf{e}_\theta.$$
+
+Alle componenten bij elkaar optellend geeft:
+
+$$m \ddot{\mathbf{r}} = (N - mg \sin\theta) \mathbf{e}_r + (P - \mu N - mg \cos\theta) \mathbf{e}_\theta.$$
+
+### Stap 4. Kinematica in poolcoördinaten
+
+In vlakke poolcoördinaten met een vaste straal $r = R$ ($\dot{r} = 0$, $\ddot{r} = 0$) is de kinematische versnelling:
+
+$$\ddot{\mathbf{r}} = (\ddot{r} - r\dot{\theta}^2)\mathbf{e}_r + (r\ddot{\theta} + 2\dot{r}\dot{\theta})\mathbf{e}_\theta = -R\dot{\theta}^2 \mathbf{e}_r + R\ddot{\theta} \mathbf{e}_\theta.$$
+
+Vermenigvuldigen met massa $m$ en gelijkstellen aan onze krachtontbinding:
+
+$$-m R \dot{\theta}^2 \mathbf{e}_r + m R \ddot{\theta} \mathbf{e}_\theta = (N - mg \sin\theta) \mathbf{e}_r + (P - \mu N - mg \cos\theta) \mathbf{e}_\theta.$$
+
+### Stap 5. Radiaal en tangentieel ontbinden
+
+Componenten langs elke eenheidsvector gelijkstellen:
+
+$$\mathbf{e}_r : \quad -m R \dot{\theta}^2 = N - mg \sin\theta,$$
+
+$$\mathbf{e}_\theta : \quad m R \ddot{\theta} = P - \mu N - mg \cos\theta.$$
+
+### Stap 6. De bewegingsvergelijking
+
+Uit de tangentiele component volgt de hoekversnelling:
+
+$$\ddot{\theta} = \dfrac{P - \mu N - mg \cos\theta}{m R}.$$
+
+Hoewel dit $\ddot{\theta}$ geeft, wordt het direct invullen in de radiale vergelijking geblokkeerd door de aanwezigheid van $\dot{\theta}^2$. We hebben een analytische uitdrukking nodig voor $\dot{\theta}^2$ in termen van de positie $\theta$.
+
+### Stap 7. Integratietruc via de kettingregel
+
+Door de kettingregel toe te passen op de tijdsafgeleide van $\dot{\theta}^2$:
+
+$$\dfrac{\mathrm{d}(\dot{\theta}^2)}{\mathrm{d}t} = 2\dot{\theta} \dfrac{\mathrm{d}\dot{\theta}}{\mathrm{d}t} = 2\dot{\theta} \ddot{\theta}.$$
+
+Onze uitdrukking voor $\ddot{\theta}$ invullend:
+
+$$\dfrac{\mathrm{d}(\dot{\theta}^2)}{\mathrm{d}t} = 2\dot{\theta} \left(\dfrac{P - \mu N - mg \cos\theta}{m R}\right).$$
+
+Beide leden naar tijd $t$ integrerend, met opmerking dat $\dot{\theta} \, \mathrm{d}t = \mathrm{d}\theta$:
+
+$$\int \dfrac{\mathrm{d}(\dot{\theta}^2)}{\mathrm{d}t} \, \mathrm{d}t = \dfrac{2}{m R} \int (P - \mu N - mg \cos\theta) \, \mathrm{d}\theta.$$
+
+De integratie term voor term uitvoerend:
+
+$$\dot{\theta}^2 = \dfrac{2P\theta}{m R} - \dfrac{2\mu N\theta}{m R} - \dfrac{2g \sin\theta}{R} + C.$$
+
+De beginvoorwaarden op $t = 0$ toepassend: $\theta(0) = 0$ en $\dot{\theta}(0) = 0$, waarmee de integratieconstante $C = 0$ wordt:
+
+$$\dot{\theta}^2 = \dfrac{2P\theta}{m R} - \dfrac{2\mu N\theta}{m R} - \dfrac{2g \sin\theta}{R}.$$
+
+### Stap 8. Oplossen voor de normaalkracht
+
+Vul deze uitdrukking voor $\dot{\theta}^2$ direct terug in de radiale krachtbalans $-m R \dot{\theta}^2 = N - mg \sin\theta$:
+
+$$-m R \left(\dfrac{2P\theta}{m R} - \dfrac{2\mu N\theta}{m R} - \dfrac{2g \sin\theta}{R}\right) = N - mg \sin\theta.$$
+
+Het linkerlid uitwerkend:
+
+$$-2P\theta + 2\mu N\theta + 2mg \sin\theta = N - mg \sin\theta.$$
+
+Alle termen met $N$ aan één kant verzamelend:
+
+$$N - 2\mu N\theta = 3mg \sin\theta - 2P\theta,$$
+
+$$N(1 - 2\mu\theta) = 3mg \sin\theta - 2P\theta.$$
+
+Oplossen voor de normaalkracht $N$:
+
+$$N(\theta) = \dfrac{3mg \sin\theta - 2P\theta}{1 - 2\mu\theta}.$$
+
+### Conclusie en loskomvoorwaarde
+
+De massa verlaat het cirkeloppervlak wanneer het oppervlak geen contactkracht meer hoeft uit te oefenen om de baan te handhaven, wat precies gebeurt wanneer $N(\theta) = 0$:
+
+$$3mg \sin\theta - 2P\theta = 0.$$
+
+Omdat deze voorwaarde alleen $m$, $g$, $P$ en $\theta$ bevat, valt de straal $R$ van de cilinder er volledig uit weg: de hoek waarin de massa wegvliegt hangt puur af van de trekracht ten opzichte van het gewicht, volledig onafhankelijk van de afmetingen van de cilinder.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: opgerold meer-touw op rustiek houten dek via Pixabay (CC0 Public Domain).*
+* *Coördinaten- en krachtendiagrammen door KJ Runia.*

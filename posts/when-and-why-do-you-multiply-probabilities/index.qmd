@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /when-and-why-do-you-multiply-probabilities/
   - /when-and-why-do-you-multiply-probabilities/index.html
-  - /nl/wanneer-en-waarom-vermenigvuldig-je-kansen-met-elkaar/
-  - /nl/wanneer-en-waarom-vermenigvuldig-je-kansen-met-elkaar/index.html
 ---
 
 ::: {.column-screen}

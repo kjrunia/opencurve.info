@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /lab-centrifuges-and-prime-numbers/
   - /lab-centrifuges-and-prime-numbers/index.html
-  - /nl/laboratoriumcentrifuges-en-priemgetallen/
-  - /nl/laboratoriumcentrifuges-en-priemgetallen/index.html
 ---
 
 ::: {.column-screen}

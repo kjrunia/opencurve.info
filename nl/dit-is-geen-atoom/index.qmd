@@ -1,0 +1,135 @@
+---
+title: "Dit is geen atoom"
+description: "Waarom het klassieke planetair model van het atoom fout is, en wat de kwantummechanica ons werkelijk vertelt"
+date: "2020-02-20"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/this-is-not-an-atom/ceci-n’est-pas-un-atome-e1588445176858.jpeg.webp" class="nolightbox" alt="Klassieke illustratie van een planetair Bohr-atoommodel met rode en blauwe bollen als de kern en een draaiende elektronenbanen, vergezeld van het cursieve schrift 'Ceci n'est pas un atome' op een perkamentachtergrond." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Tegenwoordig weten veel mensen dat alles om ons heen, de stoel waarop we zitten, het scherm waar we naar kijken, een samenstelling is van allerlei verschillende moleculen en dat die op hun beurt zijn opgebouwd uit allerlei verschillende atomen. Inderdaad: al in de oudheid hypostuleerden Griekse filosofen zoals Democritus dat materie bestaat uit piepkleine, fysiek ondeelbare entiteiten, die ze vervolgens [atomen](https://en.wiktionary.org/wiki/atom#Etymology) noemden.
+:::
+
+Maar we weten ook dat de Grieken niet geheel correct waren: het atoom zelf is samengesteld uit elektronen, protonen en neutronen. We weten ook dat de laatste twee zijn opgebouwd uit nog kleinere dingen: quarks en gluonen.
+
+Wat echter weinig mensen weten, is dat dit klassieke beeld:
+
+![Een verouderd beeld van een atoom. Verscheidene piepkleine bolletjes vliegen in vaste banen rond.](/posts/this-is-not-an-atom/GIF-not-an-atom.gif.webp)
+
+absoluut *niet* is wat een atoom is!
+
+# Oude ideeën
+
+Hing je rond op de verkeerde straathoeken, dan kan je verteld zijn dat elektronen rond de kern zoeven als piepkleine planeten rond de Zon of piepkleine manen rond een planeet. Is dat het geval, dan is er tegen je gelogen.
+
+Hing je rond op weer andere onfrisse straathoeken, dan kan je verteld zijn dat kwantummechanica iets magisch, spiritueels is, en de deuropening naar een dieper begrip van liefde, bewustzijn en healing. Zelfs telepathie. Wederom: er is tegen je gelogen.
+
+Toegegeven, van de beroemde natuurkundige Richard Feynman wordt vaak het citaat gegeven dat niemand kwantummechanica begrijpt. In een specifieke zin is dat waar. Deeltjes gedragen zich niet als alledaagse objecten en dat is een vreemd feit. Bovendien vertellen de wiskundige beschrijvingen van deeltjes ons wat ze *doen*, maar niet wat ze *zijn*. We kennen alle vergelijkingen, maar we weten niet wat ze betekenen, in tegenstelling tot het kennen van de betekenis van de woorden 'microscopisch piepklein bolletje'.
+
+Dat betekent echter niet dat we geen moeite zouden moeten doen om deeltjes voorspelbaar, nuttig en minder mysterieus en esoterisch te maken. Het betekent niet dat we de kracht van een goede theorie van kwantumgedrag niet kunnen benutten.
+
+Sterker nog: precies dat doen we al met aanzienlijk succes sinds de kwantummechanica in de jaren 1920 gestalte kreeg. Vandaar het bestaan van je mobiele telefoon, computers, camera's en de zelfscan bij de supermarkt.
+
+Dus, laten we het vet eraf snijden en ter zake komen.
+
+# Klassieke mechanica versus kwantummechanica
+
+Op de middelbare school kregen we Newtoniaanse mechanica. We werden verteld dat de wereld geregeerd wordt door de wetten van Newton, waarvan de machtigste de tweede is: kracht is massa keer versnelling,
+
+$$F = ma.$$
+
+We leerden dat wanneer een object beweegt, het beweegt volgens de tweede wet van Newton. De schoonheid van zijn mechanica was dat natuurkundigen en ingenieurs nu de toekomst (en het verleden) konden voorspellen van, laten we zeggen, een blok over een helling, op basis van slechts een paar bekende beginvoorwaarden.
+
+![Hellingsvlak-problemen zijn het vast onderdeel van de natuurkundeles in de bovenbouw](/posts/this-is-not-an-atom/inclined-plane-analysis.png.webp)
+
+Algemener, en in natuurkundejargon: de Newtoniaanse mechanica is in staat de *toestand van een systeem* in de tijd te beschrijven met wiskundig oneindige precisie, op basis van een voldoende verzameling beginvoorwaarden. We noemen dit een deterministische theorie, omdat het mogelijk is het verleden en de toekomst van de toestand van een systeem te bepalen. Dankzij deze eigenschap konden zelfs ruimtevaartuigen zoals de Apollo Lunar Module en de Marsrover Curiosity succesvol op hun buitenaardse bestemmingen aankomen.
+
+In de kwantummechanica bestuderen we het gedrag van subatomair spul, zoals elektronen en quarks. Na vele wendingen door de geschiedenis bleek dat we het verleden en de toekomst van, zeg, een elektron niet daadwerkelijk kunnen bepalen, niet zoals we dat konden voor blokken en ballen in de Newtoniaanse mechanica. Waarom niet? Omdat het simpelweg geen piepklein blok of bolletje is. Het is in die zin niet eens een deeltje (aangenomen dat een deeltje is als een piepklein bolletje)! Het is een *golffunctie*, een wiskundige uitdrukking die alle mogelijke toestanden van een 'deeltje' beschrijft. Een heel ander beest.
+
+*Mogelijke* toestanden? Ja, in de kwantummechanica zijn de dingen niet zo deterministisch. Het blijkt dat bijvoorbeeld de tweede wet van Newton niet geldt om de toestand van een elektron te beschrijven. Het is fundamenteel onmogelijk te voorspellen of terug te berekenen waar een elektron op een willekeurig tijdstip zal zijn. Of hoe hard hij beweegt op een bepaald moment. Het beste wat we kunnen doen is de *kans* berekenen dat hij hier of daar is, of met deze of die snelheid zoeft. Met andere woorden: de toestand van een elektron kan alleen in termen van kansen worden beschreven.
+
+Het blijkt ook dat de kansen van deze verzameling mogelijke toestanden in de tijd kunnen veranderen. Gelukkig is er, net als in de Newtoniaanse mechanica, een vergelijking voor. In de kwantummechanica heet het analoog van de tweede wet van Newton de vergelijking van Schrödinger. Ze vertelt je hoe een golffunctie, oftewel de verzameling van alle mogelijke toestanden van een deeltje, in de tijd verandert. In zijn meest compacte vorm[^1] gaat ze zo:
+
+$$i\hbar \dfrac{\partial}{\partial t}\Psi = \hat{H}\Psi.$$
+
+Je hoeft de symbolen niet te begrijpen, maar hier zie je dat er ook in de kwantummechanica een prachtige vergelijking in het centrum staat, en dit is die[^2]. Ze vertelt je de evolutie van $\Psi$, het symbool voor de golffunctie.
+
+Deterministische theorieën, zoals de Newtoniaanse mechanica, worden 'klassiek' genoemd, in tegenstelling tot de kwantummechanica, die over waarschijnlijkheids-golffuncties gaat[^3].
+
+# Golffuncties
+
+Zoals we in de vorige sectie leerden, is een deeltje geen deeltje. Toegegeven, we spreken nog steeds van een 'deeltje', maar dat is bij gebrek aan een betere term. Het is een artefact van de beperkte kennis van de mens over het heelal in die tijd. Het idee van een deeltje paste simpelweg tussen de dingen die we al kenden. We kunnen ons een klein bolletje voorstellen omdat we zijn opgegroeid met kleine bolletjes. Of knikkers, of wat dan ook. Toegegeven: soms lijken deeltjes wél op deeltjes, wat we in de laatste sectie bespreken.
+
+Niettemin bewezen experimenten uit het begin van de twintigste eeuw dat piepkleine bolletjes beslist het verkeerde idee waren. Daarom zijn onze beste beschrijvingen van 'deeltjes' tegenwoordig inderdaad golffuncties, wiskundige uitdrukkingen. De fundamentele vraag is of de golffunctie het deeltje ís of slechts een wiskundige weergave ervan. Deze vraag is nog niet beantwoord; echter, de persoonlijke mening van de auteur van deze post is dat het na ongeveer een eeuw hoogst succesvolle kwantummechanica misschien tijd wordt om de golffunctie te gaan zien als dát wat een 'deeltje' is.
+
+Zomaar even om het verschil tussen een deeltje en een golf te illustreren, kijk naar dit puntachtige deeltje. De horizontale as is de $x$-coördinaat in de ruimte en de verticale as de $y$-coördinaat in de ruimte.
+
+::: {style="width: 60%; margin: 1.5rem auto;"}
+![Puntachtig deeltje geplot op een cartesisch raster](/posts/this-is-not-an-atom/IMG_0642.jpg.webp)
+:::
+
+Zeg me nu: waar in de ruimte bevindt het deeltje zich? Je had het antwoord vermoedelijk meteen. Het is op coördinaat $(2, 3)$. Goed.
+
+Kijk nu naar deze (tweedimensionale) golf.
+
+::: {style="width: 65%; margin: 1.5rem auto;"}
+![Tweedimensionaal golfpatroon over een ruimtelijk oppervlak](/posts/this-is-not-an-atom/IMG_0643.jpg.webp)
+:::
+
+Dus, zeg me: waar in de ruimte bevindt de golf zich? Wellicht vind je het lastiger de golf aan één specifieke verzameling coördinaten te koppelen. Dat komt omdat hij op meerdere plekken tegelijk is. Hij heeft geen specifieke positie. In natuurkundetaal heet dit een superpositie.
+
+Dit geldt ook voor een elektron (of elk ander 'deeltje'). Het is in een superpositie, en niet alleen wat zijn positie betreft: het is óok in een superpositie wat zijn energie, momentum en een paar andere eigenschappen betreft. Met andere woorden: het is overal tegelijk op meerdere energieniveaus tegelijk, zoevend op allerlei snelheden tegelijk.
+
+Merk echter op dat de golffunctie absoluut niet hetzelfde is als een simpele sinusgolf in de gewone ruimte, die hier slechts werd getoond omwille van de duidelijkheid[^4].
+
+Misschien kun je nu waarderen hoe revolutionair de kwantummechanica werkelijk is vergeleken met de eenvoudige mechanica van de blokken en piepkleine bolletjes van het alledaagse leven.
+
+# Beeld van een atoom
+
+We zijn dus aangekomen bij het correcte beeld van een atoom. We leerden al dat een elektron geen puntachtig deeltje is; het is een golffunctie. Hoe zien golffuncties er dan uit? Nou, ze zijn wolkachtig maar geen wolken, uitgesmeerd door de ruimte, maar zowel zonder grootte als zonder locatie. Ze hebben geen specifieke positie, geen specifiek momentum, geen specifieke energiewaarde. Ze bevinden zich in een superpositie van al deze mogelijke toestanden. De kansen van deze toestanden kunnen in de tijd oscilleren, zoals de vergelijking van Schrödinger voorschrijft.
+
+Dat helpt niet zoveel, of wel?
+
+Nou, wees niet bevreesd. Dillon Berger, promovendus Theoretische Deeltjesfysica aan UC Irvine, maakte een prachtige animatie van een doorsnede van een waterstofatoom met behulp van de vergelijking van Schrödinger. De contourlijnen stellen de golffunctie van het elektron voor. De kleuren geven de kans aan dat het elektron zich in die specifieke toestand bevindt. Let op: er is maar één elektron in een waterstofatoom. Dus ja: het is vrijwel overal tegelijk, terwijl het óok in de tijd oscilleert. (In deze animatie is de tijd met een biljoen maal vertraagd. De kern, een proton, is te klein, dus die is onzichtbaar.)
+
+::: {style="max-width: 550px; margin: 1.5rem auto;"}
+<blockquote class="twitter-tweet">
+  <a href="https://twitter.com/inertialobservr/status/1225944506412879873"></a>
+</blockquote>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+:::
+
+Die hele analogie van piepkleine bolletjes of planeten die rond de kern wentelen? Spoel het je systeem door. Voorgoed.
+
+# Tenzij we kijken
+
+Nu even, zou je kunnen zeggen. Waarom spreken professionele natuurkundigen dan nog steeds over deeltjes? En wat bedoelde je daarnet, toen je zei dat ze geen grootte hebben? Hoe verklaar je dan het feit dat in de wetenschappelijke tabellen die we op de middelbare school zagen, werkelijke, fysische grootten van deeltjes staan vermeld? En hoe verklaar je dit klassieke beeld van de uitslag van een nevelvat die het bestaan van een subatomair deeltje demonstreert? Dat spoor lijkt zeker gemaakt door een puntachtig deeltje en helemaal niet door een golf.
+
+::: {style="width: 75%; margin: 1.5rem auto;"}
+![Bron: Anderson, Carl D. (1933). "The Positive Electron". *Physical Review* **43** (6): 491–494](/posts/this-is-not-an-atom/608px-PositronDiscovery.jpg.webp)
+:::
+
+Je staat er volkomen recht op het hele golffunctieverhaal te betwijfelen in het licht van deze empirische bevindingen. Je bent daarmee ook aangekomen bij een mysterie dat in het hart van de kwantummechanica ligt, een Nobelprijs waard, en dat uiteraard een naam heeft: *het meetprobleem*.
+
+Het blijkt dat deeltjes inderdaad golffuncties zijn, *maar alleen als we niet kijken.* Zodra we metingen doen, bijvoorbeeld om hun positie te bepalen, vinden we ze niet op alle plekken tegelijk, zoals een golf. In plaats daarvan vinden we ze op één specifieke locatie, precies zoals we van een écht deeltje zouden verwachten!
+
+Dit is wat het beroemde dubbelspleetexperiment aantoonde. In [een andere post](/nl/het-dubbelspleetexperiment/) bespraken we dit.
+
+Daarom heb je tot op heden misschien gehoord van de 'golf-deeltjesdualiteit' van de subatomaire wereld. De golffunctie is de meest volledige beschrijving van een deeltje. Zodra we metingen doen, zien we slechts een plakje van zijn oorspronkelijke golffunctie, een louter scherf van de verzameling van alle mogelijke toestanden.
+
+Daarom toont Dillon Bergers animatie een waterstofatoom dat volledig met rust wordt gelaten. Dit is zijn fundamentele staat van zijn: zijn elektron is een golffunctie in superpositie, oscillerend in de tijd volgens de vergelijking van Schrödinger. En zodra het met zijn omgeving interactieert, zal slechts een metaforische snee van zijn volledige bestaan verschijnen (een snee die overeenkomt met de vermomming van een écht deeltje).
+
+Hoe dit gebeurt, of er werkelijk gebeurt wanneer we metingen doen, is nog steeds in debat. We zullen zeker dieper ingaan op een verscheidenheid aan opvattingen over hoe dit verschijnsel aan te pakken in een andere post. Verwacht binnenkort een post over de Kopenhaagse interpretatie van de kwantummechanica, de Many-Worlds-interpretatie, en anderen.
+
+Nu heb je in ieder geval een beter mentaal beeld van een atoom. Waarschijnlijk.
+
+[^1]: Hoewel er, technisch gesproken, met Newtons notatie in plaats van die van Leibniz een nog compactere vorm is: $i \hbar \dot{\Psi} = \hat{H} \Psi.$
+[^2]: Er zijn uiteraard andere manieren om de tijdevolutie van de golffunctie te berekenen, zoals in Heisenbergs matrixmechanica, Feynmans padintegraalformulering en Diracs formulering waarin matrixmechanica en de vergelijking van Schrödinger gecombineerd zijn. Deze wordt echter steevast op undergraduateniveau onderwezen.
+[^3]: Merk op dat de vergelijking van Schrödinger deterministisch is. Het is de golffunctie zelf die kansen oplevert, of, als je, net als ik, een precisiekenner bent, het is de *norm kwadraat* van de golffunctie die kansdichtheden oplevert (door de norm kwadraat te integreren over een volume, oppervlak of afstand).
+[^4]: En inderdaad, wie een [eerdere post](/nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/) over lichtbreking in glas las, weet dat 'deeltjes' in de kwantumveldentheorie oscillaties zijn in hun respectieve driedimensionale kwantumvelden. De golffunctie speelt een centrale rol in deze hoogst succesvolle theorie. Ten tweede is de golffunctie een zogenaamde complexe functie en bestaat dus in de zogenaamde complexe ruimte $\mathbb{C}$, niet in de 'gewone' getallenruimte $\mathbb{R}$ waar we allemaal mee zijn opgegroeid. Ten slotte, aan de snijkant van onze wetenschappelijke kennis: er is eigenlijk maar één golffunctie, de golffunctie van het heelal. Elk veld en deeltje erin zijn slechts onderdelen van die golffunctie, die als kleine, individuele golffuncties beschouwd kunnen worden om het beheersbaar te houden.

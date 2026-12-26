@@ -1,0 +1,181 @@
+---
+title: "Ruimten en dimensies"
+description: "Wat wiskundigen en natuurkundigen eigenlijk bedoelen met dimensies"
+date: "2020-07-18"
+image: /posts/spaces-and-dimensions/DS_Hospital_Portal.jpg
+categories: [wiskunde, natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/spaces-and-dimensions/DS_Hospital_Portal.jpg" class="nolightbox" alt="Filmscène uit Doctor Strange met een ronde, vonkende oranje magische portal die opent naar een volgestouwde ziekenhuisvoorraadkamer; een verpleegkundige is van achteren te zien terwijl een gewonde Doctor Strange door de portal stapt." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Zoals meestal het geval is met wetenschappelijke modewoorden in de alledaagse omgangstaal, in boeken, in de bioscoop, op tv en op internet, zoals *energie*, komt de betekenis van het woord *dimensie* zelden overeen met wat wiskundigen en natuurkundigen eronder verstaan. Tegenwoordig is het eerder uitzondering dan regel dat je nog nooit bent blootgesteld aan zinnen als 'hogere' of 'andere dimensies'. Waarschijnlijk heb je ze zelf ook wel eens in je leven gebruikt. In deze aflevering verkennen we wat wiskundigen en natuurkundigen bedoelen als ze het over dimensies hebben, en, interessanter nog, de ruimten die ze voortbrengen.
+:::
+
+# Dimensies zijn geen heelallen
+
+In sciencefiction, of zelfs in het dagelijkse taalgebruik, is het woord 'dimensie' vaak synoniem met hele werelden, rijken of (zak)heelallen. Zo kunnen buitenaardse wezens uit een andere dimensie komen. Of er wordt gesproken over zielen of 'essenties' die verblijven op een 'hoger bestaansvlak' in een 'andere dimensie van de werkelijkheid'.
+
+Op regelmaat worden er portalen naar andere dimensies geopend waaruit exotische vormen van materie en energie worden betrokken ten bate van de held of de schurk van het verhaal.
+
+Het is ook een geliefde manier om grote afstanden binnen onze werkelijkheid af te leggen. Spring gewoon even door een dimensionale portal en daar kom je weer tevoorschijn, terug in onze werkelijkheid, slechts duizend kilometer verder dan waar je begon. Soms reis je er zelfs mee in de tijd door door andere dimensies te vliegen.
+
+En uiteraard kunnen andere dimensies worden opgeroepen ín onze eigen werkelijkheid of, als het verhaal wil dat ze altijd al aanwezig waren ín onze werkelijkheid, dan kunnen ze zichtbaar worden gemaakt door krachtige geesten. Ook hier wordt gedoeld op dimensies als volledig aparte rijken binnen ons rijk.
+
+::: {style="width: 85%; margin: 1.5rem auto;"}
+![Figuur 1. Doctor Stephen Strange (Benedict Cumberbatch) staat op het punt de **Mirror Dimension** te betreden, zoals opgeroepen binnen (of naast) onze werkelijkheid door zijn mentor, de Ancient One (Tilda Swinton), in de film [Doctor Strange](https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)) uit 2016 van de immens populaire [Marvel Cinematic Universe (MCU)](https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe).](/posts/spaces-and-dimensions/Mirror_Dimension.jpg)
+:::
+
+Dit hele hoofdstuk was alleen maar bedoeld om je te laten weten dat wat er in de meeste sciencefictionverhalen met dimensies wordt bedoeld, niet is wat er in de wiskunde en natuurkunde mee wordt bedoeld. Het zijn geen rijken, werelden of zakheelallen. Als we rijken, werelden en heelallen zouden bedoelen, zouden we gewoon rijken, werelden en heelallen zeggen, maar niet dimensies.
+
+# Gewone ruimten en dimensies
+
+Wat bedoelen wiskundigen en natuurkundigen dan als ze het over dimensies hebben?
+
+In veel gevallen gaat het om de werkelijke richtingen waarin jij en ik ons door de gewone ruimte kunnen verplaatsen. Zelf vind ik vogels en vissen prachtige voorbeelden van wezens die zelfstandig in álle richtingen van de ruimte kunnen reizen.
+
+Ze kunnen van links naar rechts voor je langs vliegen en omgekeerd (eerste richting). Ze kunnen frontaal op je afvliegen, rakelings over je hoofd zwiepen en ver achter je verder vliegen, en omgekeerd (tweede richting). En uiteraard kunnen ze van onder je opvliegen en blijven doorvliegen tot ver boven je gezicht. En omgekeerd (derde richting).
+
+In veel gevallen staan die drie richtingen loodrecht op elkaar. Met een ander woord: ze zijn orthogonaal. Alle beweging kan worden beschreven als een combinatie van bewegen in deze drie orthogonale richtingen, oftewel orthogonale dimensies.
+
+Op de middelbare school zijn we maar al te vertrouwd geraakt met deze drie dimensies. We zijn gepijnigd met het bepalen van afstanden tussen hoekpunten van een kubus langs de ribben, over de vlakken en recht door de balk heen. Dit is uiteraard wat moderne gadgets en filmtechniek bedoelen als ze de term 3D gebruiken, driedimensionaal. Op de een of andere manier worden alle drie de orthogonale dimensies benut of virtueel gesimuleerd.
+
+Wiskundig gezien geeft de mogelijkheid om langs deze drie orthogonale richtingen te reizen (of te 'transporteren') automatisch aanleiding tot een ruimte, een [topologie](https://en.wikipedia.org/wiki/Topology), van een bepaalde vorm. Gewone ruimte is de ruimte waarin jij en ik zijn geboren en zeer goed aan gewend zijn geraakt.
+
+Dus hoewel dimensies ruimten voort kunnen brengen, zijn ze zeker niet hetzelfde. En terwijl *één* dimensie op zichzelf technisch gezien ook een topologie oplevert, een ruimte, blijft het een *één*dimensionale ruimte, wat betekent dat geen enkel driedimensionaal lichaam er zich doorheen kan verplaatsen zonder uit elkaar te worden gescheurd.
+
+::: {style="width: 75%; margin: 1.5rem auto;"}
+![Figuur 2. In de gewone ruimte hebben we drie dimensies: de $x$-richting, de $y$-richting en de $z$-richting. Op de middelbare school moesten we bijvoorbeeld de afstand berekenen tussen de punten $O$ en $F$.](/posts/spaces-and-dimensions/3d-space-interval.png)
+:::
+
+# Euclides en Descartes
+
+Een zeer informele definitie van dimensies is het aantal coördinaten dat nodig is om een object te lokaliseren (in een ruimte van enige soort). Op een plat vlak, zoals een plafond, heb je twee coördinaten nodig om een vlieg te vinden. Een vlieg kan 2 meter van de linkermuur af zitten (de eerste richting) en 3 meter van de achterwand (de tweede richting, loodrecht op de eerste). Zijn coördinaten zijn dus $(2, 3)$. Een vlak is dus tweedimensionaal.
+
+In de gewone, driedimensionale ruimte hebben we drie coördinaten nodig om een vlieg in een kamer te vinden. Een vlieg kan 2 meter van de linkermuur af zitten, 3 meter van de achterwand en 1,5 meter boven de vloer. Zijn coördinaten zijn dus $(2, 3, 1.5)$.
+
+Dit was één van de grote inzichten van [René Descartes](https://en.wikipedia.org/wiki/René_Descartes), liggend in bed laat in de middag, althans dat wil het verhaal. Vandaar dat deze getallen cartesische coördinaten heten. Descartes was cruciaal voor de ontwikkeling van wat we nu het [cartesische coördinatenstelsel](https://en.wikipedia.org/wiki/Cartesian_coordinate_system) noemen.
+
+De ruimte waar dit soort coördinaten bij hoort heet [euclidische ruimte](https://en.wikipedia.org/wiki/Euclidean_space), omdat de grote Griekse wiskundige [Euclides](https://en.wikipedia.org/wiki/Euclid) de vader was van de euclidische of [klassieke meetkunde](https://en.wikipedia.org/wiki/Classical_geometry).
+
+Ik denk dat ik veilig kan zeggen dat Euclides en Descartes het wiskundeleraren mogelijk hebben gemaakt ons te kwellen met een hele waslijst aan huiswerk om het rijk van de euclidische ruimte in zowel twee- als driedimensionale cartesische coördinatenstelsels volledig te verkennen.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 3. Woonhuis van Descartes in Utrecht, waar hij delen schreef van zijn beroemde [Discours de la Méthode](https://en.wikipedia.org/wiki/Discourse_on_the_Method). Het huis is gesloopt; tegenwoordig ziet de plek er heel anders uit.](/posts/spaces-and-dimensions/instagram-post-descartes-home.jpg)
+:::
+
+# Ruimte en tijd
+
+In het echte leven moet je, naast een positie in de gewone ruimte, ook aangeven *wanneer*. Coördinaten hebben die je in een kantoor brengen op de hoek van twee straten op de 24e verdieping (dat zijn meteen de drie dimensies van de gewone ruimte) is gewoon niet genoeg. Je hebt ook een tijdscoördinaat nodig. *Wanneer* word je er geacht te zijn?
+
+::: {style="width: 35%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Eén van mijn lievelingsboeken, [Slaughterhouse-Five](https://en.wikipedia.org/wiki/Slaughterhouse-Five) van Kurt Vonnegut, noemt de Tralfamadorians die 'vriendelijk waren' en 'in vier dimensies konden zien'.](/posts/spaces-and-dimensions/Cover-Slaughterhouse-Five.jpg)
+:::
+
+Einstein noemde het feit dat je je op een bepaald tijdstip ín een kantoor bevindt een *gebeurtenis*. Met andere woorden, waar we het in gewone, cartesische coördinaten hadden over een ding dat ergens is, had Einstein het inzicht om voortaan alleen nog te spreken over *gebeurtenissen* in termen van *ruimte en tijd*, ruimte-tijd, met ruimte-tijdcoördinaten.
+
+Toen Einstein de [speciale relativiteitstheorie](https://opencurve.info/einsteins-special-relativity-in-under-6-999-minutes-for-people-on-the-move/) introduceerde, realiseerde de Duitse wiskundige [Hermann Minkowski](https://en.wikipedia.org/wiki/Hermann_Minkowski) zich dat deze theorie ook meetkundig begrepen kon worden in een vierdimensionale ruimte-tijd, waarin tijd als vierde dimensie wordt genomen. Deze ruimte noemen we nu de [Minkowski-ruimte](https://en.wikipedia.org/wiki/Minkowski_space). Merk op dat we het woord 'ruimte' hier in bredere zin gebruiken: het omvat niet alleen de gewone ruimtelijke dimensies, maar nu ook een tijdsdimensie (en is, om technische redenen, niet euclidisch).
+
+Overigens, een ander woord dat wiskundigen en natuurkundigen graag gebruiken is [variëteit](https://en.wikipedia.org/wiki/Manifold). Een variëteit is een [topologische ruimte](https://en.wikipedia.org/wiki/Topological_space) die vele vormen kan aannemen, zoals een tweedimensionaal vlak, een driedimensionale euclidische ruimte, een vierdimensionale Minkowski-ruimte of welke andere ruimte je je wiskundig ook kunt voorstellen.
+
+In Einsteins algemene relativiteitstheorie (zwaartekracht) werken we nog steeds met vierdimensionale ruimte-tijd, behalve dat de vorm van de ruimte niet langer minkowskiaans is. De vorm van de ruimte is verwrongen, gekromd en uitgerekt. In de beste zwaartekrachttheorie die we tot op heden hebben, werken we op een zogenaamde [pseudo-Riemann-variëteit](https://en.wikipedia.org/wiki/Pseudo-Riemannian_manifold), vernoemd naar de grote Duitse wiskundige [Bernhard Riemann](https://en.wikipedia.org/wiki/Bernhard_Riemann). De dimensies zijn nog steeds alle richtingen die je op die variëteit kunt inslaan, oftewel het minimale aantal coördinaten dat je nodig hebt om een gebeurtenis te lokaliseren. In dit geval staan ze echter niet noodzakelijk loodrecht op elkaar.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 4. In de film [Interstellar (2014)](https://en.wikipedia.org/wiki/Interstellar_(film)) toonde regisseur Christopher Nolan een object dat iets te maken had met ruimte en tijd.[^1]](/posts/spaces-and-dimensions/Tesseract-Interstellar.jpg)
+:::
+
+# Vier gewone ruimtedimensies
+
+Stel je een [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) voor die leeft op het oppervlak van een bol. Voor hem is de wereld plat. Zou hij maar steeds recht vooruit reizen, en al heel lang door en door, dan zou hij uiteindelijk behoorlijk verrast zijn dat hij terugkeert op het punt waar hij begon.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 5. Stel je voor dat je zo plat bent als een Pac-Man en reist over wat een plat oppervlak lijkt. Het zou je kunnen verbazen dat je uiteindelijk terugkomt waar je begon. Zou ons heelal niet een soort hypersfeer zijn[^2]?](/posts/spaces-and-dimensions/rail.jpg)
+:::
+
+Wij, de driedimensionale wezens die de meesten van ons zijn, zien hem als een klein oppervlak, een vorm, omdat we hem 'van boven' kunnen zien, vanuit de derde dimensie. We kunnen ook zien hoe hij over het oppervlak van een bol reist. Hij weet niet wat een bol is. Hij denkt alleen aan platte oppervlakken. Voor ons is het echter heel logisch dat hij uiteindelijk terugkeert naar zijn vertrekpunt.
+
+Oké, terug naar onze 3D-wereld. Stel dat we in een ruimteschip reizen, altijd in een rechte lijn door het heelal. Stel je nu voor dat we na miljarden jaren uitkomen waar we begonnen: de Aarde. Wat is er gebeurd? Zou ons heelal niet een soort bol kunnen zijn, alleen vierdimensionaal?
+
+::: {style="width: 35%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Ik kan [The Fourth Dimension](https://en.wikipedia.org/wiki/The_Fourth_Dimension_(book)) van Rudy Rucker van harte aanraden, en de klassieker [Flatland](https://en.wikipedia.org/wiki/Flatland).](/posts/spaces-and-dimensions/The_Fourth_Dimension_Rudy_Rucker_book_-_cover_art.jpg)
+:::
+
+Hoewel geen enkel experiment het bestaan van een vierde ruimtelijke dimensie heeft aangetoond (laat staan vijf, zes, enzovoort), is het een wonderbaarlijk vermakende wereld om over te piekeren.
+
+Nog even voor de zekerheid: tijd is níet de vierde dimensie waar we het hier over hebben. We hadden het over ruimte, ruimtelijke dimensies. Heel vaak worden deze twee verward: vierdimensionale ruimte-tijd is drie ruimtelijke dimensies plus één tijdsdimensie, terwijl vierdimensionale ruimte vier ruimtelijke dimensies zonder tijd is.
+
+# Abstracte ruimten
+
+Er is nog een andere manier waarop dimensies en ruimten door wiskundigen en natuurkundigen worden gebruikt. Stel je een object voor dat meerdere eigenschappen tegelijk heeft: een positie (in de gewone ruimte), beweging, richting van die beweging, temperatuur, kleur. Om de toestand van dit object te beschrijven heb je meer nodig dan slechts vier ruimte-tijdcoördinaten. Stel dat zijn ruimte-tijdcoördinaten $(0, 1, 1, 1)$ zijn. Met andere woorden: hij bestaat op tijdstip $t = 0$ op positie $(x = 1; y = 1; z = 1)$.
+
+Hebben we daarmee de toestand van het hele object beschreven? Nee, we missen hier nog een paar cruciale eigenschappen. Het is in beweging, dus het heeft een snelheid, zeg $10\text{ m/s}$. Die snelheid heeft een richting, daarom zeggen we dat het een snelheid als vector heeft: grootte én richting. Zeg dat zijn snelheid $v = -10\text{ m/s}$ is, oftewel: het beweegt $10\text{ m/s}$ naar links.
+
+Zeg dat zijn temperatuur $273.15\text{ K}$ ($0\text{ \textdegree C}$) is. En zijn kleur is zuiver wit. Hoeveel getallen hebben we dan nodig om de toestand van het object volledig te beschrijven? Juist: zeven getallen (we tellen 'wit' als een getal).
+
+De coördinaten $(0, 1, 1, 1, -10, 273.15, \text{wit})$ leven in wat we de [faseruimte](https://en.wikipedia.org/wiki/Phase_space) noemen, een abstracte ruimte waarin de eigenschappen van het object de dimensies van die ruimte vormen. Deze specifieke faseruimte is zevendimensionaal. Onvoorstelbaar uiteraard, maar wiskundig kun je er prima mee werken.
+
+We gaven een ongebruikelijk voorbeeld om te benadrukken dat dimensies niet gerelateerd hoeven te zijn aan ruimtelijke en tijdelijke posities. Meestal worden faseruimten echter inderdaad gebruikt in de context van positie en momentum.
+
+::: {style="width: 45%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Figuur 6. Een voorbeeldbaan door de faseruimte, uitgezet nabij een [Lorenz-aantrekker](https://en.wikipedia.org/wiki/Lorenz_system), die Edward Lorenz ontwikkelde om atmosferische convectie te modelleren.](/posts/spaces-and-dimensions/A_Trajectory_Through_Phase_Space_in_a_Lorenz_Attractor.gif)
+:::
+
+Een ander voorbeeld van een abstracte ruimte is een zogenaamde [vectorruimte](https://en.wikipedia.org/wiki/Vector_space), waar elk coördinaat niet slechts een punt in die ruimte inneemt, maar dat punt ook een richting heeft. Een voorbeeld van zo'n ruimte is de windsnelheid. Elk punt in die ruimte heeft niet alleen een waarde die betrekking heeft op de snelheid van de lucht en zijn locatie in de gewone ruimte, maar ook een richting.
+
+In de vorige post, [Complex numbers: an introduction](/nl/complexe-getallen-een-introductie/), werd een geheel nieuw soort getallenlijn geïntroduceerd. Alle ruimten die we net noemden kunnen best complexe dimensies bevatten. Sterker nog: meestal doen ze dat. Vooral in de kwantummechanica. Complexe getallen vormen abstracte complexe vectorruimten waar golffuncties gedijen. Meestal is de [Hilbert-ruimte](https://en.wikipedia.org/wiki/Hilbert_space) waar het om draait.
+
+Het [Standaardmodel](https://en.wikipedia.org/wiki/Standard_Model) is gebaseerd op groepen symmetrische transformaties in de complexe ruimte, genaamd $\text{SU}(3) \times \text{SU}(2) \times \text{U}(1)$. De 'S' staat voor 'special' en verwijst naar alle mogelijke transformaties in de complexe ruimte behalve één bepaald soort. $\text{U}(1)$ verwijst naar een ééndimensionale unitaire cirkelgroep in het complexe vlak. De dimensie van de reële Lie-algebra die hoort bij een unitaire groep zoals $\text{SU}(3)$ is $3^2 - 1 = 8$. Zoals je ziet zijn dimensies in wetenschappelijke context heel anders dan in de straattaal.
+
+::: {.callout-note appearance="minimal"}
+In het algemeen kunnen we zeggen dat elke variëteit een ruimte is. Dat hoeft niet over ruimtelijke ruimte te gaan. Het minimale aantal dimensies dat nodig is om een pad te construeren naar een punt op die variëteit is de dimensionaliteit van die ruimte.
+:::
+
+# Snaartheorieën
+
+Een interessant beest in dit alles is de [snaartheorie](https://en.wikipedia.org/wiki/String_theory). Accepteer je het uitgangspunt dat een elementair deeltje zoals een elektron eigenlijk een ruimtelijk ééndimensionale snaar is die op specifieke manieren trilt, corresponderend met de verzameling eigenschappen van een elektron, dan zijn er automatisch meer dimensies nodig om álle deeltjes op deze manier te beschrijven. Snaren hebben voldoende mate van vrijheid nodig, [vrijheidsgraden](https://en.wikipedia.org/wiki/Degrees_of_freedom), om op unieke manieren te trillen en zo de hele dierentuin van elementaire deeltjes en hun eigenschappen te omvatten.
+
+::: {style="width: 35%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Figuur 7. Open en gesloten snaren als fundamentele bouwstenen in de snaartheorie.](/posts/spaces-and-dimensions/Open_and_closed_strings.png)
+:::
+
+In verschillende versies van snaartheorieën is een variërend aantal dimensies nodig. Deze dimensies zijn ruimtelijk en onzichtbaar. Aangezien we deze dimensies niet ervaren, wordt gehypothetiseerd dat ze extreem klein zijn en opgerold. Ze zijn niet uitgestrekt zoals onze gewone drie ruimtelijke dimensies.
+
+Of ze zijn zo enorm groot dat ze ons op geen enkele merkbare manier beïnvloeden. Net zoals de kromming van de Aarde ons niet raakte toen we klein waren, omdat de Aarde zo groot is vergeleken met onze bewegingen.
+
+Helaas kan de theorie nog niet worden getest. Vooralsnog is het puur een wiskundige oefening. Hoewel er veel ontdekkingen zijn gedaan in de zuivere wiskunde, heeft geen enkel experiment de snaartheorie bewezen (inclusief [superstringtheorieën](https://en.wikipedia.org/wiki/Superstring_theory) en [M-theorie](https://en.wikipedia.org/wiki/M-theory)). Er zijn nog geen extra dimensies gevonden.
+
+Er is één honourable mention die ik wil maken: de [Calabi-Yau-variëteit](https://en.wikipedia.org/wiki/Calabi–Yau_manifold). In de superstringtheorie wordt gehypothetiseerd dat de variëteit zes onzichtbare extra dimensies omvat om de theorie te laten werken. De variëteit is drie-[complex](/nl/complexe-getallen-een-introductie/)-dimensionaal of zes-[reëel](/nl/complexe-getallen-een-introductie/)-dimensionaal. Ik vind hem mooi omdat hij er vet uitziet.
+
+Niets van dit alles is bewezen; we lijken vast te zitten in deze driedimensionale ruimte met één tijdsrichting. En als je het mij vraagt is het wellicht zo dat onze driedimensionale ruimte een bijproduct van iets kwantummatigs blijkt te zijn.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 8. Tweedimensionale doorsnede van een [Calabi-Yau-variëteit](https://en.wikipedia.org/wiki/Calabi–Yau_manifold), vernoemd naar [Eugenio Calabi](https://en.wikipedia.org/wiki/Eugenio_Calabi) en [Shing-Tung Yau](https://en.wikipedia.org/wiki/Shing-Tung_Yau).](/posts/spaces-and-dimensions/Calabi-Yau.png)
+:::
+
+# Wat kunnen we meenemen?
+
+::: {.callout-note appearance="minimal"}
+* **Dimensies zijn geen rijken:** In de gewone ruimte zijn het de richtingen waarin objecten vrij kunnen worden getransporteerd (drie in onze wereld).
+* **Ruimte-tijd:** Modelleren we tijd als dimensie, dan leven we in een vierdimensionale ruimte-tijdwereld (behalve dat je je niet vrij in de tijd kunt bewegen, want er is maar één richting).[^3]
+* **Geen bewijs voor extra dimensies:** Het grootste experiment dat de mensheid ooit heeft ondernomen, de [Large Hadron Collider](https://en.wikipedia.org/wiki/Large_Hadron_Collider) bij [CERN](https://en.wikipedia.org/wiki/CERN), heeft geen spat bewijs voor ze gevonden. Het [Standaardmodel](https://en.wikipedia.org/wiki/Standard_Model) *zonder* extra dimensies staat nog steeds als een huis.
+* **Abstracte wiskundige gereedschappen:** Om complexe verschijnselen te beschrijven modelleren wiskundigen en natuurkundigen eigenschappen (zoals snelheid, momentum of temperatuur) als extra dimensies in abstracte ruimten.
+:::
+
+<div style="clear: both;"></div>
+
+---
+
+### Licenties en notities
+
+* *De afbeelding bovenaan en Figuur 1 zijn stilstaande beelden uit Doctor Strange (2016) van Marvel Studios en Figuur 4 uit Interstellar (2014). Deze beelden worden tentoongesteld onder de **[fair use](http://en.wikipedia.org/wiki/fair_use)**-bepaling van het Amerikaanse auteursrecht.*
+* *Figuur 6. Lorenz-aantrekker-animatie door Dan Quinn onder [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en).*
+* *Figuur 8. Calabi-Yau-variëteit door Lunch onder [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/deed.en), gemaakt in [Mathematica](https://en.wikipedia.org/wiki/Wolfram_Mathematica).*
+
+[^1]: Astronaut Joseph Cooper (Matthew McConaughey) bevindt zich in deze ruimtelijke weergave van ruimte-tijd. Alle vier de dimensies van bepaalde *gebeurtenissen* in het verleden, heden en toekomst van een kamer in zijn huis, gehakt in beheersbare tijdsegmenten, worden afgebeeld op een object (een Tesseract genoemd) binnen in een zwart gat (waar de rollen van ruimte en tijd omgedraaid zijn) waardoor Cooper zich vrij kan verplaatsen. Dit stelt hem in staat informatie te druppelen in de gebeurtenissen van zijn keuze.
+[^2]: Ja, technisch gezien is het een glomp, of een n-bol, waarbij $n=3$, en de ruimte waarin hij is ingebed is $n+1$; geen hypersfeer.
+[^3]: Tijd gaat zeker nog een geheel aparte reeks posts worden.

@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /the-riddle-of-birthdays/
   - /the-riddle-of-birthdays/index.html
-  - /nl/het-raadsel-van-de-verjaardagen/
-  - /nl/het-raadsel-van-de-verjaardagen/index.html
 ---
 
 ::: {.column-screen}

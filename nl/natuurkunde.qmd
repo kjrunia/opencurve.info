@@ -1,0 +1,17 @@
+---
+title: "Natuurkunde"
+subtitle: "Explainers en deep dives in de theoretische en klassieke natuurkunde."
+page-layout: full
+anchor-sections: false
+listing:
+  contents: "*/*.qmd"
+  include:
+    categories: "{natuurkunde,Natuurkunde}"
+  sort: "date desc"
+  type: grid
+  grid-columns: 2
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [image, date, title, description, categories]
+---

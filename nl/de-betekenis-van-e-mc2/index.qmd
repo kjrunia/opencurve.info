@@ -1,0 +1,201 @@
+---
+title: "De betekenis van E=mc²"
+description: "Waarom massa niet in energie omgezet wordt, waarom pure energie niet bestaat, en wat Einstein echt bedoelde"
+date: "2019-09-06"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/the-meaning-of-e-mc2/Sun.webp" class="nolightbox" alt="Extreem-ultraviolette afbeelding van de Zon met een intense X2.0-klasse zonnevlam die uit de rand van de schijf barst tegen diepzwarte ruimte" style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Waarschijnlijk de beroemdste vergelijking op deze planeet is $E = mc^2$. Energie gelijk massa ma de lichtsnelheid kwadraat.[^1] Meestal wordt de formule geassocieerd met Albert Einstein. Deze relatie tussen energie, massa en de lichtsnelheid heeft een naam: de massa-energie-equivalentie. Misschien heb je mensen horen uitleggen dat "Einstein ons leerde" dat massa een vorm van energie is, massa bevroren energie is, massa in energie omgezet kan worden, en dat uiteindelijk alle *materie* wezenlijk pure energie is.
+:::
+
+De vergelijking gaat daar echter beslist niet over. Althans, niet in dit universum. Hier bespreken we wat er werkelijk mee bedoeld wordt. Wij vinden dat het tijd is om wat van het overbodige obscurantisme weg te nemen dat zoveel populaire uitleggen vergezelt. De wiskundigen en natuurkundigen van weleer die hierbij betrokken waren, verdienen volgens ons beter.
+
+![Albert Einstein (rechts) met de Oostenrijks-Nederlandse natuurkundige Paul Ehrenfest (links) en Ehrenfests zoon in Ehrenfests huis in Leiden, Nederland.](/posts/the-meaning-of-e-mc2/132_1510430.jpg)
+
+# Staande op de schouders van reuzen
+
+Einstein was niet de eerste die deze relatie tussen massa en energie opschreef. Velen gingen hem voor die, op de een of andere manier, het verband tussen massa, energie en snelheid verkenden. De meesten veronderstelden echter dat een mechanische massa-toename uitsluitend het gevolg was van interacties met elektromagnetische velden. Zij noemden het een soort elektromagnetische zelfenergie, wat leidde tot een vorm van elektromagnetische massa (Miller, 1981; Okun, 1989). Einstein liet vervolgens zien dat zo'n begrip niet nodig was en was de eerste die de relatie op de juiste manier afleidde.
+
+In de loop van een paar jaar publiceerde hij echter verschillende afleidingen van de vergelijking, waarvan er letterlijk geen enkele opgeschreven was als $E = mc^2$. Je zou ze niet herkennen als je ze zag. Bovendien waren de versies die hij wél opschreef, niet universeel waar.
+
+Ten slotte is de beroemde vergelijking niet de volledige versie. Meestal kennen mensen alleen de chique editie die op petten past. De volledige vergelijking geldt op universelere wijze en wordt door hedendaagse natuurkundigen soms de "correcte versie" genoemd.[^2] Deze werd echter niet het eerst geformuleerd door Einstein, maar door Paul Dirac (Eisberg & Resnick, 1974; Miller, 1981). Daar komen we nog op terug.
+
+![Onder andere deze verbazingwekkende geesten hebben allemaal een versie van de beroemde vergelijking afgeleid en gebruikt vóór Einstein.](/posts/the-meaning-of-e-mc2/IMG_0566.jpg)
+
+# Energie is een wiskundig idee
+
+We moeten onszelf eraan herinneren dat *energie* geen "ding" is. Zoals we in een eerder [artikel](/nl/energie-is-niet-fundamenteel-en-niet-behouden/) noemden, is het geen onzichtbare, immateriële, vloeistofachtige "essentie" waar alles van gemaakt is, binnen en achter de façade van de tastbare wereld. [Vork](https://youtu.be/QPXsYOPex4s/), nee.
+
+Het is altijd slechts een getal geweest, een boekhoudkundig gereedschap, een belangrijk en praktisch, wiskundig begrip, voor het eerst voorgesteld door de Duitse geleerde Gottfried Wilhelm von Leibniz uit de 17e eeuw. Hoe is het een wiskundig begrip? Het is het getal dat je krijgt wanneer je de massa van een object vermenigvuldigt met zijn snelheid kwadraat.[^3] Het is een pragmatische manier om de boekhouding over die twee dingen bij te houden.
+
+Stel, we hebben een biljarttafel met drie biljartballen. We negeren elke vorm van wrijving. Stel je dit geïsoleerde systeem van ballen voor dat intern verandert: de ballen botsen voortdurend en stuiteren tegen de rand van de tafel. Hij nam aan dat wat niet verandert, hun massa is. Wat wel verandert, zijn hun snelheden. Leibniz merkte toen op dat, als je voor elke bal zijn massa met zijn snelheid kwadraat vermenigvuldigt en alle drie de producten bij elkaar optelt, die som constant blijft, ongeacht hoe de ballen in welke richting stonden te stuiteren en hoe snel, op elk tijdstip (tot je iets aan het systeem veranderde door bijvoorbeeld een stoot met een keu in te voeren).
+
+![Een schets van een carom-biljarttafel die Leibniz' behoudsgrootheid (vis viva) illustreert.](/posts/the-meaning-of-e-mc2/IMG_0569.jpg)
+
+Dit was de vroege formulering van wat we nu meeslepend de wet van behoud van energie noemen,[^4] die overigens geldt in een klein genoeg stuk van het universum, zoals de Aarde of het zonnestelsel, maar in de context van het hele waarneembare universum [wordt energie niet behouden](/nl/energie-is-niet-fundamenteel-en-niet-behouden/). De wet van behoud van energie is dus fundamenteel genoeg voor ons, aardbewoners, en onze natuurkundige experimenten; echter, in tegenstelling tot wat mensen meestal denken, in het grotere geheel van het universum is dat niet zo.[^5]
+
+Voor dit artikel is dat echter niet relevant. Wat belangrijk is om op te merken, is dat mensen sindsdien, met hun aanleg om ingewikkelde classificatiesystemen te bedenken, onderscheid hebben gemaakt tussen verschillende vormen van energie. Denk aan potentiële energie (iets staat hoog en kan vallen, of is opgewonden en ontrolt zich snel), warmte-energie (iets is heet), chemische energie (iets is "opgeladen") en kinetische energie (iets beweegt). Al deze, inclusief hun moederbegrip "energie", zijn menselijke constructies. Denken dat elk van deze zelfstandige naamwoorden naar fysiek gescheiden, fysieke, tastbare dingen verwijst, is ironisch genoeg een [categoriefout](https://nl.wikipedia.org/wiki/Categoriefout).
+
+![Energie is geen etherische substantie. In deze scène uit Ghostbusters zijn de stralen protonenbundels uit deeltjesversnellers, geen bundels pure energie.](/posts/the-meaning-of-e-mc2/catchingslimer-825x461.png)
+
+# Het gaat [niet](https://youtu.be/7PCkvCPvDXk) allemaal om die massa
+
+Soms werd Albert Einstein verkeerd begrepen. Vroeger, wederom, als de getalenteerde etiketteerders die ze zijn, splitsten mensen de term "massa" op in rustmassa en relativistische massa. Rustmassa is de massa wanneer het object in rust is. Relativistische massa is de massa wanneer het object beweegt. Als het object dan steeds sneller zou gaan bewegen, dan zou die specifieke massa steeds groter worden, want, weet je, dat zei hij.
+
+Nou, nee. Hij schreef in zijn derde artikel uit 1905 (1905a, p. 920), *Zur Elektrodynamik bewegter Körper*, een vergelijking voor de kinetische energie van een elektron, die er als volgt uitzag:
+
+![Fragment uit Einsteins artikel uit 1905 met de formule voor kinetische energie](/posts/the-meaning-of-e-mc2/First-Emc2-perhaps.JPEG){.img-border}
+
+Hoewel het er niet zo uitziet, kun je zeggen dat dit zijn eerste uitdrukking was van de relatie tussen (kinetische) energie, massa en de lichtsnelheid kwadraat.[^6] Het vergt wat vertaling, maar dat is makkelijk. Negeer het middelste deel, richt je op de letter $W$ en het deel achter het laatste gelijkteken. Je moet weten dat in moderne notatie kinetische energie $W = E_k$, rustmassa $\mu = m_0$ en lichtsnelheid $V = c$. Wat er dus staat is:
+
+$$E_k = \frac{m_0c^2}{\sqrt{1-\dfrac{v^2}{c^2}}} - m_0c^2.$$
+
+Dit begint dus langzaam te lijken op ons vertrouwde $E = mc^2$. Er staat echter niet dat de *massa* toeneemt. Er staat alleen dat wanneer de snelheid van het object $v$ de lichtsnelheid $c$ nadert, het resultaat van deze hele vergelijking oneindig is, oneindige energie.
+
+Omdat de gangbare interpretatie is dat massa gelijk staat aan energie (massa-energie-equivalentie), concludeerden mensen desondanks dat, als de energie van een bewegend object bij de lichtsnelheid oneindig wordt, de *massa* van een object oneindig wordt, of *relativistische massa*, om precies te zijn (in de hoofden van de mensen van toen).
+
+Dit is echter iets uit het verleden, nou ja, technisch gezien. Al in 1940 negeerden de grote Lev Landau en Evgeny Lifshitz het onderscheid tussen rustmassa en relativistische massa in hun boek *The Classical Theory of Fields*. De legendarische John A. Wheeler en Edwin F. Taylor zetten ook een actuele *Spacetime Physics* op de leestafel. Helaas noemen veel school- en studieboeken vandaag de dag nog steeds archaïsche begrippen, termen en notatie.
+
+Hedendaagse professionele natuurkundigen hebben het niet meer over relativistische massa. In de [speciale relativiteitstheorie](https://opencurve.info/einsteins-special-relativity-in-under-6-999-minutes-for-people-on-the-move/) toonde Einstein dat waarnemingen en metingen afhangen van het referentiesysteem van de waarnemer. Per definitie zijn er tenminste een paar dingen die niet afhangen van de beweging van waarnemers. Naast het ruimtetijdinterval, de wetten van de natuurkunde en de lichtsnelheid blijkt dat ook de rustmassa zo'n ding is.
+
+De rustmassa van een object is invariant, oftewel: hij varieert of verandert niet, ongeacht de beweging van de waarnemer ten opzichte van het object (Taylor & Wheeler, 1992, p. 211). En zoals je kunt zien in Einsteins vergelijking voor de kinetische energie, wordt alleen rustmassa gebruikt. Van relativistische massa is nergens sprake. Sterker nog, Einstein zelf schreef (zoals geciteerd in Okun, 1989, p. 32):
+
+> "It is not good to introduce the concept of mass $M = m/(\sqrt{1-v^2/c^2})$ of a body for which no clear definition can be given. It is better to introduce no other mass concept than the 'rest mass' $m$. Instead of introducing $M$ it is better to mention the expression for momentum and energy of a body in motion."
+
+Natuurlijk, $M$ is wat mensen later "relativistische massa" zouden noemen, wat betekent dat ze het toch deden, tegen Einsteins wensen in.
+
+Vandaag de dag, nou ja, tenminste sinds 1940, hebben professionele natuurkundigen het alleen nog over massa. We hebben relativistische massa overboord gegooid omdat het, met Einstein, "not good" is. Bovendien is het bijvoeglijk naamwoord "rust" in rustmassa overbodig. Massa gáát over een object in rust. Beweegt het, dan spreken we van het product van een zekere verhouding van massa en snelheid: impuls of energie. De massa van een object groeit niet door zijn beweging.
+
+# Weerstand is cruciaal
+
+Wat is massa dan? Nu, voor de duidelijkheid: massa is geen gewicht. Dezelfde hoeveelheid massa heeft op verschillende planeten een verschillend gewicht. Dat leerden we op de middelbare school. Een veerweegschaal meet gewicht, geen massa. Een balans met gekalibreerde contragewichten, ahem, massa's, is je beste optie tijdens interplanetaire reizen. Die massa's zouden gekalibreerd moeten zijn op de definitie van de [kilogram](https://www.bipm.org/en/measurement-units/) volgens het [International Bureau of Weights and Measures](https://en.wikipedia.org/wiki/International_Bureau_of_Weights_and_Measures).
+
+Massa is ook geen materie. Massa en materie zijn verschillende categorieën. Het eerste is een eigenschap, het tweede een "ding". Elementaire "deeltjes", dingen,[^7] zoals het elektron, hebben een zekere hoeveelheid massa. Een elektron krijgt zijn massa door interactie met het Higgsveld, waarvan het bestaan in 2012 bij [CERN](https://en.wikipedia.org/wiki/CERN) werd [bewezen](https://youtu.be/0Tnd8bxDYOs). En de hoeveelheid elementaire deeltjes correleert wel met de hoeveelheid massa. De massa van een object wordt echter niet slechts bepaald door de hoeveelheid elementaire deeltjes: het is ook de beweging van gluonen binnen protonen, de beweging van elektronen, atomen, moleculen, de kinetische, thermische en chemische energie die *binnen* het (rustende) object zit.
+
+Einstein schreef dit in zijn vierde artikel uit 1905, *Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?* (1905b, p. 641):
+
+> "If a body releases the energy $L$ in the form of radiation, its mass decreases by $L/V^2$,"
+
+waarbij in moderne notatie $L = E$ en $V = c$. De energie waar hij het over heeft, is bovendien niet de kinetische energie (van een bewegend lichaam) maar de interne energie (van een lichaam in rust), zoals warmte-energie. En ja, dit betekent inderdaad dat massa toeneemt of afneemt afhankelijk van de interne energie van het object.
+
+Twee structureel identieke stalen ballen hebben een verschillende massa als de ene bal heter (meer massa) is dan de andere door hun uiteenlopende warmte-energie-inhoud. Twee structureel identieke mobiele telefoons hebben een verschillende massa als de ene opgeladen (meer massa) is en de andere leeg (elektrochemische energie). Let op: we hebben het over het hele object dat in rust is in zijn referentiesysteem.
+
+Zodra een van beide objecten licht of warmte begint uit te stralen, verliezen ze massa. De breuk $E/c^2$ is echter erg klein omdat de lichtsnelheid erg hoog is. En zo is de extra toe- of afgenomen massa zo klein dat dit misschien een reden is dat mensen massa verwarren met de hoeveelheid materie. Het is bijna hetzelfde. Het is de hoeveelheid materie plus iets meer, zijn interne energie.
+
+Massa laat zich het beste beschrijven als de weerstand tegen versnelling, een verhouding tussen de kracht die nodig is om het te versnellen en de mate waarin het versnelt. Massa is trage massa, de traagheid van een object (zoals Einstein het in de titel van zijn artikel 1905b verwoordde).
+
+![Albert Einstein](/posts/the-meaning-of-e-mc2/132_1510416.jpg)
+
+# De volledige vergelijking
+
+Ben je inmiddels uitgekeken op vergelijkingen, sla deze sectie dan over. Wil je de echte vergelijking weten, gaan we.
+
+Einstein publiceerde meerdere afleidingen. Een van de bekendere was de volgende, voor de totale energie:
+
+$$E_T = \frac{m_0c^2}{\sqrt{1-\dfrac{v^2}{c^2}}}.$$
+
+::: {style="width: 38%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Schets van de afleiding van de energiecomponenten](/posts/the-meaning-of-e-mc2/IMG_0570.jpg)
+:::
+
+Ben je toevallig vlot in algebra, dan kun je zien hoe we $E = mc^2$ verkrijgen. Zo niet, geen zorg. Als een object in rust is, heeft het geen snelheid, dus $v = 0$. Vul je dat getal in de vergelijking in, dan wordt de noemer van de grote breuk de waarde 1. En alles gedeeld door 1 is exact datzelfde alles. Dat betekent dat je krijgt: $E = m_0c^2$.
+
+Nu er tegenwoordig maar één massa is, namelijk $m$, en "rust" overbodig is, zouden we de index 0 er eigenlijk af moeten laten. Dit betekent ook dat de beroemde vergelijking $E = mc^2$ alleen toepasbaar is als het object niet beweegt in ons (inertiaal)referentiesysteem. Bovendien is hij niet toepasbaar op verschijnselen zonder massa, zoals een foton. Vandaar:
+
+::: {.callout-note appearance="minimal"}
+$E = mc^2$ is niet universeel waar. Alleen in een inertiaal referentiesysteem waarin het object niet beweegt, en alleen bij deeltjes mét massa, geldt deze vergelijking. Deze vergelijking geldt niet voor fotonen en gluonen.
+:::
+
+De volgende vergelijking geldt echter wél voor massaloze én massa bezittende deeltjes, en hoewel Einstein het fundament legde, was het genie [Paul Dirac](https://en.wikipedia.org/wiki/Paul_Dirac) die hem in 1928 als eerste opschreef (Eisberg & Resnick, 1974; Miller, 1981), zij het in wat technischer vorm dan hier gepresenteerd. De volgende vergelijking handelt alle objecten af, inclusief licht:
+
+$$E^2 = m^2c^4 + p^2c^2.$$
+
+De letter $p$ is de [impuls](https://en.wikipedia.org/wiki/Momentum). Stel dat we de energie van een foton willen berekenen. Omdat het foton geen massa heeft ($m = 0$), wordt deze vergelijking $E = pc$, en dat is inderdaad de correcte relatie tussen energie en een foton. Probeer je $E = mc^2$ te gebruiken om de energie van een foton te berekenen, dan krijg je een dom antwoord.
+
+Dus $E = mc^2$ is niet eens een universele vergelijking, want bij massaloze deeltjes, fotonen en gluonen, deugt hij niet. De vergelijking die Paul Dirac als eerste opschreef, doet dat echter wel. En hij past nog steeds op een T-shirt.
+
+Vaak wordt hij echter geschreven als:
+
+$$E^2 = (pc)^2 + (mc^2)^2,$$
+
+wat hem mogelijk nog chiquer maakt, want hij toont een prachtige Pythagoreïsche relatie als driehoek.
+
+![Paul Dirac](/posts/the-meaning-of-e-mc2/132_1254852.jpg)
+
+# De betekenis van E = mc²
+
+Alles goed en wel, maar, technische details terzijde, *wat betekent het?*
+
+Wat het betekent, is dat *energie massa is*, in verhouding gebracht met een factor $c^2$.
+
+Wat het ook betekent, is dat de massa van een object een maat is voor zijn totale *intrinsieke* energie (potentiële, thermische, chemische, elektrische, zelfs kinetische, als delen binnenin het object bewegen), in verhouding gebracht met een factor $1/c^2$.
+
+$E = mc^2$ zou eigenlijk geschreven moeten worden als $E_0 = mc^2$, want het gaat over de energie van een object in rust en de index 0 duidt meestal op iets in rust.
+
+Het is echter níet de *volledige* vergelijking.
+
+Wat het níet betekent, is dat energie materie is, en omgekeerd betekent het niet dat materie energie is. *Massa is geen materie*. Dat is een categoriefout.
+
+Het betekent ook niet dat massa in energie omgezet kan worden of omgekeerd. Ten eerste kan massa niet omgezet worden, want het is geen "ding". Ten tweede is energie ook geen "ding". Massa is een eigenschap, een meetbare eigenschap. Energie is ook een eigenschap, een *berekenbare* eigenschap, wat gedaan kan worden door massa te meten.
+
+Stel dat een object de volgende eigenschappen had: grootte, kleur, hardheid en energie. Stel dat de vergelijking gezegd had: $E = \text{hardheid} \times c^2$. Misschien is het nu duidelijker dat dit niet betekent dat hardheid in energie omgezet wordt. Het betekent dat je een wiskundige manier hebt om de ene grootheid te *berekenen* in termen van de andere grootheid. Het enige wat hier omgezet wordt, is een getal, een hoeveelheid.
+
+Materie is een ander verhaal. Het is een klomp dingen: deeltjes. Een object is een klomp materie en materie-interacties. Zoals CERN dagelijks laat zien, kan materie in beweging omgezet worden in duizend andere dingen in beweging. Als mensen erop staan om over dingen te praten die omgezet worden, dan zouden ze kunnen praten over het omzetten van deeltje A met beweging $a$ en deeltje B met beweging $b$ in deeltjes C, D, E, F, G, $\dots$ met bewegingen $c, d, e, f, g, \dots$
+
+Dus, de volgende keer dat iemand denkt jou te moeten uitleggen dat $E = mc^2$ betekent dat massa in energie omgezet kan worden, of dat geen object de lichtsnelheid kan bereiken omdat zijn massa oneindig zou worden, kun je gewoon antwoorden: "Nee, joh, massa is een invariante eigenschap van een object, berekenbaar via de volledige vergelijking, je weet wel, $E^2 = (pc)^2 + (mc^2)^2$. Al zou je naar $m$ moeten oplossen en alleen de pseudo-Euclidische norm voor de impuls moeten gebruiken, niet de hele viervector, maar dat mag geen probleem zijn, het maakt het juist makkelijker." Pauzeer, en voeg toe: "In de Minkowski-ruimte, uiteraard."[^8]
+
+Ook: pure energie = pure onzin. Kon Leibniz dit somehow horen, dan zou hij grinniken en zich omdraaien in zijn graf, als hij de energie ervoor kon opbrengen. Om eerlijk te zijn: natuurkundigen gebruiken het woord energie voortdurend, overal. Het is kort, krachtig en simpel in het dagelijks gebruik, en dat is prima, zolang we het er allemaal maar [over eens](https://youtu.be/v1W4UTuUtDw?t=32s) zijn wat we bedoelen.
+
+Energie is niet fundamenteel voor beweging; het is beweging[^9] en interacties die aanleiding geven tot het construct energie.
+
+Maar als je wél een drijvende klodder pure energie tegenkomt, boven aan de lange smalle gang in het landhuis van je rijke tante, dan, ja, dan zou dat zeker [iets vreemds](https://youtu.be/Fe93CLbHjxQ) zijn.
+
+# Referenties
+
+Carroll, S. (2014) *Spacetime and Geometry: Pearson New International Edition : an Introduction to General Relativity.* 1st ed. Pearson.
+
+Einstein, A. (1905a) 'Zur Elektrodynamik bewegter Körper', *Annalen der Physik*, 322(10), pp. 891–921.
+
+Einstein, A. (1905b) 'Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?', *Annalen der Physik*, 323(13), pp. 639–641.
+
+Eisberg, R. M. and Resnick, R. (1974) *Quantum physics of atoms, molecules, solids, nuclei, and particles*. New York: Wiley.
+
+Miller, A. I. (1981) *Albert Einstein's special theory of relativity: emergence (1905) and early interpretation (1905-1911)*. Reading, Mass.: Addison-Wesley.
+
+Okun, L. B. (1989) 'The Concept of Mass', *Physics Today*, 42(6), pp. 31–36.
+
+Taylor, E. F. and Wheeler, J. A. (1992) *Spacetime physics: introduction to special relativity*. 2nd ed. New York: W.H. Freeman.
+
+---
+
+### Beeldcredits
+
+* *Afbeelding bovenaan: NASA's Solar Dynamics Observatory legde deze afbeelding vast van een zonnevlam van klasse X2.0 die op 27 oktober 2014 uit de onderrand van de zon barstte. De afbeelding toont een mengsel van extreem ultraviolet licht met golflengten van 131 en 171 angstrom. Credit: NASA/SDO.*
+* *Einstein en Ehrenfest. [Photography]. Encyclopædia Britannica ImageQuest. Retrieved 21 Aug 2019.*
+* *Oliver Heaviside (1850–1925) - Science and Society Museum / Universal Images Group. Oliver Heaviside, English physicist, c. 1900. [Photograph]. Encyclopædia Britannica ImageQuest.*
+* *Hendrik Lorentz (1853–1928) - Science and Society Museum / Universal Images Group. Hendrik Antoon Lorentz, Dutch physicist, c. 1920. [Photograph]. Encyclopædia Britannica ImageQuest.*
+* *Henri Poincaré (1854–1912) - akg-images / Universal Images Group. Henri Poincaré, Photo c. 1890. [Photograph]. Encyclopædia Britannica ImageQuest.*
+* *Joseph J. Thomson (1856–1940) - Science and Society Museum / Universal Images Group. Sir Joseph J. Thomson, English physicist. [Photography]. Encyclopædia Britannica ImageQuest.*
+* *George Frederick Charles Searle FRS (1864–1954) - Royal Society. As printed in Thomson, G. (1955) 'George Frederick Charles Searle. 1864–1954', Biographical Memoirs of Fellows of the Royal Society, 1, p. 247.*
+* *Wilhelm Wien (1864–1928) - National Library of Congress / Science Photo Library / Universal Images Group. Wilhelm Wien, German physicist. [Photograph]. Encyclopædia Britannica ImageQuest.*
+* *Max Abraham (1875–1922) - Niedersächsische Staats- und Universitätsbibliothek Göttingen. Max Abraham around 1905. Public domain.*
+* *Albert Einstein, Swiss-German physicist. [Photograph]. Encyclopædia Britannica ImageQuest.*
+* *Paul Dirac. [Photograph]. Encyclopædia Britannica ImageQuest.*
+
+[^1]: In de wiskunde laten we het vermenigvuldigingsteken ($\times$) meestal weg.
+[^2]: zie [MinutePhysics: The Real Meaning of E=mc²](https://youtu.be/mkiCPMjpysc)
+[^3]: Wat later gekalibreerd werd tot $1/2$ keer de massa keer de snelheid kwadraat.
+[^4]: Hij noemde deze productgrootheid *vis viva*, dus nog niet eens energie. Misschien was hij poëtisch bezig. Bovendien had Leibniz felle concurrentie: zijn rivaal Newton was met een andere grootheid gekomen, een andere manier van boekhouden. Hij stelde dat de som van de producten van massa en snelheid, alleen snelheid, dus, niet snelheid kwadraat, constant bleef. Dit is de wet van behoud van impuls. Later begreep men dat de twee wetten complementair waren, niet tegenstrijdig.
+[^5]: Met dank aan het genie Emmy Noether (Noethers theorema) en Albert Einstein (algemene relativiteitstheorie).
+[^6]: Terzijde: Max Abraham had vlak vóór Einstein Walter Kaufmanns werk gepubliceerd, met dezelfde vergelijking voor kinetische energie. Einstein was zich daar waarschijnlijk niet van bewust (Miller, 1981).
+[^7]: We zetten "deeltjes" tussen aanhalingstekens omdat, hoewel het makkelijker is die term te gebruiken, we erkennen dat we het eigenlijk over kwantumveldoscillatoren zouden moeten hebben of, nog mooier, golffuncties.
+[^8]: De Minkowski-ruimte is als de Euclidische ruimte, maar in vier dimensies. Dit is misschien een goed moment voor de voetnoot dat er een nog fundamenteleler vergelijking bestaat, namelijk Einsteins veldvergelijking van de algemene relativiteitstheorie (Carroll, 2014), maar dat is iets voor een later tijdstip.
+[^9]: Van kwantumvelden zoals beschreven door golffuncties.

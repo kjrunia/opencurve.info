@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /a-radioactive-smoking-gun/
   - /a-radioactive-smoking-gun/index.html
-  - /nl/een-radioactief-rokend-pistool/
-  - /nl/een-radioactief-rokend-pistool/index.html
 ---
 
 ::: {.column-screen}

@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-about-their-origin-with-real-time-wick-rotated-to-imaginary-time/
   - /deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-about-their-origin-with-real-time-wick-rotated-to-imaginary-time/index.html
-  - /nl/afleiding-van-de-lorentztransformaties-uit-de-rotatie-van-referentiekaders-met-een-wick-rotatie-van-fysieke-tijd-naar-imaginaire-tijd/
-  - /nl/afleiding-van-de-lorentztransformaties-uit-de-rotatie-van-referentiekaders-met-een-wick-rotatie-van-fysieke-tijd-naar-imaginaire-tijd/index.html
 ---
 
 ::: {.column-screen}
@@ -246,7 +244,7 @@ Through the elegance of Wick rotation, the Lorentz boost of special relativity i
 
 ### Image credits and references
 
-* *Featured image: Ruler scales texture by arielrobin via Pixabay (CC0 Public Domain).*[cite: 63]
+* *Featured image: Ruler scales texture by arielrobin via Pixabay (CC0 Public Domain).*
 * *Spacetime diagrams, Minkowski projections, and complex geometric triangles by KJ Runia.*
 * Hawking, S. (2001). *The Universe in a Nutshell*. New York: Bantam Books.
 * Poincaré, H. (1906). "Sur la dynamique de l'électron", *Rendiconti del Circolo Matematico di Palermo*.

@@ -1,0 +1,21 @@
+::: {.featured-story}
+
+# [Zwarte gaten als een verhaaltje voor het slapengaan](/nl/zwarte-gaten-als-een-verhaaltje-voor-het-slapengaan/)
+
+[NATUURKUNDE]{.featured-badge}
+
+[Zwarte gaten voor ouders en hun kinderen]{.featured-desc}
+
+[GEPUBLICEERD &mdash; 25 december 2026]{.featured-date}
+
+::: {.column-screen}
+[![](/posts/black-holes-as-a-bedtime-story/eso2208-eht-mwh.webp){.nolightbox alt="Radioastronomische afbeelding van het superzware zwarte gat Sagittarius A* (Sgr A*), gemaakt door de Event Horizon Telescope (EHT) Collaboration. De afbeelding toont een asymmetrische, fel oranje-gele ring van accreterend plasma met drie helderdere emissieknopen, die een donkere centrale regio omsluit: de schaduw van het zwarte gat tegen diepzwarte ruimte."}](/nl/zwarte-gaten-als-een-verhaaltje-voor-het-slapengaan/)
+:::
+
+::: {.lead-in}
+Lang, lang geleden, in een sterrenstelsel ver, ver hier vandaan, werd een uitzonderlijk heldere en zware ster geboren. Deze ster was zo groot dat hij minstens twintig keer zoveel materie bevatte als onze eigen Zon! Onze pasgeboren ster leefde zijn leven ten volle. Er was niets waar hij liever mee bezig was dan licht te laten schijnen in de donkerste hoeken van de planeten en manen in zijn buurt. En dat is precies wat hij met onvermoeibare energie miljoenen jaren lang bleef doen.
+:::
+
+[Lees het hele artikel &rarr;](/nl/zwarte-gaten-als-een-verhaaltje-voor-het-slapengaan/){.btn-read-more}
+
+:::

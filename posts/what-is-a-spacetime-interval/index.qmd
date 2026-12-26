@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /what-is-a-spacetime-interval/
   - /what-is-a-spacetime-interval/index.html
-  - /nl/wat-is-een-ruimtetijdinterval/
-  - /nl/wat-is-een-ruimtetijdinterval/index.html
 ---
 
 ::: {.column-screen}

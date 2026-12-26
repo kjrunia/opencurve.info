@@ -1,0 +1,86 @@
+---
+title: "Een radioactief rokend pistool"
+description: "Waarom radioactiviteit nucleaire instabiliteit betekent, en hoe het inademen van radioactief polonium en lood uit tabaksrook longen blootstelt aan extreme stralingsdoses"
+date: "2019-08-09"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/a-radioactive-smoking-gun/adult-cap-cigarette-1011529.webp" class="nolightbox" alt="Close-up-portret van een bebaarde man met een gebreide muts die een brandende sigaret rookt." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Zoals we bespraken in een [eerder artikel](/nl/is-straling-van-magnetrons-schadelijk-voor-de-gezondheid/), slopen magnetrons geen atomen: hun straling is simpelweg geen ioniserende straling, en het is precies dat ioniserende spul dat slecht is voor je cellen, zoals gammastraling en kosmische straling. Die bevinden zich aan het hoog-energetische uiteinde van het elektromagnetische spectrum. We noemden ook dat magnetronstraling niet hetzelfde is als de straling in Tsjernobyl. Magnetrons zijn niet radioactief. Maar wanneer noemen we iets dan wél radioactief? Wat is radioactiviteit?
+:::
+
+# Instabiel tot in de kern
+
+Materie is radioactief wanneer de kernen van haar atomen instabiel genoeg zijn om te vervallen in andere soorten kernen, waarbij ze een van de volgende soorten [ioniserende straling](/nl/is-straling-van-magnetrons-schadelijk-voor-de-gezondheid/#ioniserende-straling) uitzenden:
+
+* [alfastralen](https://en.wikipedia.org/wiki/Alpha_particle), een stroom van klontjes van twee protonen en twee neutronen;
+* [bètastralen](https://en.wikipedia.org/wiki/Beta_particle), een stroom van elektronen of positronen;
+* [gammastralen](https://en.wikipedia.org/wiki/Gamma_ray), de hoog-energetische vorm van elektromagnetische straling boven röntgenstraling;
+* [neutrino's](https://en.wikipedia.org/wiki/Neutrino), deeltjes met vrijwel verwaarloosbare massa.
+
+Twee bekende voorbeelden van radioactief materiaal zijn plutonium en uranium, vooral geassocieerd met kerncentrales en kernwapens. Minder bekend als radioactief zijn radon-222, lood-210, polonium-210 en kalium-40.
+
+Nogmaals, voor de duidelijkheid: magnetrons strooien geen van deze deeltjes over je eten. Er wordt niemands eten "genukt". Er gebeurt niets nucleairs. Je *eten* kan echter wel degelijk radioactief zijn, want het bevat van nature kalium-40.
+
+# Een cartoon van een atoom
+
+Atomen bestaan uit drie bestanddelen: elektronen, protonen en neutronen. Alleen het meest voorkomende waterstofatoom heeft geen neutronen; de rest is een samenstelling van alle drie. In @fig-atom staat een schematische cartoon van een atoom. De diffuse gele gloed stelt de elektronenwolk voor, terwijl het inzetje de atoomkern vergroot om zijn protonen en neutronen te onthullen.
+
+::: {style="width: 60%; margin: 1.5rem auto;"}
+![Een cartoon van een atoom met de centrale kern en de omringende elektronenwolk.](/posts/a-radioactive-smoking-gun/atom.jpg){#fig-atom fig-alt="Schematisch diagram van een atoom met een grote gouden bolvormige elektronenwolk en een inzetkader dat de compacte centrale kern van rode protonen en paarse neutronen vergroot."}
+:::
+
+Wat het ene atoom van het andere onderscheidt, bijvoorbeeld calcium van kalium, is het aantal elektronen, protonen en neutronen. Protonen en neutronen samen worden **nucleonen** genoemd. Het aantal protonen is doorslaggevend: het bepaalt met welk element uit de [periodieke tabel](https://en.wikipedia.org/wiki/Periodic_table#Overview) we van doen hebben. Kalium heeft 19 protonen. Zou het een proton erbij krijgen of verliezen, dan zou het geen kalium meer zijn. Calcium daarentegen heeft 20 protonen.
+
+Het getal 40 in "kalium-40" geeft aan dat zijn kern in totaal 40 nucleonen bevat (19 protonen en 21 neutronen). Er bestaan ook stabiel kalium-39 (19 protonen, 20 neutronen) en kalium-41 (19 protonen, 22 neutronen).
+
+Variaties van hetzelfde scheikundige element met uiteenlopende aantallen neutronen heten **isotopen**. Kalium-40 is een van nature voorkomend radio-isotoop.
+
+# Radioactief verval
+
+De kern van kalium-40 is instabiel. Hij vervalt overwegend tot calcium-40, een stabiel atoom. Tijdens dit verval verandert een neutron in een proton, waarbij een bètadeeltje (een elektron met hoge snelheid) en een antineutrino worden uitgezonden. Dit proces heet radioactief verval, omdat het actief hoog-energetische deeltjes uitstraalt. Het uitgezonden elektron reist met hoge snelheid en is ioniserend: het heeft voldoende kinetische energie om elektronen uit naburige atomen te slaan, waarbij cellulaire moleculen zoals DNA mogelijk beschadigd raken.
+
+Ongeveer 0,01% van het kalium in ons lichaam, via voedsel opgenomen, is kalium-40. In een gemiddelde volwassene vervallen elke seconde zo'n 4.000 tot 5.000 kalium-40-atoomkernen. Het menselijk lichaam heeft daarmee een intrinsieke radioactiviteit van ruwweg 5.000 Bq (becquerel, genoemd ter ere van Henri Becquerel).
+
+Bananen zijn eveneens radioactief omdat ze rijk zijn aan kalium, inclusief kalium-40. Een typische banaan vertoont een activiteit van ruwweg 15 Bq.
+
+# Ioniserende straling en het menselijk lichaam
+
+Om de biologische impact van ioniserende straling op menselijk weefsel te beoordelen, gebruiken natuurkundigen en medische professionals de eenheid **sievert** (Sv), of vaker millisieverts (mSv) en microsieverts ($\mu\text{Sv}$). De sievert meet de equivalente en effectieve stralingsdosis, waarbij verschillende stralingstypen worden gewogen naar hun biologische schadepotentieel.
+
+De [International Commission on Radiological Protection](https://en.wikipedia.org/wiki/International_Commission_on_Radiological_Protection) (ICRP) schat dat een effectieve dosis van 1 Sv ongeveer 5,5% extra levenslang risico op dodelijke kanker met zich meebrengt.
+
+De mens is geëvolueerd om natuurlijke achtergrondstraling te verdragen. @fig-exposure-1 illustreert de relatieve ordes van grootte van gangbare stralingsblootstellingen, gebaseerd op concepten gepopulariseerd door Randall Munroe.
+
+![Klik om te vergroten. Vergelijking van ioniserende stralingsdoses, met relatieve blostellingsniveaus in sieverts.](/posts/a-radioactive-smoking-gun/Exposure-chart-1.jpg){.img-border #fig-exposure-1 fig-alt="Grafiek die stralingsdoses vergelijkt met tegels van blauwe en groene vierkantjes: van het eten van een banaan (0,1 microsievert) en tandheelkundige röntgenfoto's tot jaarlijkse achtergrondstraling en de beroepsmatige dosislimiet van 50 millisievert."}
+
+# Rookheet
+
+De stralingsblostelling van consumentenelektronica of keukenapparatuur is nul, maar tabaksroken presenteert een heel andere radiologische realiteit.
+
+Radioactieve isotopen zoals radon-222, polonium-210 en lood-210 komen van nature voor in bodem en lucht, en worden door tabaksplanten opgenomen en geconcentreerd via fosfaatkunstmest en in de lucht zwevend stof. Deze radionucliden slaan neer op de kleverige, klierachtige haren van tabaksbladeren en overleven het drogen en de verwerking.
+
+Wanneer sigarettenrook wordt ingeademd, vangt kleverig, onoplosbaar teer polonium-210 en lood-210 in de vertakkingen van de bronchiale boom. Gedurende jaren roken hoopt alfa-uitzendend polonium-210 zich op in lokale weefsel-"hotspots", waar het voortdurend epitheelcellen bombardeert met hoog-energetische alfadeeltjes.
+
+![Klik om te vergroten. Vergelijking tussen beroepsmatige stralingslimieten en de jaarlijkse gelokaliseerde stralingsdosis op de longen van rokers.](/posts/a-radioactive-smoking-gun/Exposure-chart-2.jpg){.img-border #fig-exposure-2 fig-alt="Vergelijkingsgrafiek met tegels die de jaarlijkse limiet van 50 mSv voor stralingswerkers in groene vierkantjes toont, tegenover de veel grotere gelokaliseerde longdosis van 165 mSv door sigarettenrook, weergegeven als een dominant veld van rode vierkantjes."}
+
+Onderzoek geeft aan dat iemand die anderhalve pak sigaretten per dag rookt, een gelokaliseerde jaarlijkse stralingsdosis op bronchiaal weefsel krijgt die geschat wordt op zo'n 160 tot 165 mSv (@fig-exposure-2). Ter vergelijking: de maximaal toegestane jaarlijkse beroepsmatige stralingsdosis voor stralingswerkers in de Verenigde Staten en Europa is 20 tot 50 mSv.
+
+Terwijl de publieke bezorgdheid vaak uitgaat naar onschadelijke, niet-ioniserende bronnen zoals wifi-routers en magnetrons, hangen de ernstige gezondheidsrisico's van roken rechtstreeks samen met intense, interne, ioniserende straling in combinatie met chemische carcinogenen.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: volwassene met pet die een sigaret rookt, door Julia Sakelli via Pexels.*
+* *Atoomdiagram, vergelijkingsgrafieken van stralingsblostelling en redactionele illustraties door KJ Runia.*
+* Little, J. B., Radford, E. P., McCombs, H. L. and Hunt, V. R. (1965). "Distribution of Polonium-210 in Pulmonary Tissues of Cigarette Smokers", *The New England Journal of Medicine*, 273(25), pp. 1343–1351. doi: [10.1056/NEJM196512162732501](https://doi.org/10.1056/NEJM196512162732501).
+* Little, J. B., Radford, E. P. and Holtzman, R. B. (1967). "Polonium-210 in Bronchial Epithelium of Cigarette Smokers", *Science*, 155(3762), pp. 606–607. doi: [10.1126/science.155.3762.606](https://doi.org/10.1126/science.155.3762.606).
+* Karagueuzian, H. S., White, C., Sayre, J. and Norman, A. (2012). "Cigarette Smoke Radioactivity and Lung Cancer Risk", *Nicotine & Tobacco Research*, 14(1), pp. 79–90. doi: [10.1093/ntr/ntr145](https://doi.org/10.1093/ntr/ntr145).

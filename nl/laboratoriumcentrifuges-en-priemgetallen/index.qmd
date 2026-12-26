@@ -1,0 +1,132 @@
+---
+title: "Laboratoriumcentrifuges en priemgetallen"
+description: "Hoe priemfactorisatie en eenheidswortels bepalen of een gegeven aantal reageerbuizen in balans gebracht kan worden in een laboratoriumcentrifuge"
+date: "2020-05-07"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/lab-centrifuges-and-prime-numbers/Lab-centrifuge.webp" class="nolightbox" alt="Gehandschoende handen die microcentrifuge-reageerbuizen in de rotorruimte van een tafelmodel laboratoriumcentrifuge plaatsen." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Wanneer microbiologen of moleculair biologen onderzoek doen naar virussen, bacteriën, schimmels of menselijke cellen, is de centrifuge een onmisbaar instrument in hun laboratorium. Met dit apparaat kunnen ze stoffen die in een reageerbuis gesuspendeerd zijn scheiden op dichtheid, wat de zuivering van virussen met envelop, zoals SARS-CoV-2, mogelijk maakt, of de isolatie van nucleïnezuren zoals DNA.
+:::
+
+De rotor van een centrifuge draait met tienduizenden omwentelingen per minuut. Het is cruciaal dat de reageerbuizen in een gebalanceerde opstelling worden geplaatst. Wordt de rotor ongelijkmatig beladen, dan kunnen ernstige krachtonevenwichten de lagers van de rotor beschadigen of gevaarlijke stoffen door de ruimte slingeren.[^1]
+
+Gelukkig bestaat er een elegante wiskundige methode om te bepalen of een gegeven aantal reageerbuizen in balans te brengen is, uitsluitend gebaseerd op **priemgetallen**. Opvallend genoeg werd een volledig wiskundig bewijs voor dit algemene criterium pas relatief recent gepubliceerd, in 2010.
+
+::: {style="width: 75%; margin: 1.5rem auto;"}
+![Een laboratoriumcentrifugerotor die met een hoge hoeksnelheid rondtolt.](/posts/lab-centrifuges-and-prime-numbers/rotor-lab-centrifuge.jpeg){#fig-rotor fig-alt="Close-upfoto van een metalen centrifugerotor die op hoge snelheid ronddraait, met bewegingsonscherpte rond de centrale aandrijfas."}
+:::
+
+# De opstelling
+
+We gaan ervan uit dat alle reageerbuizen (en hun inhoud) dezelfde massa hebben. Hoewel men balans kan berekenen via moment en zwaartepunt in de klassieke mechanica, kan dit probleem puur worden geformuleerd in termen van meetkunde en getaltheorie.
+
+Stel dat een centrifuge $n = 8$ symmetrisch geplaatste houders heeft, gerangschikt op een cirkel:
+
+* **1 reageerbuis:** Niet in balans te brengen; de opstelling is altijd asymmetrisch.
+* **2 reageerbuizen:** Eenvoudig in balans door ze diametraal tegenover elkaar te plaatsen.
+* **3 reageerbuizen:** Onmogelijk op een rotor met 8 houders; elke opstelling levert een netto kracht buiten het centrum op.
+* **4 reageerbuizen:** In balans door een symmetrische vierkante configuratie te vormen.
+* **5 reageerbuizen:** Onmogelijk, want 3 lege houders laten is dynamisch equivalent aan het plaatsen van 3 buizen!
+* **6 reageerbuizen:** In balans; 2 lege houders laten is exact het complement van 2 buizen plaatsen.
+* **7 reageerbuizen:** Onmogelijk; equivalent aan 1 lege houder overlaten.
+* **8 reageerbuizen:** Triviaal in balans; alle houders gevuld.
+
+Merk de complementaire relatie op: een opstelling van $k$ buizen is dan en slechts dan in balans als de complementaire opstelling van $n - k$ lege houders ook in balans is (@fig-configurations).
+
+::: {style="width: 85%; margin: 1.5rem auto;"}
+![Alle mogelijke configuraties voor het in balans brengen van reageerbuizen in een centrifugerotor met 8 houders. Gebalanceerde opstellingen zijn gemarkeerd met groene vinkjes, ongebalanceerde met rode kruisen.](/posts/lab-centrifuges-and-prime-numbers/Lab-centrifuges-and-prime-numbers.jpg){#fig-configurations fig-alt="Handgetekend diagram van acht cirkelvormige centrifugerotoren met elk 8 gaten, met opstellingen van 0 tot 7 reageerbuizen, gemarkeerd met groene vinkjes voor gebalanceerde configuraties en rode kruisen voor ongebalanceerde."}
+:::
+
+# Priemfactorisatie
+
+Herinner je dat een priemgetal een geheel getal groter dan 1 is waarvan de enige positieve delers 1 en het getal zelf zijn ($2, 3, 5, 7, 11, 13, \dots$).
+
+Volgens de **hoofdstelling van de rekenkunde** kan elk geheel getal groter dan 1 op unieke wijze worden weergegeven als een product van priemfactoren. Bijvoorbeeld:
+
+$$12 = 2^2 \times 3,$$
+
+$$15 = 3 \times 5,$$
+
+$$16 = 2^4.$$
+
+Priemgetallen fungeren als de fundamentele multiplicatieve bouwstenen van alle gehele getallen.
+
+# Het criterium
+
+Stel dat een centrifugerotor $n$ symmetrisch geplaatste houders heeft en dat we $k$ identieke reageerbuizen willen plaatsen (waardoor $n - k$ houders leeg blijven):
+
+::: {.callout-note appearance="minimal"}
+**Balansregel:** Bepaal de distincte priemfactoren van $n$. Er bestaat een gebalanceerde configuratie van $k$ reageerbuizen als en slechts als **zowel** $k$ als $n - k$ geschreven kan worden als een som van deze priemfactoren.
+:::
+
+::: {.callout-note collapse="true"}
+## Wiskundig bewijs via eenheidswortels
+
+In zijn paper uit 2010 formaliseerde Gary Sivek dit probleem door de $n$ centrifugeposities te identificeren met de $n$-de eenheidswortels op de eenheidscirkel in het complexe vlak:
+
+$$z_m = e^{\frac{2\pi i}{n} m}, \quad m \in \{1, 2, \dots, n\}.$$
+
+Het plaatsen van $k$ identieke reageerbuizen op posities $S \subset \{1, \dots, n\}$ correspondeert met het selecteren van $k$ eenheidswortels. Het systeem is fysisch in balans wanneer het zwaartepunt in de oorsprong ligt, wat betekent dat de vectorsom van deze posities verdwijnt:
+
+$$\sum_{m \in S} e^{\frac{2\pi i}{n} m} = 0.$$
+
+Toepassend van stellingen van Lam en Leung over verdwijnende sommen van eenheidswortels, bewees Sivek dat een deelverzameling van $k$ eenheidswortels somt tot nul als en slechts als zowel $k$ als $n - k$ uitgedrukt kan worden als lineaire combinaties van de priemfactoren van $n$ met niet-negatieve gehele coëfficiënten.
+
+::: {style="width: 40%; margin: 1rem auto;"}
+![De 8e eenheidswortels gelijkmatig verdeeld langs de eenheidscirkel in het complexe vlak.](/posts/lab-centrifuges-and-prime-numbers/8th-root-of-unity.jpg){#fig-roots fig-alt="Diagram van het complexe vlak met acht eenheidswortels symmetrisch gerangschikt langs de omtrek van een cirkel."}
+:::
+:::
+
+# Voorbeelden
+
+### Een centrifuge met 8 houders
+
+Voor $n = 8$ is de enige priemfactor $2$.
+
+* Kunnen we **6** buizen in balans brengen?
+  * Bezette houders: $6 = 2 + 2 + 2$ (geldige som van 2'en).
+  * Lege houders: $8 - 6 = 2$ (geldig).
+  * Oordeel: **Ja**, 6 reageerbuizen kunnen in balans worden gebracht.
+* Kunnen we **7** buizen in balans brengen?
+  * Lege houders: $8 - 7 = 1$. Het getal 1 kan niet worden geschreven als een som van 2'en.
+  * Oordeel: **Nee**, 7 reageerbuizen kunnen niet in balans worden gebracht.
+
+### Een centrifuge met 12 houders
+
+Voor $n = 12$ zijn de priemfactoren $2$ en $3$.
+
+Kunnen we **7** reageerbuizen in balans brengen op een rotor met 12 houders?
+
+* Bezette houders: $7 = 2 + 2 + 3$ (geldige som van de priemfactoren $2$ en $3$).
+* Lege houders: $12 - 7 = 5 = 2 + 3$ (geldige som van de priemfactoren $2$ en $3$).
+
+Oordeel: **Ja**, 7 reageerbuizen kunnen inderdaad perfect in balans worden gebracht op een rotor met 12 gaten! Deze contra-intuïtieve resultaat werkt omdat een gebalanceerde 7-buisopstelling gevormd kan worden door een gebalanceerde gelijkzijdige driehoek (3 buizen) en twee diametrische paren ($2 + 2 = 4$ buizen) op elkaar te superponeren.
+
+# De additieve snelkoppelting
+
+Telkens wanneer je je doel aantal buizen kunt uitdrukken als een som van configuraties die elk afzonderlijk in balans zijn, blijft hun superpositie in balans. In een rotor met 12 gaten vormen bijvoorbeeld 2 buizen een lijn en 3 buizen een gelijkzijdige driehoek. Omdat $7 = 2 + 2 + 3$, levert het combineren van die onafhankelijke symmetrieën een gebalanceerde opstelling op.
+
+# Slotopmerkingen
+
+Moderne centrifuges hebben elektronische onevenwichtssensoren, gelabelde rotorhouders en zwenkende emmercompartimenten met gestandaardiseerde buisenrekken die het balanceren tijdens routinewerk in het laboratorium vereenvoudigen.
+
+De werkelijke elegantie van dit probleem ligt in de brug die het slaat tussen alledaagse laboratoriumapparatuur en pure wiskunde: het verbindt centrifugale dynamica met priemgetallen, cyclotomische polynomen en complexe meetkunde.
+
+---
+
+### Afbeeldingscredits en referenties
+
+* *Afbeelding bovenaan: Centrifuge loading door Michail Tzortzatos ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).*
+* *Foto van draaiende rotor door musicalwoods ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)).*
+* *Configuratie-diagrammen door KJ Runia.*
+* Sivek, G. (2010). "On vanishing sums of roots of unity", *INTEGERS*, 10, A31, pp. 369–378.
+
+[^1]: Onevenwichtssensoren zijn standaarduitrusting op moderne tafelmodellen en ultracentrifuges om het draaien af te breken bij ernstige trilling.

@@ -1,0 +1,126 @@
+---
+title: "Bewijs dat wortel 2 irrationaal is"
+description: "Een klassiek bewijs uit het ongerijnde, stap voor stap, waarom wortel 2 niet als een breuk van twee gehele getallen geschreven kan worden"
+date: "2019-09-14"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/proof-that-the-square-root-of-2-is-irrational/Square_root.webp" class="nolightbox" alt="Stenen ruïnes van een oude tempel overwoekerd door enorme boomwortels, met geometrische rechthoekige driehoeken en wortel-2-annotaties over de deuropeningen." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Hoewel het een van de bekendste en meest betreden bewijzen onder de bewijzen is, mag de irrationaliteit van $\sqrt{2}$ op een blog over wiskunde en natuurkunde niet ontbreken. Dus, hier komt het.
+:::
+
+# Wat is irrationaliteit?
+
+Voor wie niet zo vertrouwd is met wiskundig jargon, bespreken we eerst wat het betekent om irrationaal te zijn. Het gaat duidelijk niet over de psychologische eigenschap, maar over de wiskundige.
+
+Misschien herinner je je de basisschool, toen je breuken moest leren zoals:
+
+$$1 = \dfrac{4}{12} + \dfrac{2}{3}.$$
+
+Een praktische toepassing van een breuk is wanneer je een recept las voor een gerecht met een bepaalde verhouding van water en rijst. Zelfs als je het je niet altijd bewust bent, kan die verhouding geschreven worden als een breuk die de verhoudingen tussen water en rijst weergeeft. Een breuk ís in feite een verhouding.
+
+Zo kook je bijvoorbeeld luchtige rijst zonder overtollig water af te gieten met een verhouding van typisch 1 kop rijst op 1,5 kop water.[^1] De breuk is $\dfrac{1}{1.5}$.
+
+Conventioneel schrijven we breuken alleen met gehele getallen:
+
+$$\dfrac{1}{1.5} = \dfrac{2}{3}.$$
+
+Door teller en noemer allebei met 2 te vermenigvuldigen, vinden we dat we bij 2 koppen rijst 3 koppen water toevoegen.
+
+In decimale vorm is $\dfrac{2}{3} = 0{,}666\dots$ Aan deze repeterende decimale ontwikkeling komt geen eind, en toch kan de waarde exact genoteerd worden als een rationele verhouding: $\dfrac{2}{3}$.
+
+Natuurlijk is $\dfrac{2}{3}$ identiek aan $\dfrac{4}{6}$, $\dfrac{10}{15}$ of $\dfrac{200}{300}$. Al die breuken zijn veelvouden van onze oorspronkelijke verhouding en zijn te herleiden tot hun eenvoudigste, onherleidbare vorm: $\dfrac{2}{3}$. Technisch gezegd: $\dfrac{2}{3}$ is de breuk in *kleinste termen*.
+
+Nu komen we bij wat irrationale getallen zijn:
+
+::: {.callout-note appearance="minimal"}
+**Premisse 1.** Een getal is irrationaal wanneer het niet als een verhouding van twee gehele getallen in kleinste termen geschreven kan worden.
+:::
+
+Twee beroemde voorbeelden van irrationale getallen zijn $\pi$ en $\sqrt{2}$. In decimale notatie gaan hun cijfers oneindig door, zonder enig herhalend patroon.
+
+::: {style="width: 50%; margin: 1.5rem auto;"}
+![Babylonische kleitablet YBC 7289 (ca. 1800–1600 v.Chr.), met een opvallend nauwkeurige benadering van $\sqrt{2}$ in sexagesimale notatie.](/posts/proof-that-the-square-root-of-2-is-irrational/Babylonian-clay-tablet-square-root-2.jpeg){#fig-tablet fig-alt="Zwart-witfoto van een rond Babylonisch kleitablet met spijkerschriftinscripties en geometrische diagonale lijnen over een ingekerfde vierkant."}
+:::
+
+# Bewijs uit het ongerijnde
+
+Hoe bewijzen we dat $\sqrt{2}$ irrationaal is? We gebruiken een **bewijs uit het ongerijnde** (*reductio ad absurdum*): als het aannemen van het tegengestelde van een stelling onvermijdelijk leidt tot een logische onmogelijkheid, dan moet de oorspronkelijke stelling waar zijn.
+
+# Even en oneven getallen
+
+::: {.callout-note appearance="minimal"}
+**Premisse 2.** Elk geheel getal vermenigvuldigd met 2 levert een even getal op. Als $k$ een geheel getal is, is $2k$ noodzakelijkerwijs even.
+:::
+
+::: {.callout-note appearance="minimal"}
+**Premisse 3.** Het kwadraat van een even getal is altijd even, en het kwadraat van een oneven getal is altijd oneven. Omgekeerd: als $n^2$ even is, moet $n$ ook even zijn.
+:::
+
+# Bewijs dat wortel 2 irrationaal is
+
+::: {.callout-note appearance="minimal"}
+**Antipremisse 1.** Stel, bij wijze van contradictie, dat $\sqrt{2}$ wél als een verhouding van twee gehele getallen in kleinste termen geschreven kan worden:
+
+$$\sqrt{2} = \dfrac{a}{b},$$
+
+waarbij $a$ en $b$ niet-nul gehele getallen zijn die geen gemeenschappelijke factoren behalve 1 delen ($\gcd(a, b) = 1$).
+:::
+
+Kwadateren van beide leden elimineert de wortel:
+
+$$2 = \dfrac{a^2}{b^2}.$$
+
+Vermenigvuldigen met $b^2$:
+
+$$a^2 = 2b^2.$$
+
+Omdat $a^2$ gelijk is aan 2 vermenigvuldigd met een geheel getal ($b^2$), moet $a^2$ een even getal zijn. Volgens Premisse 3 geldt: als $a^2$ even is, dan is $a$ zelf even.
+
+::: {.callout-note appearance="minimal"}
+**Conclusie 1.** $a$ is een even getal.
+:::
+
+Omdat $a$ even is, kunnen we $a = 2k$ schrijven voor een geheel getal $k$. Invullen in onze vergelijking:
+
+$$(2k)^2 = 2b^2,$$
+
+$$4k^2 = 2b^2.$$
+
+Beide leden delen door 2 geeft:
+
+$$2k^2 = b^2, \quad \text{oftewel} \quad b^2 = 2k^2.$$
+
+Omdat $b^2$ gelijk is aan 2 vermenigvuldigd met een geheel getal ($k^2$), is $b^2$ ook een even getal. Opnieuw Premisse 3 toepassend: $b$ moet dan ook even zijn.
+
+::: {.callout-note appearance="minimal"}
+**Conclusie 2.** $b$ is een even getal.
+:::
+
+Als zowel $a$ als $b$ even is, delen ze allebei de gemeenschappelijke factor 2.
+
+::: {.callout-note appearance="minimal"}
+**Conclusie 3.** De breuk $\dfrac{a}{b}$ staat niet in kleinste termen, want zowel $a$ als $b$ is deelbaar door 2.
+:::
+
+Dat contradicteert onze aanvankelijke aanname dat $\dfrac{a}{b}$ in kleinste termen was uitgedrukt ($\gcd(a,b) = 1$).
+
+Omdat het aannemen dat $\sqrt{2}$ rationeel is een directe tegenspraak oplevert, moet die aanname onwaar zijn. Daarom kan $\sqrt{2}$ niet als een verhouding van twee gehele getallen geschreven worden.
+
+Dus: $\sqrt{2}$ is irrationaal. $\blacksquare$
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: ruïnes van een oude tempel overwoekerd met boomwortels, met wiskundige overlagen door OpenCurve.*
+* *Foto van het Babylonische kleitablet door Bill Casselman ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), met dank aan de Yale Babylonian Collection (tablet YBC 7289).*
+
+[^1]: Spoel de rijst grondig om het oppervlaktezetmeel te verwijderen. Voeg water toe gelijk aan 1,5 keer het volume rijst. Breng snel aan de kook, zet het vuur daarna laag, dek af met een goed sluitend deksel en laat acht minuten zachtjes doorkoken zonder te roeren. Zet het vuur uit en laat het nog acht minuten afgedekt rusten.

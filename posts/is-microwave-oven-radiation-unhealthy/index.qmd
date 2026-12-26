@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /is-microwave-oven-radiation-unhealthy/
   - /is-microwave-oven-radiation-unhealthy/index.html
-  - /nl/is-straling-van-magnetrons-schadelijk-voor-de-gezondheid/
-  - /nl/is-straling-van-magnetrons-schadelijk-voor-de-gezondheid/index.html
 ---
 
 ::: {.column-screen}

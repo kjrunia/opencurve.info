@@ -1,0 +1,41 @@
+---
+title: "Gravity assist: de slinger rond een planeet"
+description: "Hoe werkt die planetaire zet eigenlijk?"
+date: "2021-12-26"
+categories: [natuurkunde]
+lang: nl   # Ruimte voor margin-notities / auteurssidebar
+---
+
+::: {.column-screen}
+![](/posts/gravity-assist/satellite.jpg){width="100%"}
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Afgelopen kerst vroegen mijn vader en een van mijn broers zich af hoe een slingshot langs een planeet voor een ruimtevaartuig werkt. Het is een bekende manoeuvre om een flinke vaartboost te krijgen door een planeet te passeren. Zij begrepen dat het vaartuig, wanneer het door de zwaartekracht van de planeet naar haar toe valt, momentum opdoet. Maar zodra het om de planeet heen is geslingerd, zou diezelfde zwaartekracht het vaartuig dan niet net zoveel afremmen? Natuurlijk een geweldige vraag, dus laten we deze gravity assist kort en eenvoudig bekijken.
+:::
+
+# Symmetrie
+
+Allereerst: je hebt helemaal gelijk als je denkt dat de zwaartekracht van de planeet een symmetrische situatie vormt. Dezelfde 'kracht' die het vaartuig naar de planeet trekt en laat versnellen, zal het ook weer afremmen zodra het zijn verste punt rond de planeet heeft bereikt en probeert te ontsnappen aan haar invloed om zijn reis door de ruimte voort te zetten.
+
+Het hele zwaartekrachtsysteem van de planeet is dus volkomen symmetrisch. Wat níet symmetrisch is... is dat de planeet een baanmomentum[^1] rond de Zon heeft! De planeten in ons zonnestelsel bewegen allemaal in een baan rond de Zon. Al is het in verschillend tempo, hun positie ten opzichte van de Zon verandert elke seconde. Dat betekent dat ze een flinke hoeveelheid momentum hebben, en wij, de soms behoorlijk slimme klonten menselijke cellen die we zijn, kunnen daar gebruik van maken. Door de zwaartekracht van de planeet te gebruiken om dichterbij te komen, krijgt het vaartuig een extra ruk mee, simpelweg doordat de planeet zelf ook door de ruimte beweegt. En zo ging het momentum dat het ruimtevaartuig won met de zwaartekracht van de planeet weliswaar weer verloren bij het ontsnappen aan die zwaartekracht, maar het won wel een beetje van het baanmomentum van de planeet!
+
+Zodra de trein het station binnenrijdt, begin je op het perron met hem mee te rennen. Je trekt je enterhaakgeweer en haakt vast aan de trein. Dan druk je op de knop, zodat het intrekbare kabeltje aan de haak je naar de trein toe trekt (die nog steeds op volle snelheid zijn traject volgt). Op het juiste moment laat je de haak los, klapt je vleermuisvleugels uit, en daar ga je: je hebt even meegeparasiteerd op het momentum van de trein.
+
+En je hebt gelijk: dit betekent ook dat de trein een beetje momentum verloor doordat jij je 'van haar afzette'. Maar door het enorme verschil tussen jouw massa en die van de trein, in combinatie met beide snelheden, is het momentumverlies van de trein verwaarloosbaar, terwijl jouw momentumtoename aanzienlijk is.
+
+Hetzelfde geldt voor de planeet. Een ruimtevaartuig dat een zwaartekrachtsslingshot uitvoert, of, zoals het ook genoemd wordt, gebruikmaakt van een gravity assist, zal de baansnelheid van de planeet verlagen, wat betekent dat de baan van de planeet iets dichter naar de Zon komt. Natuurlijk is die hoeveelheid, gegeven de verhouding tussen de massa van het ruimtevaartuig en die van de planeet, volkomen verwaarloosbaar.
+
+Twee van de beroemdste gevallen van gravity assists zijn de reizen van Voyager [1](https://en.wikipedia.org/wiki/Voyager_1) en [2](https://en.wikipedia.org/wiki/Voyager_2). In de animatie hieronder, gemaakt door [Phoenix7777](https://commons.wikimedia.org/wiki/User:Phoenix7777), gepubliceerd onder [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en), zie je het traject van Voyager 2, dat assists kreeg van meerdere planeten in ons zonnestelsel. De Aarde is de snel ronddraaiende blauwe stip. Jupiter is groen, Saturnus cyaan, Uranus geel en Neptunus oranje. En terwijl de Voyager-ruimtevaartuigen langs de planeten vlogen, stuurden ze een paar van de [mooiste ansichtkaarten](https://voyager.jpl.nasa.gov/galleries/images-voyager-took/) terug naar de Aarde.
+
+![](/posts/gravity-assist/Animation_of_Voyager_2_trajectory.gif)
+
+# Vertraging
+
+Wat rondgaat, kan uiteraard ook rondgaan in omgekeerde richting. Wil je dat het ruimtevaartuig afremt, dan laat je het in tegengestelde richting van de baanbeweging van de planeet vliegen. Zo vertraagt het, terwijl het een (verwaarloosbaar) beetje momentum doneert aan de planeet.
+
+Welk kerstboodschap kunnen we hieruit meenemen? Juist: zelfs het kleinste deeltje in het heelal is in staat het momentum van een complete planeet te veranderen. Hoe klein ook, de gevolgen zijn significant.
+
+[^1]: Momentum is massa keer snelheid in een specifieke richting

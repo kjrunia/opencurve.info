@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /deriving-the-volume-of-the-inside-of-a-sphere-using-spherical-coordinates/
   - /deriving-the-volume-of-the-inside-of-a-sphere-using-spherical-coordinates/index.html
-  - /nl/de-afleiding-van-het-volume-van-een-bol-met-gebruikmaking-van-bolcoordinaten/
-  - /nl/de-afleiding-van-het-volume-van-een-bol-met-gebruikmaking-van-bolcoordinaten/index.html
 ---
 
 ::: {.column-screen}

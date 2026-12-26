@@ -1,0 +1,183 @@
+---
+title: "Complexe getallen: een introductie"
+description: "Een toegankelijke introductie tot het complexe vlak, imaginaire getallen en hun fundamentele rol in de natuurkunde"
+date: "2020-07-05"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/complex-numbers-an-introduction/Mandelbrot-detail.jpg" class="nolightbox" alt="Intricate fractale spiraalpatroon met een kleurrijk detail van de Mandelbrotverzameling in levendige tinten blauw, goud en wit tegen een donkerblauwe gradiëntachtergrond." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Complexe getallen fascineren me sinds de middelbare school. Meestal leren we daar over natuurlijke getallen, gehele getallen, rationale, irrationele en reële getallen, maar nooit over complexe getallen. Deze post is voor wie interesse heeft in een eenvoudige introductie tot het rijk, of beter gezegd het vlak, van complexe getallen. En ze zijn ook niet zonder praktische betekenis: geen enkel elektronisch apparaat, zoals het apparaat waarmee je deze post leest, had gebouwd kunnen worden zonder dat natuurkundigen, elektrotechnici en informatici iets wisten van het geschenk van zestiende-eeuwse wiskundigen: de complexe getallen.
+:::
+
+# Weggeblazen
+
+"Er bestaan zoiets als *negatieve* getallen", legde mijn vader me uit, toen ik wel een jaar of zes, zeven moet zijn geweest, want ik zat in het tweede jaar van de basisschool. Hij legde het begrip negatief bezit uit aan de hand van het schuldig zijn van een zeker aantal knikkers aan iemand, terwijl je er zelf minder bij je droeg. Aangezien dit zo'n moment was waarop-ik-nog-precies-weet-waar-ik-was, alsof het gisteren was, herinner ik me dat ik naast de salontafel op de grond zat in de woonkamer van ons rijtjeshuis in Emmeloord, dat pas drieënveertig jaar eerder was drooggelegd uit het IJsselmeer, een voormalig onderdeel van de Noordzee.
+
+Ik herinner me levendig dat ik me precies hetzelfde voelde toen hij me eerder had verteld dat onze planeet niet plat was, en toen mijn moeder mij een paar maanden daarvoor in de auto vertelde dat we op de zeebodem leefden. Het deksel van mijn hoofd was er weer af geblazen. Het duurde even voordat mijn trage, natte hersenkwabben zich om het begrip hadden gevouwen dat negatieve getallen bestonden, ook al kon je ze in de echte wereld niet 'zien' zoals 'gewone' getallen, zoals bij lengtes of het aantal knikkers.[^1]
+
+Ik haastte me om mijn juf op de basisschool enthousiast te vertellen over negatieve getallen. Ze knikte slechts en zei dat ik door moest gaan met mijn huiswerk over dat saaie, gewone rekenen. Ze had een punt, want ik was er niet erg goed in.
+
+Sneller vooruit naar toen ik wel vijftien, zestien moet zijn geweest, toen ik in een populair tekstboek over kwantummechanica las over complexe getallen. Het feit dat ze 'complex' heetten heeft misschien mijn nieuwsgierigheid gewekt, omdat ik aannam dat die term betrekking had op het feit dat het erg moeilijk was, maar vooral omdat er, zo bleek, zoiets bestond als *imaginaire getallen*! Ik had weer precies datzelfde gevoel. Het deksel van mijn hoofd was gesmolten. Het hele begrip leek een soort magische kracht uit te stralen. Wat voor tovenarij was dit? Kon dit een deuropening zijn naar extra dimensies?
+
+De volgende dag vertelde ik het mijn wiskundeleraar, meneer Es. Es is niet zijn echte naam, maar het was zijn tweeletterige code in ons rooster op de middelbare school. Ik heb altijd het toepasselijk gevonden dat Es ook het symbool is voor het element einsteinium in het periodiek systeem. Aangezien zijn voornaam toevallig dezelfde was, gebruikten mijn vrienden en ik de grap dat we op weg waren naar de lessen van Albert Einstein.
+
+Meneer Es deed wat elke goede leraar doet wanneer een leerling je iets enthousiast vertelt: hij moedigde het aan, in zijn geval door me zijn oude tekstboek van toen hij eerstejaars wiskundestudent in Amsterdam was uit te lenen. Het was een introductietekst over complexe getallen op undergraduate-niveau.
+
+![Het tekstboek zelf.](/posts/complex-numbers-an-introduction/MrEisensBook.jpg)
+
+Tot mijn schaamte moet ik zeggen dat ik het heb gehouden. Het was zo'n geval waarin je na de $n$-e keer verhuizen denkt: oh my god, heb ik dit nog steeds!? Het is ook waar dat ik het koesterde. Het heeft een speciale betekenis voor me. Het staat voor hoe ik, minstens één keer in mijn leven, me erkend voelde in wat me toen diep raakte. Iets wat ik niet echt kon delen met vrienden of wie dan ook in mijn omgeving, deelde ik opeens met iemand heel slim wiens naam werd aangeduid met het symbool voor einsteinium.
+
+Dankzij het wonder van internet kwamen we zo'n vijfentwintig jaar later weer in contact. Ik biechtte op dat ik het altijd had gehouden en bood mijn excuses aan. Hij had zich inderdaad afgevraagd waar het gebleven was, want hij wilde het ooit aan iemand anders laten zien. Maar ik mocht het houden, want hij was toch bezig de zolder uit te ruimen. En hij was blij dat het iets voor me had gedaan, want hij hoorde over mijn huidige bezigheden met wat wiskunde en natuurkunde.
+
+Ik voelde me schuldig. Dat doe ik nog steeds. Iemand anders had er net zo veel plezier van kunnen hebben als ik. En nu heb ik dat, via zijn boek, onmogelijk gemaakt. Dus, wie je ook bent, mijn oprechtste excuses.
+
+Ik hoop ooit bij velen de vonk van vreugde te kunnen laten overslaan op de prachtige wiskunde van de complexe analyse. Ik hoop ook dat je op z'n minst een fractie van het ontzag ervaart dat ik voelde, en dat het nieuw verworven inzicht in het begrip 'getallen' je verder gaat dan wat je je tot nu toe kon voorstellen. Laat dit dus een begin zijn.
+
+# Getallenverzamelingen
+
+![Een hinkelspel getekend op het plaveisel met getallen op de hokjes](/posts/complex-numbers-an-introduction/hopscotch.jpg)
+
+We kennen en liefhebben (of haten, dat laat ik in het midden) de natuurlijke getallen: de gehele getallen waarmee we dingen tellen. 1, 2, 3, enzovoort. Sommige wiskundigen willen het getal 0 erbij betrekken, anderen niet. Hoe dan ook wordt deze wiskundige verzameling getallen de natuurlijke getallen genoemd en aangeduid met het symbool $\mathbb{N}$.
+
+Toen vertelde mijn vader me over de negatieve getallen, zoals -1, -2, -3, enzovoort. Neem je de natuurlijke getallen en voeg daar die negatieve getallen aan toe, en het getal 0 (als je dat niet al had gedaan), dan is het resultaat een geheel nieuwe verzameling getallen die de gehele getallen heet, aangeduid met het symbool $\mathbb{Z}$.
+
+Om aan te duiden dat de verzameling $\mathbb{N}$ onderdeel is van de grotere verzameling $\mathbb{Z}$ gebruiken mensen dit symbool voor deelverzameling, $\subset$. Ze schrijven $\mathbb{N} \subset \mathbb{Z}$: de natuurlijke getallen zijn een deelverzameling van de gehele getallen.
+
+Uiteraard zijn er de verhoudingen. De breuken. Tussen 1 en 2 zit 1,5. In breuknotatie is dat $\frac{3}{2}$. Het zijn duidelijk geen gehele getallen. Het zijn rationale getallen, want ze kunnen worden weergegeven als een verhouding van gehele getallen. Deze getallenverzameling wordt gesymboliseerd door $\mathbb{Q}$. We hebben nu:
+
+$$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q}.$$
+
+Interessant om op te merken: door deze uitdrukking van deelverzamelingen van deelverzamelingen zijn dus ook getallen zoals 9 rationale getallen. Aan de oppervlakte is het geen breuk. Onder de oppervlakte kan het echter worden uitgedrukt als een verhouding van gehele getallen: $9 = \frac{9}{1} = \frac{18}{2} = \frac{36}{4}$, bijvoorbeeld (en oneindig veel meer).
+
+Maar wacht, er is meer. Breuken zoals 1,5 en 3,2 zijn eindig. Wat als de decimalen niet ophouden? Wat als je een bepaald soort getallen niet als verhouding kunt schrijven, zoals bij het getal $\pi$ of $\sqrt{2}$? Deze getallen heten de irrationele getallen. Het zijn alle getallen die niet rationaal zijn. Daar is geen symbool voor.[^2]
+
+In plaats daarvan is er een symbool voor alle natuurlijke getallen, de gehele getallen, de rationale getallen en de irrationele getallen samen.[^3] Ze heten de reële getallen en deze verzameling wordt aangeduid met $\mathbb{R}$. Dit is de verzameling waarmee we allemaal gewend zijn te werken. We hebben nu:
+
+$$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}.$$
+
+De verzameling reële getallen $\mathbb{R}$ bevat alle getallen. Of niet?
+
+![Een diagram van alle getallenverzamelingen in de vorm van ellipsen. De ellips van $\mathbb{R}$ bevat de ellips van $\mathbb{Q}$, die de ellips van $\mathbb{Z}$ bevat, die de ellips van $\mathbb{N}$ bevat.](/posts/complex-numbers-an-introduction/Number-sets.jpg)
+
+# Het geheim van del Ferro, del Fiore, Tartaglia en Cardano
+
+Nou, je raadt het al. Daar komen ze, de complexe getallen. Laten we een heel klein beetje wiskunde doen. Weet je nog wat het kwadraat van een getal was? En wat een vierkantswortel was? Wat is de vierkantswortel van 64, oftewel $\sqrt{64}$? Ja, dat is 8. Want 8 keer 8, of 8 tot de macht twee, of $8^2$ is gelijk aan 64.
+
+Oké, stel dat $x^2 = 64$, wat is dan $x$? Nou, je doet precies hetzelfde: je 'ont-kwadrateert' $x$ door de vierkantswortel te nemen. En hetzelfde moet je doen met het getal na het gelijkteken. Dus $\sqrt{x^2} = \sqrt{64}$, oftewel $x = 8$.
+
+::: {style="width: 30%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Tartaglia](/posts/complex-numbers-an-introduction/Portret_van_Niccolo_Tartaglia_Nicolavs_Tartaglia_Brixianvs.jpg)
+:::
+
+Misschien herinner je je dat dit van pas komt bij het berekenen van de lengtes van de zijden van je stuk land. Stel dat de oppervlakte van je vierkante stuk land 64 vierkante kilometer (of vierkante mijl) is. Wat is de lengte van een zijde van dat land? Dat is 8 kilometer (of mijl).
+
+Al deze berekeningen vinden plaats in het rijk van $\mathbb{R}^+$, het positieve deel van alle reële getallen. Merk op dat geen enkele oppervlakte van een stuk land negatief kan zijn. Met andere woorden: een oppervlakte van -64 vierkante meter is onzin. Ook heeft de vierkantswortel van -64 geen oplossing. Het is niet -8, want -8 keer -8, of $(-8)^2$, is simpelweg weer 64, omdat een negatief getal keer een negatief getal een positief getal oplevert, zoals we bewezen in een [eerdere post](https://opencurve.info/minus-minus-and-negative-times-negative/).
+
+::: {style="width: 30%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Cardano](/posts/complex-numbers-an-introduction/Girolamo_Cardano._Stipple_engraving_by_R._Cooper._Wellcome_V0001004.jpg)
+:::
+
+Ergens in de zestiende eeuw, ergens in Italië, loste Scipione del Ferro, hoogleraar aan de Universiteit van Bologna, een iets ander soort vergelijking op. Het was een zogenaamde kubische vergelijking. Waar we de oplossing van een kwadratische vergelijking zoals $x^2 = 64$ in feite uit ons hoofd konden halen, vond hij oplossingen voor een kubische vergelijking zoals $x^3 + x^2 + 6x + 3 = 0$. Del Ferro stond erom bekend dat hij geen van zijn bewijzen en oplossingen wilde publiceren. Hij hield een geheim notitieboek bij en dat was het.
+
+Op zijn sterfbed vertelde hij echter zijn pupil Antonio Maria del Fiore het geheim van de oplossing. Del Fiore daagde vervolgens Niccolò Fontana Tartaglia uit, een wiskundige die toen in Venetië woonde. Tartaglia had het inmiddels zelf ook opgelost en vertrouwde de formule toe aan Gerolamo Cardano, de toen in Milaan gevestigde veelweter en genie. Tartaglia stuurde de oplossing in de vorm van een gedicht (jazeker!) maar vertrouwde hem het bewijs niet toe.
+
+Uiteraard kon Cardano het bewijs alsnog reconstrueren. Toen hij vernam dat ook del Ferro de oplossing had gevonden, publiceerde hij het geheel in zijn *Ars Magna* uit 1545, tot grote ergernis van Tartaglia.
+
+Wat was nu het geheim waarover zoveel grote geesten zo geheimezwijgend deden? Een nieuw type getal.
+
+# *i*maginair
+
+Laten we een eenvoudiger voorbeeld nemen. Stel dat we de volgende simplistische kwadratische vergelijking hebben: $x^2 - 4 = 0$. Om ze op te lossen 'verplaatsen' we de 4 naar de andere kant van het gelijkteken door aan beide zijden 4 op te tellen: $x^2 - 4 + 4 = 0 + 4$, wat simpelweg $x^2 = 4$ wordt. Pas je op beide zijden de vierkantswortel toe, dan krijg je $\sqrt{x^2} = \sqrt{4}$. De oplossing van deze vergelijking is dus $x = 2$ of $x = -2$ (want $-2 \times -2 = 4$ ook).
+
+Goed. De wiskundigen van de zestiende eeuw waren in wezen van mening dat ze ook een variatie op deze vergelijking moesten kunnen oplossen: $x^2 + 4 = 0$. Brengen we de 4 weer naar de andere kant van het gelijkteken door aan beide zijden 4 af te trekken: $x^2 + 4 - 4 = 0 - 4$, wat $x^2 = -4$ wordt. En nu is de vraag weer: wat is $x$?
+
+Laten we proberen op beide zijden weer de vierkantswortel toe te passen: $\sqrt{x^2} = \sqrt{-4}$. Halt. Stop. Wat is de vierkantswortel van -4? Wat is de vierkantswortel van een negatief getal?
+
+We hebben dezelfde situatie als waarin we de vierkantswortel van een negatieve oppervlakte moeten nemen. Het antwoord is niet -2, want $-2 \times -2 = 4$, niet -4. Wat dan wel?
+
+Vóór del Ferro, Tartaglia en Cardano zouden mensen hebben gezegd dat er gewoon geen oplossing is. Dankzij hen kunnen we hem echter oplossen. Het antwoord ligt in de volgende definitie:
+
+$$i^2 = -1.$$
+
+Deze schijnbaar simpele daad stelt ons in staat $x^2 = -4$ op te lossen. We kunnen dan schrijven: $x = 2i$ of $x = -2i$.
+
+Neem onze eerste oplossing, $x = 2i$. Kwadrateren we die, dan krijgen we $x^2 = (2i)^2$, wat we ook kunnen schrijven als $x^2 = 2^2i^2$. Nu geldt $i^2 = -1$, dus dat kunnen we invullen om te krijgen $x^2 = 2^2(-1)$, wat natuurlijk $x^2 = -4$ is. *Ecco!*
+
+Hetzelfde geldt voor de andere oplossing, $x = -2i$. Kwadrateren we die, dan krijgen we $x^2 = (-2i)^2$, wat we kunnen schrijven als $x^2 = (-2)^2i^2 = 4i^2 = 4(-1) = -4$. *Ecco!*
+
+Dus, zo kun je vragen, wat voor duivels entiteit is deze $i^2 = -1$? De letter $i$ staat voor 'imaginary' (denkbeeldig) en dus is $i$ een zogenaamd imaginair getal.
+
+Nu, omdat $i^2 = -1$, kun je ook schrijven[^4] dat $i = \sqrt{-1}$. En dat is het gekke deel: hoe kun je de vierkantswortel van een negatief getal berekenen? Hoe kun je de vierkantswortel van een negatieve oppervlakte berekenen? Het antwoord is: dat kun je niet. Niet in het rijk van de reële getallen $\mathbb{R}$ althans. Maar we zijn niet meer in Kansas, Dorothy. We zijn in een nieuw land dat de complexe getallen heet. Dag $\mathbb{R}$, en welkom in $\mathbb{C}$.
+
+Hier zijn enkele voorbeelden van complexe getallen: $2i$, $\frac{2}{3}i$, $i\sqrt{2}$, $i \pi$, $-0.25i$. Bovendien kun je deze imaginaire getallen optellen bij een reëel getal zoals 3, zo: $3 + 2i$ of $3 + \frac{2}{3}i$ enzovoort. Deze sommen zijn hun eigen antwoord. Het zijn complexe getallen.
+
+::: {.callout-note appearance="minimal"}
+Een complex getal $z$ heeft de vorm $z = a + bi$, waarbij $a$ en $b$ reële getallen zijn en $i^2 = -1$. Het eerste reële getal, $a$, heet het reële deel van $z$. Het laatste reële getal, $b$, heet het imaginaire deel van $z$. De verzameling van alle complexe getallen wordt aangeduid met $\mathbb{C}$.
+:::
+
+En zo hebben we nu:
+
+$$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}.$$
+
+Merk op dat elk reëel getal een complex getal is, maar niet elk complex getal een reëel getal. Dat is nu precies wat het betekent dat het één een deelverzameling is van het ander. Zo is het reële getal 9 een complex getal waarbij $b = 0$. Met andere woorden: het reële getal 9 kan worden geschreven als het complexe getal $9 + 0i$, wat simpelweg 9 is, dat toevallig dus óok een reëel getal is.
+
+Maar $z = 3 + 2i$ is geen reëel getal, want het heeft een imaginaire deel dat niet gelijk is aan nul. Dus $z$ is nu uitsluitend een complex getal.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Een diagram van alle getallenverzamelingen in de vorm van ellipsen. De ellips van $\mathbb{C}$ bevat de ellips van $\mathbb{R}$, die de ellips van $\mathbb{Q}$ bevat, die de ellips van $\mathbb{Z}$ bevat, die de ellips van $\mathbb{N}$ bevat.](/posts/complex-numbers-an-introduction/Number-sets-with-C.jpg)
+:::
+
+# Het complexe vlak
+
+Grafisch gezien kan elk reëel getal uit $\mathbb{R}$ worden gezien als een punt op de getallenlijn.
+
+![Een diagram van de reële getallenlijn. Elk punt op deze lijn stelt een reëel getal voor, zoals 0, 1, 2, 3 en de vierkantswortel van 2, $\pi$ en $e$.](/posts/complex-numbers-an-introduction/Real-number-line.jpg)
+
+Maar waar bevinden complexe getallen zich?
+
+Dankzij mensen zoals Wallis, Wessel, Argand, Buée, Mourey, Warren, Français, Bellavitis, Gauss en Euler[^5] kwam het idee tot bloei om de reële getallenlijn uit te breiden met een *imaginaire getallenlijn loodrecht op de reële getallenlijn*. Wat je krijgt is het zogenaamde complexe (meetkundige) vlak, soms het $z$-vlak, het Gauss-vlak of het Argand-vlak genoemd.
+
+Een complex getal zoals $z = 3 + 2i$ 'bevat' dus het reële getal 3 langs de reële as, en het imaginaire deel bevindt zich, langs de imaginaire as, op $2i$. Een complex getal wordt daarom altijd voorgesteld door een punt in een tweedimensionale ruimte. Merk op dat alle getallen van alle deelverzamelingen van de complexe getallen, dus $\mathbb{R}$ tot en met $\mathbb{N}$, óok voorgesteld kunnen worden door een punt in diezelfde tweedimensionale complexe ruimte, alleen bevinden die zich allemaal op de reële as.
+
+Zoals je je kunt voorstellen is rekenen met complexe getallen nu een oefening in meetkunde geworden! In feite behoort één van de mooiste vergelijkingen van de wiskunde (althans naar mijn smaak) tot de goniometrie in het complexe vlak: de formule van Euler.
+
+![Een diagram van het complexe vlak. Loodrecht op de reële getallenlijn staat nu een zogenaamde imaginaire as met getallen zoals $i, 2i, 3i, \pi i, i\sqrt{2},$ enzovoort. Een complex getal is nu een punt op dat vlak.](/posts/complex-numbers-an-introduction/Complex-plane.jpg)
+
+# Zo imaginair is het niet
+
+Het is jammer dat dit getal $i$ en elke reële vermenigvuldiging ervan *imaginaire getallen* heten. Het was de gerenommeerde Franse filosoof en wiskundige René Descartes die de term verzon, omdat hij ze illusoir achtte. Ook Cardano had ze al omschreven als "een soort ontoegankelijk derde soort ding".[^6]
+
+Jammer, want 'imaginaire' leidt tot semantische dubbelzinnigheid. Ik snap het: je zou nooit zoiets als $\sqrt{-1}$ in de echte wereld zien. Maar je zou ook nooit $\sqrt{2}$ in het wild zien, als het daarom gaat. En toch is het precies de lengte van de schuine zijde van een bepaalde rechthoekige driehoek, die een handige klusser in elkaar zet terwijl je wacht. Voor mij zijn 'reële' getallen zoals $\pi = 3.1415926535897\dots$, die nooit ophouden, net zo reëel als 'imaginaire' getallen (en omgekeerd). Cirkels zijn reëel en met $\pi$ kun je er berekeningen op loslaten. Nou, met imaginaire getallen kun je er net zo goed berekeningen op loslaten.
+
+Complexe getallen worden gebruikt in allerlei wetenschappen. In Einsteins relativiteitstheorie, die gps-navigatie mogelijk maakt, kun je gebruikmaken van zogenaamde imaginaire tijd. Dat klinkt als een concept uit een sciencefictionroman, maar imaginaire tijd is een goed gedefinieerd begrip. In een [eerdere post](https://opencurve.info/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/) hebben we er zelfs mee gewerkt om de centrale verzameling vergelijkingen van de relativiteitstheorie af te leiden, de Lorentztransformaties genaamd. Zie je hoe het woord 'imaginaire' ongewenste dubbelzinnigheid kan oproepen?
+
+Om kwantummechanica te laten werken, de succesvolste theorie tot op heden, krioelt het overal van de complexe getallen. Zonder hen zouden de computer, mobiele telefoon, tablet, tv, videorecorder, zelfs je moderne koelkast, niet hebben gewerkt, want geen enkele ingenieur had geïntegreerde schakelingen kunnen produceren. De [golffunctie](/nl/dit-is-geen-atoom/#wavefunctions) is een complexe functie die leeft in een complexe, scheidbare Hilbert-ruimte, complexe kansamplitudes aanneemt en zich ontwikkelt volgens de vergelijking van Schrödinger, die zelf een complexe vergelijking is.
+
+In de wiskunde is één van de bekendere onderzoeksgebieden waar complexe getallen een centrale rol spelen de studie van complexe dynamische systemen. De afbeelding bovenaan is een detail van de beroemde [Mandelbrotverzameling](https://en.wikipedia.org/wiki/Mandelbrot_set). Het is een bijzondere verzameling complexe getallen, waarvan je de projectie kleurig uitgezet ziet in het complexe vlak. De studie van (complexe) fractals voedt ook allerlei patronen in de natuur en groei, zelfs weersvoorspellingen en klimaatwetenschap, allemaal gevoed door complex-dynamische gebieden van wiskundige interesse. We hebben er in een [eerdere post](/nl/laboratoriumcentrifuges-en-priemgetallen/) ook al gebruik van gemaakt, bij het berekenen of een laboratoriumcentrifuge met $n$ beschikbare plekken in balans gebracht kan worden met een aantal van $k$ reageerbuizen.
+
+Een leuke toepassing van complexe getallen is computerspellen. Om rotaties in driedimensionale ruimte te berekenen gebruiken informatici quaternionen, een uitbreiding van het complexe vlak. Een quaternion is een uitdrukking van de vorm $a + bi + cj + dk$, waarbij $a, b, c, d$ zomaar wat reële getallen zijn en $i^2 = j^2 = k^2 = -1$. Maar dat is misschien een interessant onderwerp voor een ander stukje wiskunde en natuurkunde.
+
+<div style="clear: both;"></div>
+
+---
+
+### Afbeeldingscredits en referenties
+
+* *Afbeelding bovenaan: Mandelbrot set – Step 6 of a zoom sequence door [Wolfgang Beyer](https://www.flickr.com/photos/lcisa/4750623290/in/photostream/) onder [CC BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/); aangepast aan de layout.*
+* *Hopscotch Game door [ncassullo](https://pixabay.com/users/ncassullo-6121332/).*
+* *Niccolò Fontana Tartaglia. [Rijksmuseum](https://www.rijksmuseum.nl/nl/collectie/RP-P-1909-4459), Nederlands Rijksmuseum. Publiek domein.*
+* *Girolamo Cardano. [Wellcome Images](http://www.wellcome.ac.uk/News/Media-office/Press-releases/2014/WTP055466.htm) onder [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en).*
+
+[^1]: Onverklaarbaar genoeg had ik nooit overwogen dat temperatuur onder 0 °C kon komen, wat het toen in Nederland nog wél deed. We beoefenden graag een buitenactiviteit genaamd schaatsen, op bevroren meren, vijvers, rivieren en slootjes.
+[^2]: Vaak omzeilen wiskundigen het gebrek aan een symbool door iets te schrijven als $\mathbb{R} \setminus \mathbb{Q}$.
+[^3]: Ja, inderdaad, mijn beste mede-wiskundige, je dacht het goed: ik sla [transcendente getallen](https://en.wikipedia.org/wiki/Transcendental_number) hier over (en algebraïsche getallen, wat dat betreft). Omdat alle transcendente getallen irrationale getallen zijn, maar niet alle irrationale getallen transcendent, vond ik dat het de zaken onnodig compliceerde in wat toch een introductietekst moest zijn over getallen die al complex genoeg zijn.
+[^4]: Hoewel ik zelf eigenlijk $i^2 = -1$ prefereer boven $i = \sqrt{-1}$, ook al staat dat laatste in menig schoolboek. Ik geloof namelijk dat het tot verwarring kan leiden. Aangezien we de regel hebben dat $\sqrt{a}\sqrt{b} = \sqrt{ab}$ waarbij $a$ en $b$ positieve reële getallen zijn, zou je die regel op negatieve reële getallen kunnen proberen toe te passen, bijvoorbeeld wanneer $a = b = -1$. Je zou dan de onjuiste stelling $\sqrt{-1}\sqrt{-1} = \sqrt{(-1)(-1)} = \sqrt{1} = 1$ krijgen, wat fout is, want het zou -1 moeten zijn. Daarom probeer ik $i = \sqrt{-1}$ waar ik kan te vermijden.
+[^5]: Cooke, R. (2005). *The history of mathematics: a brief course*. 2nd edn. New York, N.Y.: Wiley.
+[^6]: Open University (2014). *Essential mathematics 1*. Milton Keynes: Open University.

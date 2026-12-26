@@ -1,0 +1,84 @@
+---
+title: "Het raadsel van de verjaardagen"
+description: "Waarom de verjaardagenparadox betekent dat je maar 23 mensen nodig hebt voor een half-om-half kans op een gedeelde verjaardag, en 50 mensen voor 97% zekerheid"
+date: "2019-01-20"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/the-riddle-of-birthdays/IMG_0785.webp" class="nolightbox" alt="Close-up van een feestelijke mille-feuille-verjaardagstaart met brandende gekleurde letterkaarsjes die HAPPY BIRTHDAY spellen, tegen een donkere achtergrond." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Kansen kunnen lastig te vatten zijn. Zoals bijvoorbeeld: hoe groot is de kans dat onder de gasten van een verjaardagsfeest twee of meer mensen op dezelfde dag jarig zijn? Vermoedelijk groter dan je verwacht.
+:::
+
+Sinds de dag dat ze geboren werd, is mijn moeder op 1 januari jarig. Dit jaar vierde ze haar twaalfde jubileumjaar in een gezellige feestzaal met zo'n vijftig mensen.
+
+Zoals altijd de ziel van elke feestelijke gelegenheid, presenteerde ik tijdens mijn korte speech de gasten het feit dat de kans dat de geboortedag van mijn moeder 1 januari is, gelijk is aan $\dfrac{1}{365}$. Omdat de meeste jaren uit 365 dagen bestaan, liet ik schrikkeljaren buiten beschouwing. Ik nam bovendien een gelijkmatige verdeling van verjaardagen over de kalender aan, omdat dat het rekenwerk vereenvoudigt.
+
+Daarna vroeg ik wat de kans was dat mijn vader op 8 juli geboren is, gegeven dat er 365 dagen te kiezen zijn. Het antwoord was opnieuw 1 op 365, oftewel $\dfrac{1}{365}$. In dat opzicht is een specifieke datum niet specialer dan een andere, behalve door de culturele betekenis die we aan sommige datums hechten.
+
+Toen stelde ik de cruciale vraag: wat is de kans dat twee of meer mensen in deze zaal dezelfde verjaardag delen? Ongeacht hun geboortejaar; puur kijkend naar de dag van het jaar.
+
+Met andere woorden: bij 365 dagen in een jaar en 50 mensen in de zaal, hoe groot is de kans dat twee of meer verjaardagen samenvallen?
+
+![Het presenteren van een wiskundig raadsel tijdens een korte verjaardagsspeech.](/posts/the-riddle-of-birthdays/me-talking.jpg){#fig-talk fig-alt="De auteur in pak die een presentatie geeft, met een geïllustreerd schoolbord-diagram achter hem met wiskundige schetsen en coördinatenassen."}
+
+Soms denken mensen aan dobbelstenen. Gooi je twee dobbelstenen, dan is de kans op een zes bij de eerste $\dfrac{1}{6}$ en bij de tweede ook $\dfrac{1}{6}$. De kans op twee zessen is $\dfrac{1}{6} \times \dfrac{1}{6} = \dfrac{1}{36}$. Veel mensen betogen dat de kans dat twee specifieke gasten bijvoorbeeld op 8 juli geboren zijn, gelijk is aan $\dfrac{1}{365} \times \dfrac{1}{365} = \dfrac{1}{133{,}225}$. De intuïtie zegt dat het vinden van een gedeelde verjaardag onder vijftig gasten uiterst zeldzaam moet zijn.
+
+Anderen stellen zich 50 gemarmerde knikkers voor in een urne met 365 knikkers, en concluderen dat de kans ongeveer $\dfrac{50}{365}$ moet zijn.
+
+Beide intuïties zijn onjuist. In werkelijkheid is de kans **97%**.
+
+# De berekening
+
+In de kansrekening is het vaak eenvoudiger om de complementaire gebeurtenis te bekijken: wat is de kans dat *niemand* een verjaardag deelt?
+
+We hebben 365 beschikbare dagen en 50 mensen. Wat is de kans dat persoon 1 op *een* dag jarig is? Niet een vooraf vastgestelde datum als 8 juli, maar gewoon *elke* dag van het jaar. Dat is 365 keuzes uit 365, oftewel:
+
+$$\dfrac{365}{365} = 1 \quad (100\%).$$
+
+En wat is de kans dat persoon 2 op een andere dag jarig is dan persoon 1? Persoon 2 kan elke dag vieren behalve de ene die al bezet is, wat 364 opties overlaat:
+
+$$\dfrac{364}{365} \approx 0{,}99726 \quad (99{,}7\%).$$
+
+De gezamenlijke kans dat *beide* personen op verschillende dagen vieren, is:
+
+$$\dfrac{365}{365} \times \dfrac{364}{365} \approx 0{,}9973 \quad (99{,}7\%).$$
+
+Wat gebeurt er als we een derde persoon introduceren? Persoon 3 moet de geboortedata van personen 1 en 2 vermijden, wat 363 beschikbare dagen overlaat:
+
+$$\dfrac{365}{365} \times \dfrac{364}{365} \times \dfrac{363}{365} = \dfrac{132{,}132}{133{,}225} \approx 0{,}9918 \quad (99{,}2\%).$$
+
+Een vierde persoon laten we over 362 onderscheidende dagen:
+
+$$\dfrac{365}{365} \times \dfrac{364}{365} \times \dfrac{363}{365} \times \dfrac{362}{365} \approx 0{,}9836 \quad (98{,}4\%).$$
+
+Met elk individu dat aan de groep wordt toegevoegd, daalt de kans dat iedereen een unieke verjaardag heeft gestaag.
+
+Deze reeks uitbreidend over alle 50 mensen: persoon 50 heeft $365 - 49 = 316$ unieke data over. De kans dat alle 50 mensen onderling verschillende verjaardagen hebben, is:
+
+$$\dfrac{365}{365} \times \dfrac{364}{365} \times \dfrac{363}{365} \times \dots \times \dfrac{317}{365} \times \dfrac{316}{365} = \dfrac{365!}{365^{50} \times (365 - 50)!} \approx 0{,}0296.$$
+
+Er is dus maar **2,9%** kans dat niemand in de zaal een verjaardag deelt!
+
+De kans op de complementaire gebeurtenis, dat minstens twee mensen een verjaardag delen, is daarom:
+
+$$1 - 0{,}0296 = 0{,}9704 \quad (\sim 97{,}0\%).$$
+
+Onder de vijftig gasten op het feest waren er maar liefst zes mensen die een verjaardag deelden, wat drie gedeelde paren opleverde.
+
+De kans overschrijdt de drempel van 50% verrassend vroeg: in een zaal met slechts **23 mensen** is de kans op een gedeelde verjaardag al $0{,}5073$ (ruwweg 50,7%).
+
+In de wiskunde hangt dit combinatorische drukte-effect nauw samen met het **duivenhokprincipe** (of het dozenprincipe van Dirichlet).
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: foto van verjaardagskaarsjes door Will Clayton ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)).*
+* *Foto van de speech via het OpenCurve-archief.*

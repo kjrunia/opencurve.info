@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /minus-minus-and-negative-times-negative/
   - /minus-minus-and-negative-times-negative/index.html
-  - /nl/min-en-min-en-min-keer-min/
-  - /nl/min-en-min-en-min-keer-min/index.html
 ---
 
 ::: {.column-screen}

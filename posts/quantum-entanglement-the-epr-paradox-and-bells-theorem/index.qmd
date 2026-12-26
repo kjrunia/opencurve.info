@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /quantum-entanglement-the-epr-paradox-and-bells-theorem/
   - /quantum-entanglement-the-epr-paradox-and-bells-theorem/index.html
-  - /nl/kwantumverstrengeling-de-epr-paradox-en-de-stelling-van-bell/
-  - /nl/kwantumverstrengeling-de-epr-paradox-en-de-stelling-van-bell/index.html
 ---
 
 ::: {.column-screen}

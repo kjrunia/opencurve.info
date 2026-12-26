@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /why-exactly-do-glass-and-liquids-refract-light/
   - /why-exactly-do-glass-and-liquids-refract-light/index.html
-  - /nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/
-  - /nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/index.html
 ---
 
 ::: {.column-screen}

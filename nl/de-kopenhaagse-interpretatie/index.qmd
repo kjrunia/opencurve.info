@@ -1,0 +1,109 @@
+---
+title: "De Kopenhaagse interpretatie"
+description: "Hoe Niels Bohr en Werner Heisenberg probeerden het kwantummeetprobleem op te lossen via de instorting van de golffunctie"
+date: "2020-07-25"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/the-copenhagen-interpretation/bohr-heisenberg.jpg" class="nolightbox" alt="Archiefzwart-witfoto van de natuurkundigen Werner Heisenberg links en Niels Bohr rechts in gesprek aan een tafel." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Dus, je leest deze post op een kwantummechanisch ding, of het nu een draagbaar apparaat is of een minder mobiele desktopcomputer. Dit is allemaal mogelijk omdat kwantummechanica de meest succesvolle theorie is die de mens heeft weten te bedenken. Toch zijn er nog een paar dingen uit te zoeken. Eén van die dingen heet het meetprobleem en zit op het niveau van een Nobelprijs. Sinds 1925 werd één manier om dit op te lossen vooral voorgesteld door [Niels Bohr](https://en.wikipedia.org/wiki/Niels_Bohr) en [Werner Heisenberg](https://en.wikipedia.org/wiki/Werner_Heisenberg). Zij bedachten wat nu de Kopenhaagse interpretatie genoemd wordt.
+:::
+
+# Golffunctie
+
+Laten we de mechanica nog even kort doornemen zoals beschreven in [Het dubbelspleetexperiment](/nl/het-dubbelspleetexperiment/). Stel dat we een stel vrije elektronen loslaten, wat betekent dat ze niet worden gestoord of ingesloten door enige interactie met wat dan ook. Ze worden vanuit een kanon gelanceerd richting een scherm met twee spleten.
+
+Eén belangrijk element om het gedrag van het elektron te beschrijven is de zogenaamde [golffunctie](/nl/kwantummechanica-in-tien-ideeen-voor-mensen-onderweg/) (het andere element is de [Schrödinger-vergelijking](/nl/dit-is-geen-atoom/)). Het is een wiskundige beschrijving van alle mogelijke toestanden waarin het elektron zich kan bevinden zodra je het meet. In het geval van ons dubbelspleetexperiment kijken we naar twee mogelijke toestanden met betrekking tot zijn positie: het kan zich in de positiestoestand 'bij spleet 1' bevinden of in de positiestoestand 'bij spleet 2'.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Het scherm met spleten $|1\rangle$ en $|2\rangle$.](/posts/the-copenhagen-interpretation/double-slit-drawing.jpeg){#fig-double-slit fig-alt="Perspectieftekening van één rechtopstaand barrièrescherm met twee smalle verticale rechthoekige spleten op een lichtblauw geverfde achtergrond."}
+:::
+
+Laten we het symbool $|\Psi\rangle$ gebruiken om de golffunctie van het elektron aan te duiden. Dit is inderdaad de echte notatie voor de golffunctie in de kwantummechanica. We gebruiken $|1\rangle$ en $|2\rangle$ voor de positiestoestanden spleet 1 en spleet 2.
+
+Wanneer we geen deeltjesmetende detectoren bij beide spleten plaatsen, zullen we dus niet weten door welke spleet het elektron is gegaan. De kwantummechanica schrijft voor dat de golffunctie van ons vrije elektron met betrekking tot zijn positie in de ruimte de optelling is van de twee mogelijke spleten waar hij doorheen kan. Het is waar dat hij ook tegen het scherm kan botsen, de spleten missend. Laten we al die posities $|b_n\rangle$ noemen, waarbij $b$ staat voor botsen-tegen-het-scherm en $n$ een nummer is dat elke piepkleine positie op het scherm aanwijst die geen spleet is. De golffunctie kan dan als volgt worden geschreven[^1]:
+
+$$|\Psi\rangle = |1\rangle + |2\rangle + |b_1\rangle + |b_2\rangle + \dots + |b_n\rangle$$
+
+Anders gezegd: met betrekking tot zijn positie bevindt het elektron zich in een superpositie van spleet 1 en spleet 2 en een heleboel andere posities op het eerste scherm die nergens heen leiden behalve een roemloos einde op dat eerste scherm.
+
+Het ongemeten, vrije deeltje is golfachtig, het gaat tegelijk door beide spleten, gespreid als een golf, zoals zichtbaar op het tweede scherm: na een tijdje is daar een golfinterferentiepatroon ontstaan.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Het typische interferentiepatroon voor golfachtige verschijnselen wordt zichtbaar op het tweede scherm wanneer vrije elektronen door de twee spleten gaan.](/posts/the-copenhagen-interpretation/Water-waves-3.jpeg){#fig-interference fig-alt="Tekening van twee schermen in serie: een voorste barrière met twee spleten en een achter detectiescherm met een vage, meerbandige golfinterferentiefiguur."}
+:::
+
+# Meting
+
+Maar zodra je deeltjesdetectoren op beide spleten bevestigt, tonen de detectoren dat het deeltje altijd maar door één spleet gaat. Ook het interferentiepatroon verdwijnt op slag en maakt plaats voor je typische deeltjesachtige patroon.
+
+De detectoren bepalen of meten de positie van het elektron: óf bij spleet 1 óf bij spleet 2. Op de een of andere manier meten ze het elektron nooit op spleet 1 én 2 tegelijk. Met andere woorden: zijn golfachtige bestaan is vervangen door een deeltjesachtig bestaan!
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Het typische deeltjesachtige patroon verschijnt op het tweede scherm zodra je detectoren bij de spleten plaatst om de positie van het deeltje te meten.](/posts/the-copenhagen-interpretation/pellets.jpeg){#fig-pellets fig-alt="Tekening van een dubbelspleetscherm en een achter detectiescherm met twee scherpe verticale kolommen van gelokaliseerde deeltjesinslag stipjes."}
+:::
+
+# De Kopenhaagse interpretatie
+
+Aan studenten wordt doorgaans de volgende interpretatie van deze vreemde gebeurtenissen geleerd.
+
+::: {.callout-note appearance="minimal"}
+Bij meting stort de golffunctie van het deeltje in.
+:::
+
+Dat is alles. Dit is de kern van de Kopenhaagse interpretatie. Deze verklaring van wat er gebeurt bij de meting is vernoemd naar de stad waar Niels Bohr werkte.
+
+Met andere woorden: alle termen van de golffunctie 'storten in' tot nog één term. Stel dat we meten dat het elektron door spleet 2 gaat, dan wordt door een of andere onbekende wiskundige operatie onze golffunctie
+
+$$|\Psi\rangle = |1\rangle + |2\rangle + |b_1\rangle + |b_2\rangle + \dots + |b_n\rangle$$
+
+van alle overige termen ontdaan, waardoor de meetuitkomst is:
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Een weergave van termen in de golffunctiesuperpositie die bij meting worden weggestreept.](/posts/the-copenhagen-interpretation/wave-function-cancel.png){#fig-collapse fig-alt="Wiskundige bra-ket-vergelijking die golffunctie Psi is gelijk aan ket 1 plus ket 2 plus termen b-sub-n, met zwarte diagonale strepen die alle termen doorhalen behalve ket 2."}
+:::
+
+$$|\Psi\rangle = |2\rangle.$$
+
+Merk op dat noch de meting noch de wiskunde ook maar enigszins beïnvloedt of voorschrijft *welke* termen uiteindelijk worden weggestreept. In dit voorbeeld toevallig blijft $|2\rangle$ over. Wat uiteindelijk wordt doorgestreept is fundamenteel onvoorspelbaar. Bovendien is het proces van het doorstrepen zelf onbekend.
+
+# De Born-regel
+
+Max Born schreef in een Nobelprijswinnende voetnoot van zijn paper uit 1926 dat de kans op een oplossing van de Schrödinger-vergelijking van een kwantummechanisch systeem (zoals een elektron) evenredig is met het kwadraat van de golffunctie. Een oplossing van de Schrödinger-vergelijking vertegenwoordigt een mogelijke specifieke kwantumtoestand, zoals 'zich bij spleet 2 bevinden'. In onze vergelijkingen hierboven vertegenwoordigt elke term zo'n specifieke kwantumtoestand.
+
+Dus het enige dat we hebben is de [Born-regel](https://en.wikipedia.org/wiki/Born_rule)[^2], die stelt dat we alleen de *kans* kunnen voorspellen dat elk van de mogelijke termen na de meting niet wordt doorgestreept.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![De voetnoot waar Max Born de Nobelprijs voor kreeg.[^3]](/posts/the-copenhagen-interpretation/Max-Born-Rule-Footnote.png){.img-border #fig-born-footnote fig-alt="Historisch gedrukt Duitse tekstfragment van Zeitschrift für Physik pagina 866 van Max Born, met daarin gemarkeerde voetnoot 1, die stelt dat de kans evenredig is met het kwadraat van de functie."}
+:::
+
+# Acceptatie van de Kopenhaagse interpretatie
+
+Bohr stelde dat dit instortingsproces niet door de kwantummechanica beschreven kan worden. Deze interpretatie lijkt velen nogal onbevredigend. Zoals Nobelprijswinnaar [Steven Weinberg](https://en.wikipedia.org/wiki/Steven_Weinberg) opmerkt: "This answer is now widely felt to be unacceptable."[^4] Een groeiend aantal natuurkundigen realiseert zich dat één van de problemen is dat niemand in dit geval weet wat er nu precies door de kwantummechanica beschreven zou moeten worden en wat niet. Valt de instorting van de golffunctie bijvoorbeeld buiten het domein van het wiskundige formalisme, welke criteria moeten we dan hanteren om te bepalen of iets anders wel kwantummechanisch bestudeerd kan worden en wat nooit gekend kan worden?
+
+De grote voorvechters Heisenberg en Bohr benadrukten dat de golffunctie puur een wiskundige aangelegenheid is. Hoewel hun opvattingen niet altijd perfect aansloten, waren ze het uiteraard eens over de instorting van de golffunctie.[^5] Bohr merkte op dat we elke fysieke voorstelling van de hele kwestie moesten opgeven. Degenen die de traditionele Kopenhaagse interpretatie aanhangen zijn over het algemeen [instrumentalisten](https://en.wikipedia.org/wiki/Instrumentalism).
+
+::: {.callout-note appearance="minimal"}
+Niemand weet echter of de Kopenhaagse interpretatie klopt. Er zijn andere kandidaten die het meetprobleem proberen op te lossen.
+:::
+
+We zullen andere instrumentalistische en realistische interpretaties van de kwantummechanica bespreken in een ander stukje wiskunde en natuurkunde.
+
+---
+
+### Afbeeldingscredits en referenties
+
+* *Afbeelding bovenaan: Werner Heisenberg (links) en Niels Bohr (rechts). Foto van Fermilab, U.S. Department of Energy (Publiek domein).*
+
+[^1]: Ik laat bewust alle complexe coëfficiënten weg om de zaak voor deze post niet onnodig te compliceren.
+[^2]: Het was misschien te kitsch en/of te nerdy geweest, maar ik had het prachtig gevonden als [Robert Ludlums trilogie](https://en.wikipedia.org/wiki/Bourne_(novel_series)) er minstens één had bevat met de titel *The Bourne Rule: One Man Against the Odds*.
+[^3]: Born, M. (1926). "Zur Quantenmechanik der Stoßvorgänge", *Zeitschrift für Physik*, 37(12), pp. 863–867. doi: [10.1007/BF01397477](https://doi.org/10.1007/BF01397477).
+[^4]: Weinberg, S. (2018). "The Trouble with Quantum Mechanics", in *Third Thoughts*. Cambridge, MA: Harvard University Press, pp. 124–124.
+[^5]: Kiefer, C. (2003). "On the Interpretation of Quantum Theory — from Copenhagen to the Present Day", in Castell, L. and Ischebeck, O. (eds.) *Time, Quantum, and Information*. Berlijn: Springer, pp. 291–299. doi: [10.1007/978-3-662-10557-3_19](https://doi.org/10.1007/978-3-662-10557-3_19).

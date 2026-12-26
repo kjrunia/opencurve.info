@@ -1,0 +1,111 @@
+---
+title: "Eenvoudige probleemstellingen over relativistische energie en impuls"
+description: "De energie-impuls-invariant afleiden, massaloze deeltjes analyseren, en relativistische protonsnelheden berekenen bij hoge kinetische energieën"
+date: "2019-03-28"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/simple-problems-on-relativistic-energy-and-momentum/flare-666138-e1588487585282.jpg.webp" class="nolightbox" alt="Heldere gouden optische lensflare die licht uitstraalt tegen een gitzwarte achtergrond." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Einstein toonde aan dat de lorentztransformaties de juiste manier waren om te wisselen tussen de coördinatenstelsels van verschillende inertiaalreferentiesystemen. Hij leerde ons ook dat de klassieke wetten van Newton geen behoorlijke relativistische beschrijvingen waren. Zo verliezen de newtoniaanse impuls $\mathbf{p} = m \mathbf{v}$ en kinetische energie $E_\text{k} = \dfrac{1}{2}mv^2$ hun nauwkeurigheid bij snelheden die de lichtsnelheid naderen.
+:::
+
+In plaats daarvan is de relativistische impuls gegeven door:
+
+$$\mathbf{p} = \dfrac{m \mathbf{v}}{\sqrt{1 - \dfrac{v^2}{c^2}}}.$$
+
+En de relativistische totale energie van een deeltje met rustmassa $m$ wordt uitgedrukt als:
+
+$$E_{\text{tot}} = \dfrac{mc^2}{\sqrt{1 - \dfrac{v^2}{c^2}}}.$$
+
+In dit artikel lossen we drie fundamentele problemen op:
+
+1. Bewijs dat voor een deeltje dat met $c$ reist, de grootte van de relativistische energie gegeven wordt door $E = pc$.
+2. Toon aan dat de energie-impulsrelatie $E_{\text{tot}}^2 = p^2c^2 + m^2c^4$ universeel geldt voor een deeltje met een willekeurige invariante massa $m$ dat met een willekeurige snelheid $v$ reist.
+3. Gegeven een proton met rustmassa $m_p$, bereken zijn exacte snelheid wanneer zijn relativistische translationele kinetische energie gelijk is aan vier keer zijn rustmassa-energie.
+
+# Probleem I
+
+Omdat energie $E$ in termen van impuls $p$ uitgedrukt moet worden, isoleren we $m$ uit de scalaire grootte van de impuls $p = \dfrac{mv}{\sqrt{1 - v^2/c^2}}$:
+
+$$m = \dfrac{p \sqrt{1 - \dfrac{v^2}{c^2}}}{v}.$$
+
+Deze uitdrukking voor $m$ invullend in de vergelijking voor de totale relativistische energie geeft:
+
+$$E_{\text{tot}} = \dfrac{\left(\dfrac{p \sqrt{1 - \dfrac{v^2}{c^2}}}{v}\right)c^2}{\sqrt{1 - \dfrac{v^2}{c^2}}}.$$
+
+De lorentzfactor-term $\sqrt{1 - v^2/c^2}$ valt direct weg:
+
+$$E_{\text{tot}} = \dfrac{pc^2}{v}.$$
+
+Voor een massaloos deeltje dat met de lichtsnelheid reist ($v = c$), vereenvoudigt deze uitdrukking zich onmiddellijk tot:
+
+$$E_{\text{tot}} = \dfrac{pc^2}{c} = pc.$$
+
+# Probleem II
+
+De fundamentele relativistische energie-impuls-invariant is:
+
+$$E_{\text{tot}}^2 = p^2c^2 + m^2c^4.$$
+
+Om te verifiëren dat deze relatie identiek geldt voor elke snelheid $v < c$ en massa $m$, substitueren we de definities van $E_\text{tot}$ en $p$:
+
+$$\left(\dfrac{mc^2}{\sqrt{1 - \dfrac{v^2}{c^2}}}\right)^2 = \left(\dfrac{mv}{\sqrt{1 - \dfrac{v^2}{c^2}}}\right)^2 c^2 + m^2c^4.$$
+
+De rechtertermen van het linkerlid aftrekkend:
+
+$$\dfrac{m^2c^4}{1 - \dfrac{v^2}{c^2}} - \dfrac{m^2v^2c^2}{1 - \dfrac{v^2}{c^2}} - m^2c^4 = 0.$$
+
+De termen combinerend over de gezamenlijke noemer $1 - v^2/c^2$:
+
+$$\dfrac{m^2c^4 - m^2v^2c^2}{1 - \dfrac{v^2}{c^2}} - m^2c^4 = \dfrac{m^2c^4\left(1 - \dfrac{v^2}{c^2}\right)}{1 - \dfrac{v^2}{c^2}} - m^2c^4 = m^2c^4 - m^2c^4 = 0.$$
+
+De gelijkheid geldt identiek voor alle toegestane waarden van $m$ en $v$.
+
+# Probleem III
+
+![Een 300 GeV protonbundelinteractie in de 30-inch waterstofbellenkamer van Fermilab, waarbij 26 geladen deeltjes ontstaan.](/posts/simple-problems-on-relativistic-energy-and-momentum/HD-6B-235_(11069100644).jpg){#fig-bubble fig-alt="Historische hogenergie-fysicafoto van een bellevat met witte gekromde deeltjessporen en spiralen, geproduceerd door geladen deeltjes tegen een donkere achtergrond."}
+
+De totale relativistische energie is de som van translationele kinetische energie en rustmassa-energie:
+
+$$E_{\text{tot}} = E_{\text{k}} + E_{\text{mass}}.$$
+
+Gegeven is dat de kinetische energie van het proton vier keer zijn rustmassa-energie is:
+
+$$E_{\text{k}} = 4E_{\text{mass}}.$$
+
+Daarom is de totale energie van het proton:
+
+$$E_{\text{tot}} = 4E_{\text{mass}} + E_{\text{mass}} = 5E_{\text{mass}} = 5m_p c^2.$$
+
+Dit gelijkstellend aan de relativistische formule voor totale energie:
+
+$$\dfrac{m_p c^2}{\sqrt{1 - \dfrac{v^2}{c^2}}} = 5m_p c^2.$$
+
+Beide leden delen door $m_p c^2$:
+
+$$\dfrac{1}{\sqrt{1 - \dfrac{v^2}{c^2}}} = 5.$$
+
+Kwadrateren en oplossen naar $v^2/c^2$:
+
+$$1 - \dfrac{v^2}{c^2} = \dfrac{1}{25},$$
+
+$$\dfrac{v^2}{c^2} = 1 - \dfrac{1}{25} = \dfrac{24}{25},$$
+
+$$v = \dfrac{\sqrt{24}}{5} c = \dfrac{2\sqrt{6}}{5} c \approx 0{,}9798 c.$$
+
+Het proton reist met ongeveer **98% van de lichtsnelheid** ten opzichte van het referentiesysteem van het laboratorium.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: lensflare-illustratie via Pixabay (CC0 Public Domain).*
+* *Foto van de bellevat van Fermilab: 300 GeV protoninteractie in de 30-inch kamer met vloeibare waterstof, Fermilab / Wikimedia Commons (publiek domein).*
+* Einstein, A. (1905). "Zur Elektrodynamik bewegter Körper", *Annalen der Physik*, 322(10), pp. 891–921. doi: [10.1002/andp.19053221004](https://doi.org/10.1002/andp.19053221004).

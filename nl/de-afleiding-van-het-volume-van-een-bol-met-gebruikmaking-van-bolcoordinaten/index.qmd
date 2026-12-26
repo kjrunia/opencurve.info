@@ -1,0 +1,96 @@
+---
+title: "De afleiding van het volume van een bol met gebruikmaking van bolcoördinaten"
+description: "Een complete stapsgewijze afleiding van het volume van een 3-bal met bolcoördinaten, infinitesimale volume-elementen en drievoudige integratie"
+date: "2019-05-30"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/deriving-the-volume-of-the-inside-of-a-sphere-using-spherical-coordinates/globe-3546070.webp" class="nolightbox" alt="Close-up van een antieke geografische wereldbol gericht op het noordpoolgebied, met een metalen tijdzone-meridiaanring en gradenboog." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Hoewel de bekende [Archimedes](https://www.britannica.com/biography/Archimedes) de formule voor het volume van een bol lang vóór de geboorte van de moderne analyse afleidde, ontbreekt de afleiding via sferische poolcoördinaten en drievoudige integratie verrassend vaak in inleidende studieboeken.
+:::
+
+In deze post leiden we de klassieke formule af voor het volume van een bal:
+
+$$V = \frac{4}{3}\pi r^3,$$
+
+waarbij $r$ de straal is.
+
+Let op het bewuste gebruik van de term *bal* in plaats van *bol*: in de meetkunde staat bol voor het tweedimensionale oppervlak dat in de driedimensionale ruimte is ingebed en dus volume nul heeft. De vaste binnenruimte die door de bol wordt omsloten, heet eigenlijk een bal.
+
+# Bolcoördinaten
+
+Het volume van een infinitesimale cartesiaanse doos $\delta V$ met zijden $a$, $b$ en $c$ is gegeven door $\delta V = a \times b \times c$.
+
+In bolcoördinaten $(r, \theta, \phi)$ vormt een infinitesimaal volume-element een gekromd differentieel wigje, zoals geïllustreerd in @fig-volume-element.
+
+::: {style="width: 75%; margin: 1.5rem auto;"}
+![Een infinitesimaal volume-element $\delta V$ gedefinieerd binnen een bolcoördinatenstelsel.](/posts/deriving-the-volume-of-the-inside-of-a-sphere-using-spherical-coordinates/volume_element.png){#fig-volume-element fig-alt="Driedimensionaal assenstelsel x, y, z met een infinitesimaal volume-element dV in bolcoördinaten, aangeduid met straal r, poolhoek theta en azimutale hoek phi."}
+:::
+
+Hoewel zijn ribben licht gekromd zijn, wordt het volume van dit element in de limiet benaderd door het product van zijn drie loodrechte booglengten:
+
+$$\delta V \approx a \times b \times c.$$
+
+Met de meetkunde van sferische poolcoördinaten:
+
+$$\begin{aligned}
+a &= PQ \, \delta\phi = r\sin\theta \, \delta\phi, \\
+b &= r \, \delta\theta, \\
+c &= \delta r.
+\end{aligned}$$
+
+Deze dimensies met elkaar vermenigvuldigen geeft het volume-element:
+
+$$\delta V \approx (r\sin\theta \, \delta\phi) (r \, \delta\theta) (\delta r) = r^2\sin\theta \, \delta r \, \delta\theta \, \delta\phi.$$
+
+# De volume-integraal
+
+Als de toenames $\delta r$, $\delta\theta$ en $\delta\phi$ naar nul gaan, wordt deze benadering exact. We kunnen het totale volume van de bal $B$ daarom formuleren als een drievoudige integraal:
+
+$$V_B = \iiint_B \mathrm{d}V = \int_\phi \int_\theta \int_r r^2\sin\theta \, \mathrm{d}r \, \mathrm{d}\theta \, \mathrm{d}\phi.$$
+
+::: {style="width: 70%; margin: 1.5rem auto;"}
+![Meetkundige integratiegrenzen over de bal: straal van $0$ tot $r$, poolhoek $\theta$ van $0$ tot $\pi$, en azimutale hoek $\phi$ van $0$ tot $2\pi$.](/posts/deriving-the-volume-of-the-inside-of-a-sphere-using-spherical-coordinates/3D_ball.jpg){#fig-ball fig-alt="Driedimensionale weergave van een gedeeltelijk opengewerkte bol in een assenstelsel, waarin de rotatiehoeken phi van nul tot twee pi en theta van nul tot pi zichtbaar zijn gemaakt."}
+:::
+
+Om over elk binnenpunt van de vaste bal te integreren, bepalen we de integratiegrenzen door zijn rotatiesymmetrie te benutten (@fig-ball):
+
+1. **Radiale coördinaat ($r$):** loopt vanaf het centrum bij $r = 0$ tot aan het grensoppervlak bij $r = R$ (of $r$).
+2. **Poolhoek ($\theta$):** veegt van de positieve $z$-as naar beneden tot de negatieve $z$-as, over het bereik van $\theta = 0$ tot $\theta = \pi$.
+3. **Azimutale hoek ($\phi$):** maakt een volledige omwenteling rond de $z$-as, van $\phi = 0$ tot $\phi = 2\pi$.
+
+Deze grenzen invullend geeft:
+
+$$V_B = \int_0^{2\pi} \mathrm{d}\phi \int_0^\pi \sin\theta \, \mathrm{d}\theta \int_0^r r'^2 \, \mathrm{d}r'.$$
+
+Omdat de integratiegrenzen onafhankelijke constanten zijn, splitst de drievoudige integraal in het product van drie onafhankelijke enkele integralen:
+
+$$V_B = \left( \int_0^{2\pi} \mathrm{d}\phi \right) \left( \int_0^\pi \sin\theta \, \mathrm{d}\theta \right) \left( \int_0^r r'^2 \, \mathrm{d}r' \right).$$
+
+Elke integraal afzonderlijk uitwerkend:
+
+$$\int_0^{2\pi} \mathrm{d}\phi = \Big[ \phi \Big]_0^{2\pi} = 2\pi,$$
+
+$$\int_0^\pi \sin\theta \, \mathrm{d}\theta = \Big[ -\cos\theta \Big]_0^\pi = -(-1) - (-1) = 2,$$
+
+$$\int_0^r r'^2 \, \mathrm{d}r' = \left[ \frac{1}{3}r'^3 \right]_0^r = \frac{1}{3}r^3.$$
+
+De uitgewerkte factoren met elkaar vermenigvuldigend:
+
+$$V_B = (2\pi) \times 2 \times \left(\frac{1}{3}r^3\right) = \frac{4}{3}\pi r^3.$$
+
+Daarmee is de afleiding van Archimedes' klassieke formule via bolcoördinaten en meerdimensionale analyse voltooid.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: wereldbol met detail van het poolgebied en meridiaanring via Pixabay (CC0 Public Domain).*
+* *Illustraties van coördinatenmeetkunde en 3D-boldiagrammen door KJ Runia.*

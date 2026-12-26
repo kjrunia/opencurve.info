@@ -4,6 +4,7 @@ description: "Why intensity doesn't cause ionisation, but frequency does"
 date: "2019-03-10"
 categories: [physics]
 lang: en
+image: /posts/the-formula-that-got-albert-einstein-the-nobel-prize/Albert-14-years-enlarged.webp
 ---
 
 ::: {.column-screen}

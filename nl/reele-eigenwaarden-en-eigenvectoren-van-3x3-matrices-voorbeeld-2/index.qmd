@@ -1,0 +1,144 @@
+---
+title: "Reële eigenwaarden en eigenvectoren van 3x3-matrices, voorbeeld 2"
+description: "Een stapsgewijze tutorial op universitair niveau over het vinden van reële eigenwaarden en bijbehorende eigenvectoren van een 3x3-matrix met algebraïsche multipliciteit"
+date: "2018-12-13"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/real-eigenvalues-and-eigenvectors-of-3x3-matrices-example-2/handwriting-3x3-real-2.webp" class="nolightbox" alt="Handgeschreven notities op groen ruitjespapier met matrix A en het determinant-opzet van de karakteristieke vergelijking." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+In deze voorbeelden zullen de eigenwaarden van de matrices reële waarden blijken te zijn. Met andere woorden: de eigenwaarden en eigenvectoren liggen in $\mathbb{R}^n$.
+:::
+
+Stel dat we de volgende matrix hebben:
+
+$$\mathbf{A} = \begin{pmatrix} 8 & 0 & -5 \\ 9 & 3 & -6 \\ 10 & 0 & -7 \end{pmatrix}.$$
+
+Het doel is de eigenwaarden en de bijbehorende eigenvectoren te vinden.
+
+# Karakteristieke vergelijking
+
+Formuleer allereerst de karakteristieke vergelijking en los ze op. De oplossingen zijn de eigenwaarden van matrix $\mathbf{A}$.
+
+Is $\mathbf{I}$ de $3 \times 3$-eenheidsmatrix en $\lambda$ de scalaire eigenwaarde, dan is de karakteristieke vergelijking:
+
+$$\det(\mathbf{A} - \lambda \mathbf{I}) = 0.$$
+
+In determinantvorm geschreven:
+
+$$\begin{vmatrix} 8-\lambda & 0 & -5 \\ 9 & 3-\lambda & -6 \\ 10 & 0 & -7-\lambda \end{vmatrix} = 0.$$
+
+Kies de rij of kolom die het makkelijkst is voor het berekenen van de determinant. In dit geval werken we de tweede kolom af, want die bevat twee nullen en slechts één niet-nul element, $(3-\lambda)$:
+
+$$-0 \begin{vmatrix} 9 & -6 \\ 10 & -7-\lambda \end{vmatrix} + (3-\lambda) \begin{vmatrix} 8-\lambda & -5 \\ 10 & -7-\lambda \end{vmatrix} - 0 \begin{vmatrix} 8-\lambda & -5 \\ 9 & -6 \end{vmatrix} = 0,$$
+
+$$(3-\lambda) \begin{vmatrix} 8-\lambda & -5 \\ 10 & -7-\lambda \end{vmatrix} = 0.$$
+
+De $2 \times 2$-determinant vereenvoudigend:
+
+$$\begin{aligned}
+(3-\lambda)\left[(8-\lambda)(-7-\lambda) - (-5)(10)\right] &= 0, \\
+(3-\lambda)\left[-56 - 8\lambda + 7\lambda + \lambda^2 + 50\right] &= 0, \\
+(3-\lambda)(\lambda^2 - \lambda - 6) &= 0.
+\end{aligned}$$
+
+De kwadratische term ontbindend in factoren geeft een hanteerbare vorm:
+
+$$(3-\lambda)(\lambda + 2)(\lambda - 3) = 0,$$
+
+of equivalent:
+
+$$-(\lambda + 2)(\lambda - 3)^2 = 0.$$
+
+De oplossingen voor $\lambda$ liggen nu direct voor het oprapen:
+
+$$\lambda = -2 \quad \vee \quad \lambda = 3 \quad (\text{multipliciteit } 2).$$
+
+### De eigenwaarden verifiëren
+
+We kunnen deze waarden verifiëren via het spoor en de determinant van de matrix:
+
+1. **Spoorcontrole:** de som van de eigenwaarden moet gelijk zijn aan het spoor van $\mathbf{A}$ (de som van de hoofddiagonaalelementen):
+   $$\text{tr}(\mathbf{A}) = 8 + 3 - 7 = 4 \quad \Longleftrightarrow \quad (-2) + 3 + 3 = 4. \quad \checkmark$$
+2. **Determinantcontrole:** het product van de eigenwaarden moet gelijk zijn aan $\det(\mathbf{A})$:
+   $$\det(\mathbf{A}) = 3\left[(8)(-7) - (-5)(10)\right] = 3(-56 + 50) = -18 \quad \Longleftrightarrow \quad (-2) \times 3 \times 3 = -18. \quad \checkmark$$
+
+# Eigenvectorvergelijkingen
+
+Om de eigenvectoren te bepalen, laat:
+
+$$\mathbf{v} = \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix},$$
+
+die voldoet aan:
+
+$$(\mathbf{A} - \lambda \mathbf{I})\mathbf{v} = \mathbf{0}.$$
+
+In matrixvorm:
+
+$$\begin{pmatrix} 8-\lambda & 0 & -5 \\ 9 & 3-\lambda & -6 \\ 10 & 0 & -7-\lambda \end{pmatrix} \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix},$$
+
+wat het stelsel lineaire vergelijkingen oplevert:
+
+$$\begin{cases}
+(8-\lambda)x_1 - 5x_3 = 0, \\
+9x_1 + (3-\lambda)x_2 - 6x_3 = 0, \\
+10x_1 + (-7-\lambda)x_3 = 0.
+\end{cases}$$
+
+# De eigenvectoren vinden
+
+## Eigenwaarde $\lambda = -2$
+
+$\lambda = -2$ invullend in de eigenvectorvergelijkingen:
+
+$$\begin{cases}
+(8 - (-2))x_1 - 5x_3 = 0 \implies 10x_1 - 5x_3 = 0, \\
+9x_1 + (3 - (-2))x_2 - 6x_3 = 0 \implies 9x_1 + 5x_2 - 6x_3 = 0, \\
+10x_1 + (-7 - (-2))x_3 = 0 \implies 10x_1 - 5x_3 = 0.
+\end{cases}$$
+
+De eerste en derde vergelijking reduceren beide tot $2x_1 = x_3$. $x_3 = 2x_1$ invullend in de tweede vergelijking:
+
+$$9x_1 + 5x_2 - 6(2x_1) = 0 \implies -3x_1 + 5x_2 = 0 \implies 3x_1 = 5x_2.$$
+
+De kleinste positieve gehele waarden stellend: als $x_1 = 5$, dan $x_2 = 3$ en $x_3 = 10$.
+
+Zo is een eigenvector behorend bij $\lambda = -2$:
+
+$$\mathbf{v}_1 = \begin{pmatrix} 5 \\ 3 \\ 10 \end{pmatrix}.$$
+
+We verifiëren dit via matrix-vectorvermenigvuldiging $\mathbf{A}\mathbf{v} = \lambda \mathbf{v}$:
+
+$$\begin{pmatrix} 8 & 0 & -5 \\ 9 & 3 & -6 \\ 10 & 0 & -7 \end{pmatrix} \begin{pmatrix} 5 \\ 3 \\ 10 \end{pmatrix} = \begin{pmatrix} 40 + 0 - 50 \\ 45 + 9 - 60 \\ 50 + 0 - 70 \end{pmatrix} = \begin{pmatrix} -10 \\ -6 \\ -20 \end{pmatrix} = -2 \begin{pmatrix} 5 \\ 3 \\ 10 \end{pmatrix}. \quad \checkmark$$
+
+## Eigenwaarde $\lambda = 3$
+
+$\lambda = 3$ invullend in de eigenvectorvergelijkingen:
+
+$$\begin{cases}
+(8 - 3)x_1 - 5x_3 = 0 \implies 5x_1 - 5x_3 = 0, \\
+9x_1 + (3 - 3)x_2 - 6x_3 = 0 \implies 9x_1 - 6x_3 = 0, \\
+10x_1 + (-7 - 3)x_3 = 0 \implies 10x_1 - 10x_3 = 0.
+\end{cases}$$
+
+De eerste en derde vergelijking vereisen $x_1 = x_3$, terwijl de tweede vergelijking $9x_1 = 6x_3$ (oftewel $3x_1 = 2x_3$) vereist. De enige gelijktijdige oplossing is $x_1 = 0$ en $x_3 = 0$.
+
+Omdat de term $(3-\lambda)x_2$ reduceert tot $0 \cdot x_2 = 0$, is $x_2$ volledig onbeperkt en fungeert als vrije variabele. $x_2 = 1$ stellend, levert de eigenvector op:
+
+$$\mathbf{v}_2 = \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}.$$
+
+Verificatie:
+
+$$\begin{pmatrix} 8 & 0 & -5 \\ 9 & 3 & -6 \\ 10 & 0 & -7 \end{pmatrix} \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix} = \begin{pmatrix} 0 \\ 3 \\ 0 \end{pmatrix} = 3 \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}. \quad \checkmark$$
+
+---
+
+### Referenties en downloads
+
+* *Hero-afbeelding: handgeschreven wiskundige notities door KJ Runia.*

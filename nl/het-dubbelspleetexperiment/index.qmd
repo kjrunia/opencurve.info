@@ -1,0 +1,149 @@
+---
+title: "Het dubbelspleetexperiment"
+description: "Hoe het afvuren van deeltjes door twee nauwe spleten de klassieke intuïtie brak en de golf-deeltjesnatuur van de werkelijkheid onthulde"
+date: "2020-05-02"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/the-double-slit-experiment/sand-984114.jpg" class="nolightbox" alt="Close-up van fijn woestijnzand gevormd in zachte, vloeiende golfpatronen onder warm zonlicht, als knipoog naar de dualiteit van korrels en golven." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Meer dan driehonderd jaar geleden waren chagrijnige oude heren met pruiken uit de zeventiende eeuw of staartjes met zwarte linten uit de achttiende verdeeld in twee kampen. Ze bekvechten over wat voor soort verschijnsel licht is. "Licht is golven", zeiden [Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens), [Hooke](https://en.wikipedia.org/wiki/Robert_Hooke), [Euler](https://en.wikipedia.org/wiki/Leonhard_Euler) en vrienden. "Nee nee, licht is deeltjes", zeiden [Newton](https://en.wikipedia.org/wiki/Isaac_Newton), [Laplace](https://en.wikipedia.org/wiki/Pierre-Simon_Laplace) en collega's. Sneller vooruit naar 1990 en zelfs mijn natuurkundedocent op de middelbare school bekent dat hij nog steeds niet zeker was van het juiste antwoord.
+:::
+
+Zijn verwarring is begrijpelijk. Hoewel hij de juiste manier van denken had kunnen kennen, is de oorzaak van dit troebele water te herleiden tot de inmiddels beroemde reeks dubbelspleetexperimenten.
+
+Dus, ga met me mee door de spleten van de wetenschap te tuimelen, de waanzinnige wereld van de kwantumfysica in, waar bewezen werd dat één ding zich op twee plekken tegelijk bevond. Of toch niet?
+
+# De opstelling
+
+Stel dat je een jachtgeweer had dat in één schot een wolk van talloze piepkleine loden korreltjes kon verspreiden. Mik je op een scherm met twee dunne spleten, zodat er slechts enkele doorheen kunnen, welk schotpatroon zou je dan verwachten op een scherm daarachter?
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 1. Een scherm met twee spleten](/posts/the-double-slit-experiment/double-slit-drawing.jpeg)
+:::
+
+Ik ben er behoorlijk zeker van dat je antwoord sterk zal correleren met de situatie zoals afgebeeld in Figuur 2.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 2. Het scherm met de dubbele spleten en een scherm daarachter met het typische inslagpatroon van korreltjes of deeltjes](/posts/the-double-slit-experiment/pellets.jpeg)
+:::
+
+Dit is precies wat je zou verwachten als de dingen waarmee je schiet piepkleine korreltjes zijn, of piepkleine *deeltjes*. Geen verrassing hier.
+
+Stel je nu voor dat we het scherm met de twee spleten langzaam half in een vijver zouden dompelen. Watergolven rollen langzaam richting het eerste scherm, zoals afgebeeld in Figuur 3.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 3. Beide schermen staan nu deels onder water. Watergolven naderen het eerste scherm.](/posts/the-double-slit-experiment/Water-waves-1.jpeg)
+:::
+
+Hoe zouden die golven eruitzien nadat ze door de spleten zijn gegaan? Van bovenaf bekeken zou het eruitzien als Figuur 4.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 4. Als de golven door de twee spleten gaan, veranderen ze in twee cirkelvormig uitspreidende golven, zoals twee stenen in een vijver.](/posts/the-double-slit-experiment/Water-waves-2.jpeg)
+:::
+
+De twee spleten transformeren de golven in twee cirkelvormig uitspreidende golven. Als twee stenen die in een vijver worden gegooid. Je kunt zien hoe de golven elkaar zullen kruisen. Je verwacht misschien dat er op deze kruispunten een interactie plaatsvindt, en je zou gelijk hebben.
+
+Laten we in feite eens naar een echte vijver kijken. In de animatie van Figuur 5 zie je duidelijk hoe deze twee circulaire golven met elkaar interfereren. Ontmoeten twee toppen elkaar, dan versterken ze elkaars amplitude, terwijl twee dalen die elkaar ontmoeten elkaars dal-igheid versterken (ook amplitude, maar dan in de andere richting). En waar een top een dal ontmoet, heffen ze elkaar op!
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 5. Twee circulaire golven in een echte vijver.](/posts/the-double-slit-experiment/Interference-in-water.gif)
+:::
+
+Kijk nu naar de animatie van Figuur 6 en let vooral op wat het tweede scherm ontvangt: plekken waar de golven het scherm raken zijn wit en plekken waar helemaal geen golven zijn, zijn zwart.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 6. De witte gebieden zijn waar de (versterkte) golven het tweede scherm raken, de zwarte gebieden zijn de delen waar geen golven aanwezig zijn door onderlinge opheffing](/posts/the-double-slit-experiment/double_slit.gif)
+:::
+
+Dus nu weten we wat er gebeurt als er golven naar de twee spleten geworpen zouden worden. In tegenstelling tot wat je ziet wanneer je korreltjes naar het scherm zou schieten, zou je zien wat afgebeeld staat in Figuur 7.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 7. De dubbelspleetopstelling met het typische patroon op het tweede scherm wanneer er golven doorheen zijn gegaan](/posts/the-double-slit-experiment/Water-waves-3.jpeg)
+:::
+
+We hebben nu dus twee opties. Is wat we op de spleten afschieten deeltjes, dan krijgen we wat links staat in Figuur 8. Richten we golven op de spleten, dan krijgen we wat rechts staat in Figuur 8.
+
+::: {style="width: 85%; margin: 1.5rem auto;"}
+![Figuur 8. Gingen er deeltjes door de spleten, dan zie je het patroon links. Zijn het golven, dan krijg je het patroon rechts.](/posts/the-double-slit-experiment/Particles-and-waves-prediction.jpeg)
+:::
+
+# Youngs interferentie-experiment
+
+Thomas Young was een veelweter en arts. In de jaren 1790 schreef hij een proefschrift over de fysische en wiskundige eigenschappen van geluid. In 1800 presenteerde hij aan de Royal Society, de nationale academie van wetenschappen van het VK, zijn theorie dat licht óok een golf is. Hij werd met groot scepticisme ontvangen, want de gelijken van Newton en Laplace waren voorstanders van de theorie dat licht uit deeltjes bestaat.
+
+Young toonde vervolgens aan dat zij ongelijk hadden. Een opmerkelijk feit is dat hij helemaal geen twee spleten gebruikte. Hij liet een bundel zonlicht door een speldgaatje gaan om zo een heel piepklein bundeltje zonlicht te verkrijgen. Vervolgens plaatste hij een 'kaartje' vóór het speldgaatje, waardoor hij het kleine bundeltje in wezen in twee nog kleinere bundels splitste die vervolgens met elkaar interfereren. Het resulterende lichtpatroon zou eruit hebben gezien zoals getoond in Figuur 9.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Figuur 9. Het patroon dat Young produceerde door zonlicht te splitsen](/posts/the-double-slit-experiment/558px-Double_slit_interference_sunlight.png)
+:::
+
+Was licht uit deeltjes geweest, dan zou je een volkomen ander patroon hebben gezien. Dit resultaat correspondeert echter volkomen met de golftheorie van licht. Young concludeerde daarom dat licht inderdaad een golfverschijnsel is. Hij noemde dit de belangrijkste van zijn prestaties.
+
+Dit markeerde het begin van de acceptatie van de golftheorie van licht (johoe voor Huygens en vrienden) en het vertrek van de deeltjestheorie van licht (jammer dan voor Newton en vr... nou ja, collega's, in ieder geval).
+
+# Of toch deeltjes?
+
+Max Planck, Albert Einstein en een paar andere collega's zouden later aantonen dat licht evengoed uit deeltjes bestaat. In [een eerdere post](/nl/de-formule-waar-albert-einstein-de-nobelprijs-mee-won/), *De formule waarmee Albert Einstein de Nobelprijs won en die ons de hele tijd van zonnebrand zou moeten weerhouden*, bespraken we Einsteins bevinding die hem de Nobelprijs opleverde.
+
+Kortom: Max Planck en Albert Einstein toonden aan dat bepaald gedrag van licht alleen verklaard kon worden als het bestond uit kleine pakketjes energie, kwanta zoals ze gelabeld werden.
+
+::: {style="width: 40%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Figuur 10. Individuele elektronen die zich op het detectiescherm ophopen](/posts/the-double-slit-experiment/206px-Double-slit_experiment_results_Tanamura_2.jpg)
+:::
+
+Daarbij vonden experimentatoren nog een eigenaardigheid. In de jaren 1960 werd over het algemeen verwacht dat elektronen zich gedroegen als deeltjes, als korreltjes of kogellagers. Dus in plaats van licht vuurden ze telkens één elektron af op een splitter en lieten een scherm daarachter het elektron opvangen. Wat ze aanvankelijk zagen was te verwachten: een paar (11) losse stipjes op het scherm zoals getoond in Figuur 10. Maar terwijl de individuele elektronen bleven worden afgevuurd, één na de ander, begon zich een verbijsterend patroon af te tekenen, het soort dat je zou verwachten bij interfererende golven! Wacht, wat?
+
+Zijn het dan tóch golven? Maar het waren individuele elektronen! Hoe?
+
+Zoals te verwachten deden experimentatoren hetzelfde met individuele fotonen, de lichtkwanta waar Max Planck en Einstein het over hadden. Er werd extreem laag-intensief licht opgewekt tot het punt waar afzonderlijke fotonen op het scherm werden afgevuurd. Hetzelfde resultaat. In eerste instantie lijken ze zich als deeltjes te gedragen, maar dan ontstaat dit golfpatroon.
+
+# Twee plekken tegelijk?
+
+Theoretici theoriseerden vervolgens dat de enige verklaring was dat één enkel elektron en één enkel foton op de een of andere manier tegelijk door de twee spleten gingen, waardoor een soort zelfinterferentie ontstond zodat dit golfpatroon zou verschijnen én tegelijk een deeltjespatroon behouden bleef.
+
+Om deze theorie te toetsen plaatsten mensen deeltjesdetectoren bij de twee spleten om te zien of het enkele elektron of het enkele foton inderdaad tegelijk door beide spleten vloog.
+
+Het resultaat was opnieuw verbijsterend: het golfpatroon verdween en wat ze ervoor terugkregen was het patroon dat je zou verwachten als de deeltjes échte deeltjes waren, het patroon leek op het patroon in Figuur 2. Tegelijkertijd detecteerden ze het deeltje nooit bij beide detectoren. Ze werden uitsluitend ooit door één detector gedetecteerd, alsof het deeltjes waren.
+
+Zodra ze echter de detectoren verwijderden, ontstond het golfpatroon weer.
+
+En ook als ze slechts één detector bij één spleet plaatsten, verdween het golfpatroon weer en verscheen het deeltjespatroon.
+
+Het was alsof het elektron en het foton wisten wanneer er naar ze gekeken werd en dan besloten zich anders te gedragen.
+
+Dit heet het *meetprobleem*. In de volgende post bespreken we dit uitgebreider.
+
+Mensen begonnen nu te spreken over de *golf-deeltjesdualiteit* van elementaire deeltjes. Zijn deeltjes nu échte deeltjes of golven? Het zijn allebei, zei men nu. Soms zijn het golven, soms deeltjes.
+
+# Velden
+
+Tegenwoordig is het heersende theoretische paradigma uiteraard de kwantumveldentheorie: wiskundige veldbeschrijvingen die het gedrag van 'deeltjes' zoals het elektron, het foton en een hele dierentuin van elementaire bestanddelen van onze werkelijkheid vatten. De succesvolste kwantumveldentheorie tot op heden heet het Standaardmodel van de deeltjesfysica. In [een eerdere post](/nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/), *Waarom breken glas en vloeistoffen licht nu precies?*, duiken we een beetje de kwantumveldentheorie in.
+
+Kortom, de vraag of licht uit deeltjes of golven bestaat is inmiddels beantwoord: het zijn velden. Hetzelfde geldt voor elektronen. En alle andere elementaire 'deeltjes'. Het is allemaal velden.
+
+Zolang er geen interactie met de buitenwereld plaatsvindt, zoals met detectoren, zijn een foton of elektron onderdeel van de golffuncties van hun respectieve elektromagnetische en elektronvelden, geregeerd door de vergelijking van Schrödinger. Ze lijken erg sterk op golven. Zodra ze echter met iets interacteren, zoals een detector, wordt er een deeltje gedetecteerd, slechts een plakje van de volledige golffunctie van een foton of elektron.
+
+Ik beloof je dat we deze laatste twee alinea's in een latere post uitvoerig uitpakken. We hebben er al een beetje over uitgeweid in [Dit is geen atoom](/nl/dit-is-geen-atoom/).
+
+# Maar, zeg het me nu gewoon: zitten ze op twee plekken?
+
+Nee, zelfs niet technisch gesproken. Taalkundig dan? Ook nee. Die uitspraak is vermoedelijk het resultaat van het door elkaar halen, of van het gebrek aan een betere manier om zowel metaforische als fysische beschrijvingen te geven van wat er gaande is. Het verraadt ook het nog altijd aanwezige, verouderde beeld van wat fotonen en elektronen geacht werden te zijn. Zouden elektronen zich op twee plekken tegelijk bevinden, dan verbeeld je je ze nog steeds als piepkleine korreltjes, waarvan twee kopieën door beide spleten vliegen die op de een of andere manier met elkaar interfereren. En zo is het gewoon niet.
+
+De juiste uitdrukking is dat elektronen, fotonen en dergelijke *geen definitieve locatie hebben*: hun bestaan is simpelweg in de ruimte verspreid volgens de golffunctie, waarvan de tijdevolutie op zijn beurt gehoorzaamt aan de vergelijking van Schrödinger. Lees zeker ook [Dit is geen atoom](/nl/dit-is-geen-atoom/), waar dit in meer detail wordt uitgelegd.
+
+Best mind-bending, toch? Mooi. Welkom bij de club. Grote geesten vóór jou hebben de tijd moeten nemen om hun hoofd rond het dubbelspleetexperiment te buigen. Nu ben jij er één van.
+
+---
+
+### Afbeeldingscredits en referenties
+
+* *Afbeelding bovenaan door [Free-Photos](https://pixabay.com/photos/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=984114) via Pixabay.*
+* *Zonlicht-diffractiepatroon door Aleksandr Berdnikov onder [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en).*
+* *Single electron build-up series. Results of a double-slit experiment performed by Dr. Tonomura showing the build-up of an interference pattern of single electrons. Numbers of electrons are 11 (a), 200 (b), 6000 (c), 40000 (d), 140000 (e). Door [Belsazar](https://commons.wikimedia.org/wiki/File:Double-slit_experiment_results_Tanamura_2.jpg) onder [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en).*

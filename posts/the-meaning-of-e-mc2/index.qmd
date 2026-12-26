@@ -55,7 +55,7 @@ Sometimes, people misinterpreted Albert Einstein. In the old days, again, being 
 
 Well, no. He wrote in his third 1905 paper (1905a, p. 920), *Zur Elektrodynamik bewegter Körper*, an equation for the kinetic energy of an electron, which went as follows:
 
-![Excerpt from Einstein's 1905 paper showing the formula for kinetic energy](First-Emc2-perhaps.jpeg){.img-border}
+![Excerpt from Einstein's 1905 paper showing the formula for kinetic energy](First-Emc2-perhaps.JPEG){.img-border}
 
 While it may not look like it, you could say that this was his first expression for the relationship between (kinetic) energy, mass, and speed of light squared.[^6] It does require a little translation, but it's easy. Ignore the part in the middle, focus on the letter $W$, and the part behind the last equals sign. You should know that in modern notation, kinetic energy $W = E_k$, rest mass $\mu = m_0$, and speed of light $V = c$. So, what it says is:
 

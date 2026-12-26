@@ -457,3 +457,19 @@ figure.img-border img {
     font-size: 2.5rem !important;
   }
 }
+
+/* Vlaggetjes in de navbar (taalwisselaar).
+   LET OP: de pré-existente regel `nav.navbar img { ... !important }`
+   (bedoeld voor het logo) overridet gewone regels voor navbar-afbeeldingen.
+   Daarom hogere specificiteit + eigen !important; beide vlaggen zijn 3:2,
+   dus width/height verhouden zich als 1.2em : 0.8em. */
+.navbar .nav-link .nav-flag {
+  height: 0.8em !important;
+  width: 1.2em !important;
+  max-width: none !important;
+  max-height: none !important;
+  display: inline-block !important;
+  vertical-align: -0.08em;
+  margin: 0 0.3em 0 0 !important;
+  border-radius: 2px;
+}

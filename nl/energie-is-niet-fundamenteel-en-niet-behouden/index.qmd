@@ -1,0 +1,86 @@
+---
+title: "Energie is niet fundamenteel en niet behouden"
+description: "Waarom energie een wiskundig boekhoudgereedschap is in plaats van een fysische substantie, en hoe de expansie van de ruimtetijd globale energiebehoud doorbreekt"
+date: "2019-02-02"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/energy-is-neither-fundamental-nor-conserved/warpedspacetime.webp" class="nolightbox" alt="Diepe-ruimteaanzicht van melkwegcluster Abell 2537, met lichtende gouden elliptische stelsels en omringende zwaartekrachtlens-bogen die achtergrondsterrenlicht verbuigen." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Soms heb je iemand kunnen horen zeggen dat "alles uiteindelijk energie is". "Einstein zei zelf dat massa gelijkstaat aan energie, wij zijn zelf energie, licht is energie, en alles in dit universum is energie." Vaak wordt het voorgesteld als de fundamentele substantie waar alles van gemaakt is. En dat energie behouden wordt. Beide uitspraken zijn onjuist.
+:::
+
+Om meteen tot de kern te komen: energie is een wiskundig begrip. Het is geen substantie, en het is geen mysterieus "ontwijvend iets". Er stroomt niets van het ene object naar het andere. Het is een getal, zeer nuttig en ingenieus om berekeningen mee te doen en voorspellingen op te baseren voor de toestand van een fysisch systeem. Het is slimme wiskundige boekhouding, afkomstig van de zeventiende-eeuwse universeel geleerde Gottfried Wilhelm von Leibniz (@fig-leibniz).
+
+::: {style="width: 50%; margin: 1.5rem auto;"}
+![Gottfried Wilhelm von Leibniz (ca. 1695). Portret door Christoph Bernhard Francke.](/posts/energy-is-neither-fundamental-nor-conserved/194px-Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg){#fig-leibniz fig-alt="Olieportret van de Duitse universeel geleerde Gottfried Wilhelm von Leibniz met een donkere krullenpruik en historische kledij."}
+:::
+
+Hier moeten we onderscheid maken tussen *fysische objecten* en *eigenschappen* van die objecten. Denk aan eigenschappen als positie, volume, massa, snelheid en energie. Deze vijf eigenschappen zijn getallen: wiskundige grootheden. Op school leerden we grootheden uit te drukken in eenheden die fysische verschijnselen aanduiden: locatie, grootte, traagheid, beweging en boekhoudinvarianten.
+
+Neem als voorbeeld een rollende kanonskogel A. Deze fysische bal heeft twee meetbare eigenschappen: massa $m_A$ en snelheid $v_A$. Stel dat er nog een rollende kanonskogel is met massa $m_B$ en snelheid $v_B$, die de tegenovergestelde richting op beweegt. Ze zullen botsen. Hun snelheden en richtingen veranderen na de botsing.
+
+Leibniz merkte op dat voor elke bal zijn massa vermenigvuldigd met zijn gekwadrateerde snelheid, bij elkaar opgeteld, een totaal oplevert dat voor en na een elastische botsing identiek blijft (@fig-vis-viva).
+
+![Wiskundige boekhouding van kinetische grootheden voor en na een botsing.](/posts/energy-is-neither-fundamental-nor-conserved/IMG_0807.JPG){.img-border #fig-vis-viva fig-alt="Handgetekend diagram dat demonstreert dat de som van massa keer snelheid kwadraat voor de botsing gelijk is aan de som erna."}
+
+Zowel het product als de som zijn niet meer dan getallen. De wiskundige grootheid die ontstaat uit massa vermenigvuldigd met snelheid kwadraat noemde Leibniz *vis viva* ("levende kracht").
+
+Er volgden decennia van verfijning. In Leibniz' oorspronkelijke formulering ontbrak een factor één half $\left(\dfrac{1}{2}mv^2\right)$, was een uitbreiding naar thermische dissipatie nodig, en kreeg het felle concurrentie van de newtoniaanse impulsbehoud.
+
+Aan het begin van de negentiende eeuw was de universeel geleerde Thomas Young de eerste die het woord "energie" schriftelijk gebruikte, in zijn *Course of Lectures on Natural Philosophy and the Mechanical Arts*. In de loop van de tijd breidde het begrip zich uit tot voorbij mechanica en warmte, naar elektrische, magnetische, chemische en nucleaire interacties.
+
+# Behoud van energie
+
+::: {style="width: 35%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Emmy Noether (1882–1935), Duits wiskundige die het diepe verband tussen symmetrieën en behoudswetten bewees.](/posts/energy-is-neither-fundamental-nor-conserved/157px-Noether.jpg){#fig-noether fig-alt="Zwart-wit portretfoto van wiskundige Emmy Noether met een blouse met een donkere strikdas."}
+:::
+
+Emmy Noether (@fig-noether), een wiskundig genie, legde de rigoureuze fundering voor behoudswetten in de natuurkunde. Dankzij **Noethers theorema** begrijpen we *waarom* energie behouden blijft in een geïsoleerd systeem: de wetten van de natuurkunde bezitten continue **translatiesymmetrie in de tijd**.
+
+Met andere woorden: de wetten van de natuur veranderen niet van het ene moment op het andere. Of een botsing nu om tien uur plaatsvindt of twee uur later, de fysische interactie verloopt identiek. Wanneer een fysisch systeem tijdsymmetrie bezit, stelt Noethers theorema ons in staat om daar direct een behouden scalaire grootheid uit af te leiden: energie.
+
+# Einstein en kosmologische expansie
+
+![Tijdlijn van de metrische expansie van de ruimte over 13,7 miljard jaar, in late tijdperken aangedreven door donkere energie.](/posts/energy-is-neither-fundamental-nor-conserved/universe.jpg){#fig-expansion fig-alt="Diagram met de expansiegeschiedenis van het universum, van kwantumfluctuaties en inflatie via sterrenvorming tot versnelde expansie."}
+
+Wat velen niet beseffen is dat sinds Einstein de algemene relativiteitstheorie formuleerde, globaal energiebehoud níet geldt voor het waarneembare universum als geheel.
+
+Op menselijke schalen geldt tijdsymmetrie tot buitengewone precisie. Werktuigbouwkunde, scheikunde en alledaagse laboratoriumnatuurkunde werken onder strikt lokaal behoud.
+
+Op kosmologische schalen is de ruimtetijd zelf echter dynamisch en expanderend (@fig-expansion, @fig-dark-energy). Omdat de meetkunde van de ruimtetijd verandert met de kosmologische tijd, bezit het universum geen globale translatiesymmetrie in de tijd.
+
+![Ruimtetijdkromming geïllustreerd als een coördinatenraster dat verbogen wordt door massaverdelingen en kosmische versnelling.](/posts/energy-is-neither-fundamental-nor-conserved/darkenergygravity.jpg){#fig-dark-energy fig-alt="Artistieke 3D-weergave van melkwegstelsels op een verbogen groen zwaartekrachtraster, onder een expanderend paars raster dat kosmologische versnelling voorstelt."}
+
+Een duidelijk voorbeeld is de kosmologische roodverschuiving van fotonen: naarmate het universum expandeert, worden lichtgolven die kosmologische afstanden afleggen uitgerekt. Omdat de energie van een foton recht evenredig is met zijn frequentie ($E = h\nu$), heeft een roodverschoven foton bij aankomst minder energie dan bij uitzending. Die energie is niet in een ander reservoir terechtgekomen; ze is simpelweg niet behouden in een tijdsafhankelijke metriek.
+
+Wanneer we een voldoende klein gebied van de ruimte isoleren gedurende een kort tijdsinterval, is de ruimtetijd bij benadering vlak, is de tijdsymmetrie hersteld en geldt energiebehoud als een uitstekende lokale benadering.
+
+# Niet fundamenteel, maar essentieel
+
+Energie kan om twee hoofdredenen niet worden gezien als een fundamentele bouwsteen van ons universum:
+
+1. Het is een wiskundige scalaire grootheid die eigenschappen als massa en beweging meet, geen fysische vloeistof of tastbaar materiaal.
+2. Haar behoud is voorwaardelijk, afgeleid uit translatiesymmetrie in de tijd via Noethers theorema, en faalt op kosmologische schalen waar de ruimtetijd expandeert.
+
+Hoewel energie geen mystieke essentie is, blijft het een onmisbaar boekhoudgereedschap in alle takken van de natuurkunde, dat complexe relativistische invarianten compact verpakt:
+
+$$E_{\text{tot}} = \dfrac{mc^2}{\sqrt{1 - \dfrac{v^2}{c^2}}}.$$
+
+Energie is niet het universum zelf, maar de wiskundige balans van de natuur.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: melkwegcluster Abell 2537 als zwaartekrachtlens, gefotografeerd door de NASA/ESA Hubble Space Telescope (publiek domein).*
+* *Portret van Gottfried Wilhelm von Leibniz (ca. 1695) door Christoph Bernhard Francke, Herzog Anton Ulrich Museum (publiek domein).*
+* *Portret van Emmy Noether (vóór 1910), publiek domein.*
+* *Kosmologisch tijdlijndiagram via NASA/WMAP Science Team (publiek domein).*
+* *Vis viva-botsingsdiagram door KJ Runia.*

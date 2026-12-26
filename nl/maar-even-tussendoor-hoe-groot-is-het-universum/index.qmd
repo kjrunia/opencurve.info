@@ -1,0 +1,81 @@
+---
+title: "Hoe groot is het universum?"
+description: "De schaal van het waarneembare universum, de werking van versnelde kosmische expansie, en waarom de aarde in het centrum staat van zijn eigen zichtbare bel"
+date: "2019-03-23"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/how-big-is-the-universe/milky-way-1023340.webp" class="nolightbox" alt="Silhouet van een persoon op een donkere bergkam die opkijkt naar de vibrerende, gloeiende boog van de Melkweg in een met sterren bezaaide nachtelijke hemel." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Mocht een kind vragen hoe groot het universum nu precies is, dan wil je weten wat het eerlijkste, rechttoe-rechtaanste antwoord is. Hoewel er geen directe manier is om zijn totale grootte met absolute zekerheid te kennen, helpen telescopen en wiskunde enorm bij het schatten van de schaal van wat we kunnen waarnemen wanneer we naar de nachtelijke hemel kijken.
+:::
+
+# Waarneembaar universum
+
+Stel je voor dat je zweeft in stikdonkere duisternis, zonder referentiekader. In de zak van je ruimtepak vind je een uitschuifbare monokulaire telescoop. Door de lenzen turend als een nachtelijke navigator, ontdek je wat eerst een vage lichtpunt lijkt, dat geleidelijk oplost in een heel cluster van schitterende punten.
+
+![Een astronaut die in de ruimte zweeft en een verre spiraalvormige melkwegstelsel observeert.](/posts/how-big-is-the-universe/galaxy-3279274.jpg){#fig-astronaut fig-alt="Kunstwerk van een astronaut in een ruimtepak, zwevend in de diepe ruimte met uitgestrekte arm naar een gloeiend blauw spiraalstelsel."}
+
+Rondzwenkend, kijkend omhoog, omlaag en in elke richting, ontdek je een astronomisch aantal clusters van melkwegstelsels om je heen, die samen een bolvormige horizon vormen waarin jij exact in het meetkundig centrum staat (@fig-astronaut).
+
+De natuurkunde leert ons dat licht zich met een eindige snelheid voortplant ($c \approx 3 \times 10^8\text{ m/s}$). Er bestaan daarom mogelijk meer melkwegstelsels dan de zichtbare, maar hun licht heeft simpelweg niet genoeg tijd gehad om sinds de oerknal onze sensoren te bereiken.
+
+Het gebied van de ruimtetijd dat we *in principe* kunnen waarnemen, afgebakend door de eindige lichtsnelheid en de kosmologische tijd in plaats van technologische beperkingen, heet het **waarneembare universum**.
+
+Nu de cruciale kanttekening: het hele universum kan enorm veel groter zijn dan ons waarneembare stuk, maar we kunnen niet meten met hoeveel, omdat licht van voorbij de horizon ons waarschijnlijk nooit zal bereiken. Het universum expandeert, en die expansie versnelt.
+
+![Het waarneembare universum afgebeeld als een bolvormige horizon met de aarde in het centrum, omringd door de onbekende uitgestrektheid van de verdere kosmos.](/posts/how-big-is-the-universe/How-Big-is-the-Universe.jpg){#fig-bubble fig-alt="Kosmologisch diagram met een gouden bol als het waarneembare universum met de aarde in het centrum, ingebed in een veel grotere donkere uitgestrektheid van hypothetische, niet-waargenomen melkwegstelsels."}
+
+Wat onze positie in het centrum betreft: waar je ook staat in de open ruimte, de afstand van je standpunt tot je waarnemingshorizon is in elke richting gelijk. Drijf je naar een andere regio, dan beweegt je waarnemingsbel met je mee.
+
+Datzelfde meetkundige principe geldt voor de positie van de aarde in de kosmologie (@fig-bubble). Dit betekent níet dat de aarde in het centrum van het hele universum staat, de kosmos heeft geen fysiek centrum, maar elke waarnemer staat per definitie in het centrum van zijn eigen *waarneembare* bol.
+
+# Versnelde expansie
+
+Licht dat van voorbij onze kosmische horizon wordt uitgezonden, kan ons niet bereiken omdat de structuur van de ruimte met een versnellend tempo expandeert. Met elke verstrijkende seconde wordt er meer metrische afstand gecreëerd dan licht kan afleggen.
+
+Stel je voor dat je door een lange hotelgang loopt naar een deuropening helemaal aan het eind. Stel je nu voor dat de gang dynamisch oprekt: de vloer en muren vervormen niet slechts optisch, maar er ontstaat nieuwe fysieke ruimte tussen jou en de uitgang. Hoewel je blijft doorlopen, wijkt de deuropening sneller terug dan je loopt.
+
+![Het beroemde dolly-zoomeffect uit *Poltergeist* (1982), dat illustreert hoe de ruimte sneller rekt dan voorwaartse beweging.](/posts/how-big-is-the-universe/CraftyUnderstatedGreendarnerdragonfly-size_restricted.gif){#fig-hallway fig-alt="Filmstill van een gerekt perspectief door een schemerige huishoudelijke gang met een open deuropening aan het verre eind, die optische expansie demonstreert."}
+
+Dit scenario weerspiegelt wat een eenzaam foton meemaakt wanneer het door een uiterst verre ster wordt uitgezonden: het reist met de lichtsnelheid door expanderende ruimte, maar kan de afstand niet overbruggen omdat de tussenliggende ruimte sneller expandeert dan $c$ (@fig-hallway). De verre melkwegstelsels bewegen niet fysiek met superluminale snelheden dóór de ruimte; het is de ruimtetijdmetriek zelf die rekt.
+
+# Geschatte grootte
+
+::: {.callout-note appearance="minimal"}
+Met het huidige expansietempo en gezien de kosmische leeftijd van 13,8 miljard jaar heeft het **waarneembare universum** een medebewegende diameter van ongeveer **93 miljard lichtjaar**. Dat komt overeen met ruwweg $8{,}8 \times 10^{23}\text{ km}$ ($5{,}5 \times 10^{23}\text{ mijl}$).
+:::
+
+In ruimtevolume beslaat dit gebied ongeveer $4 \times 10^{80}\text{ m}^3$ (of zo'n $4 \times 10^{83}\text{ liter}$).
+
+Ter vergelijking: de aarde heeft een fysiek volume van zo'n $1{,}083 \times 10^{21}\text{ liter}$, wat betekent dat onze planeet slechts ongeveer $0{,}000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,3\%$ van het waarneembare volume inneemt.
+
+::: {.callout-note appearance="minimal"}
+De totale grootte van het hele **universum** blijft echter onbekend. Het kan eindig en gesloten zijn, of ruimtelijk vlak en oneindig. De observationele kosmologie heeft geen bovengrens vastgesteld.
+:::
+
+# ESO-kosmische zoom
+
+Een animatie van de European Southern Observatory (ESO) illustreert deze kosmische schaal levendig, uitzoomend vanaf de ESO Supernova Planetarium in Garching, Duitsland, de diepe ruimte in (@fig-eso). Zodra de camera de Melkweg verlaat, staat elk lichtpuntje niet voor een individuele ster, maar voor een heel melkwegstelsel met honderden miljarden sterren.
+
+[![Screenshot van ESO's kosmische zoom-animatie van München naar de diepe ruimte. Klik om op YouTube te bekijken.](/posts/how-big-is-the-universe/ESO-Supernova.jpg){#fig-eso fig-alt="Luchtfotosimulatie van de campus van de ESO Supernova Planetarium in Duitsland, overgaand in een kosmologisch aanzicht van het omringende landschap."}](https://youtu.be/hy2cxmHuEAs)
+
+# Epiloog
+
+Kijken over deze afstanden is onlosmakelijk verbonden met terugkijken in de tijd. Omdat licht met eindige snelheid reist, betekent het waarnemen van objecten miljarden lichtjaren verder, dat je ze waarneemt zoals ze miljarden jaren geleden waren, vlak bij het aanbreken van de structuurvorming. Elke telescopische blik in de diepe ruimte is letterlijk een reis door de kosmische geschiedenis.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: silhouet tegen de Melkweg via Pixabay (CC0 Public Domain).*
+* *Digitale kunst van astronaut en stelsel via Pixabay (CC0 Public Domain).*
+* *Diagram van het waarneembare universum, aangepast naar oorspronkelijk werk van Strogoff ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).*
+* *Filmstill uit Poltergeist (1982), Metro-Goldwyn-Mayer.*
+* *Screenshot van de kosmische zoom met dank aan ESO / European Southern Observatory.*

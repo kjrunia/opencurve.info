@@ -1,0 +1,113 @@
+---
+title: "Het vermoeden van Collatz"
+description: "Waarom één van de simpelste wiskundige regels nog altijd één van de moeilijkste is om te bewijzen"
+date: "2020-04-27"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/the-collatz-conjecture/featured-image-collatz-harriss.webp" class="nolightbox" alt="Abstracte organische, op zeeschepsels lijkende vertakkende structuur die de banen van Collatzreeksen voorstelt" style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Dit vermoeden is waarschijnlijk één van de makkelijkst te begrijpen uit de geschiedenis van de wiskunde die nog niet bewezen is. De schoonheid ervan is dat een leerling uit de bovenbouw van de basisschool de berekeningen best zou kunnen doen, terwijl tot op heden zelfs de grootste wiskundige geesten niet hebben kunnen bewijzen of en waarom het vermoeden van Collatz waar is of niet. Van de grote, in 1996 overleden Hongaarse wiskundige Paul Erdős wordt het citaat toegeschreven: "Mathematics may not be ready for such problems."[^1]
+:::
+
+# De regels
+
+Er is enige controverse over of de productieve Duitse wiskundige Lothar Collatz in 1937, twee jaar na zijn promotie, daadwerkelijk de eerste was die op het idee kwam. Het staat ook bekend als het '$3n + 1$-probleem', het vermoeden van Ulam, het probleem van Kakutani, het vermoeden van Thwaites, het algoritme van Hasse, of het probleem van Syracuse. Had je de indruk dat de meeste van deze namen naar andere, echte personen verwijzen, dan heb je gelijk.
+
+Aangezien de regels van het vermoeden zo simpel zijn, is het goed mogelijk dat veel mensen onafhankelijk van elkaar hetzelfde idee hebben gehad.
+
+Dit zijn de regels:
+
+1. Neem een willekeurig positief geheel getal, een positief geheel getal, zoals dat heet.
+2. Doe één van de volgende dingen:
+   * is het getal even, deel dan door 2;
+   * is het getal oneven, vermenigvuldig dan met 3 en tel er 1 bij op.
+3. Neem de uitkomst en doe één van de volgende dingen:
+   * is de uitkomst 1, stop dan;
+   * is de uitkomst niet 1, ga dan terug en doe stap 2 opnieuw, maar deze keer met de uitkomst als startgetal voor één van de twee bewerkingen, enzovoort.
+
+::: {.callout-note appearance="minimal"}
+Het vermoeden van Collatz luidt als volgt: vanaf welk positief geheel getal je ook start, ongeacht het aantal stappen, je zult altijd 1 als einduitslag krijgen.
+:::
+
+*(Merk op dat je, zou je de stappen met 1 blijven uitvoeren, in slechts drie stappen zou terugkomen op 1, tot in der eeuwigheid. Dat is gewoon saai en zinloos, dus stop bij 1.)*
+
+# Voorbeeld
+
+Laten we het uitproberen. We starten met 10:
+
+* 10 is even; gedeeld door 2 is 5.
+* 5 is oneven; maal 3 plus 1 is 16.
+* 16 is even; gedeeld door 2 is 8.
+* 8 is even; gedeeld door 2 is 4.
+* 4 is even; gedeeld door 2 is 2.
+* 2 is even; gedeeld door 2 is 1. We zijn er!
+
+Dat kostte ons 6 stappen. Je kunt zelf een paar getallen proberen als je wilt. Nou ja, laat je computer, mobiele telefoon of tablet het saaie werk maar doen, wat kan via [onze online calculator](https://tools.opencurve.info/collatzconjecture/).
+
+# Visualisatie
+
+Zoals je vermoedelijk via de link hierboven zag, kunnen we de stappen die het Collatzalgoritme voortbrengt ook visualiseren. We tonen snel een paar alternatieven voordat we doorgaan naar de beroemdste, de [visualisatie van Edmund Harriss](#de-visualisatie-van-edmund-harriss) (waarvoor we een JavaScript-applet schreven, joehoe!).
+
+Stel dat we het verloop van de uitkomsten van ons voorbeeld plotten. We startten met 10. Zoals je ziet fluctueren de waarden wat voordat ze naar 1 dalen:
+
+![Verloopplot van de Collatzreeks beginnend bij 10](/posts/the-collatz-conjecture/10-progression.png)
+
+Kijk eens naar de volgende. We startten bij 8000. Het numerieke verloop is:
+
+$$8000 \to 4000 \to 2000 \to 1000 \to 500$$
+$$\to 250 \to 125 \to 376 \to 188 \to 94$$
+$$\to 47 \to 142 \to 71 \to 214 \to \dots$$
+$$\to 4 \to 2 \to 1$$
+
+Dat zijn veel getallen voordat het algoritme tot 1 leidt. Honderdenveertien stappen, om precies te zijn. Dit is hoe het eruitziet:
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Verloopplot van de Collatzreeks beginnend bij 8000](/posts/the-collatz-conjecture/8000-progression.png)
+:::
+
+Zoals je ziet fluctueert de hele plot behoorlijk. Het is, eerlijk gezegd, een beetje een rommelige boel. Er is geen duidelijk patroon anders dan dat het uiteindelijk naar 1 convergeert. Aangezien de waarden heel snel behoorlijk groot kunnen worden, plotten we dezelfde grafiek in een semi-logaritmisch raster. De $y$-as is logaritmisch, de $x$-as blijft lineair.
+
+![Verloopplot van de reeks beginnend bij 8000 op een semi-logaritmische schaal](/posts/the-collatz-conjecture/8000-progression-semi-log.png)
+
+Puur om onszelf te amuseren, laten we de stapvolgorde omkeren, zodat de plot gespiegeld wordt en convergeert naar de waarde 1 in de linksonderhoek:
+
+![Omgekeerde verloopplot op semi-logaritmische schaal, convergerend naar 1](/posts/the-collatz-conjecture/8000-progression-semi-log-reversed.jpg)
+
+Aangezien we niet weten hoeveel stappen het kan duren voordat een reeks getallen eindigt op 1, veranderen we ook de $x$-as naar een logaritmische schaal. We krijgen dit:
+
+![Omgekeerde verloopplot met beide assen op logaritmische schalen](/posts/the-collatz-conjecture/8000-progression-log-reversed.jpg)
+
+Met deze kunnen we waarschijnlijk een heleboel reksen visualiseren! Tot slot plotten we nu een *reeks van reeksen*!
+
+Ten eerste lieten we onze JavaScript-applet de reeks berekenen beginnend bij 10000. Daarna lieten we hem de reeks berekenen beginnend bij 9999. Enzovoort, omlaag, tot hij bij 4 komt. En dat alles vervolgens in één keer plotten! Om te voorkomen dat het te dicht wordt, omdat verschillende reksen elkaar overlappen, voegen we aan elke plot wat transparantie toe. Is hetzelfde 'pad' gevolgd, dan verschijnt dat pad 'donkerder'. Dit is het resultaat:
+
+![Overlay-plot van Collatzreeksbanen van 4 tot 10000 op dubbel logaritmische schaal](/posts/the-collatz-conjecture/10000-progression-log-reversed.PNG)
+
+Dit wordt bijna een vorm van kunst. Zou je deze plot inlijsten, zonder de titels, assen en schalen, alleen de plot, dan heb je een geometrisch kunstwerk met als titel 'Het vermoeden van Collatz' of zoiets.
+
+Met [deze applet](https://tools.opencurve.info/collatzconjecture/collatzcollection.html) kun je je eigen 'kunst' genereren zoals hierboven.
+
+# De visualisatie van Edmund Harriss
+
+[Edmund Harriss](https://maxwelldemon.com/), een wiskundige werkzaam aan de University of Arkansas, bedacht een prachtige visualisatie van verlopen van Collatzreeksen, die [te zien was](https://youtu.be/LqKpkdRRLZw) op het wiskundige YouTube-kanaal Numberphile.
+
+![Een screenshot van de video van Numberphile met een deels handgemaakte versie van de visualisatie van Edmund Harriss](/posts/the-collatz-conjecture/screenshot-Collatz-Numberphile.jpeg)
+
+De visualisatieregels zijn simpel. Terwijl het algoritme de Collatzregels doorloopt, gaat het als volgt: is de huidige stap twee keer de waarde van de volgende stap, roteer dan een vaste hoeveelheid met de klok mee, anders roteer de helft van die vaste hoeveelheid tegen de klok in (en, wederom, stop bij waarde 1).
+
+Het resultaat is een bundel draden die lijkt op een of ander organisch wezen: rommelig en schijnbaar gerandomiseerd binnen zekere randvoorwaarden, net als de natuur.
+
+We schreven een JavaScript-applet die een benadering van zijn visualisatie produceert, die gebruikt is om de kopafbeelding te genereren. Je kunt hem [hier](https://tools.opencurve.info/collatzconjecture/collatz-harriss.html) zelf proberen.
+
+Nu we op verschillende manieren het rommelige karakter hebben gevisualiseerd waarin Collatzreeksen verlopen, is het misschien niet verrassend dat het lastig is gebleken de code te kraken. Nou ja, de onderliggende wiskundige code dan, niet de JavaScript-code.
+
+---
+
+[^1]: Guy, Richard K. (2004). "E17: Permutation Sequences". *Unsolved problems in number theory* (3rd ed.). Springer-Verlag. pp. 336–7. ISBN 0-387-20860-7. Zbl [1058.11001](https://zbmath.org/?format=complete&q=an:1058.11001).

@@ -1,0 +1,104 @@
+---
+title: "Min en min, en min keer min"
+description: "Eenvoudige algebraïsche bewijzen dat aftrekken van een negatief getal een positief oplevert en dat het vermenigvuldigen van twee negatieve getallen een positief oplevert"
+date: "2019-02-25"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/minus-minus-and-negative-times-negative/featureimage.jpg" class="nolightbox" alt="Conceptuele illustratie van handen die een centrale blauwe bol met een wit plusteken vasthouden, omringd door zwevende witte bollen met mintekens." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Min en min is plus. En min keer min is plus. Twee minnen maken een plus. Je zult deze uitdrukkingen vaak gehoord of uitgesproken hebben. Ook al weet je dit al, hier vind je een algebraïsch bewijs, gewoon als naslagwerk. Vereisten: eenvoudige algebra van de middelbare school.
+:::
+
+# Min en min is plus
+
+We leerden allemaal op school dat het aftrekken van een negatief getal gelijkstaat aan het optellen van de positieve tegenhanger van dat getal. Bijvoorbeeld:
+
+$$1 - (-2) = 1 + 2 = 3.$$
+
+Met variabelen in plaats van specifieke getallen kunnen we dit algemeen formuleren als:
+
+$$a - (-b) = a + b,$$
+
+waarbij $a$ en $b$ willekeurige reële getallen zijn.
+
+Laten we dit bewijzen uit het ongerijnde. Stel in plaats daarvan dat het tegendeel waar was:
+
+$$a - (-b) = a - b.$$
+
+$a$ van beide leden aftrekkend:
+
+$$-(-b) = -b.$$
+
+Het plaatsen van haakjes rond $-b$ aan de rechterkant maakt de structuur duidelijker:
+
+$$-(-b) = (-b).$$
+
+Laat $c = (-b)$. Invullen van $c$ in de vergelijking geeft:
+
+$$-c = c,$$
+
+wat absurd is voor elk niet-nul reëel getal (bijvoorbeeld: $-1 = 1$). Omdat de aanname direct leidt tot een onmogelijke tegenspraak, moet de oorspronkelijke stelling gelden:
+
+$$a - (-b) = a + b.$$
+
+# Min keer min is plus
+
+We leerden ook dat het vermenigvuldigen van twee negatieve getallen een positief product oplevert. We bewijzen dat:
+
+$$(-a)(-b) = ab,$$
+
+voor alle reële getallen $a$ en $b$.
+
+We beginnen met de basisidentiteit:
+
+$$(-a)(-b) = (-a)(-b).$$
+
+Nul optellen verandert de waarde van een uitdrukking niet:
+
+$$(-a)(-b) = (-a)(-b) + 0.$$
+
+Omdat elk reëel getal vermenigvuldigd met nul gelijk is aan nul ($a \times 0 = 0$), schrijven we nul als $a(0)$:
+
+$$(-a)(-b) = (-a)(-b) + a(0).$$
+
+Nu drukken we $0$ uit als het verschil $(b - b)$:
+
+$$(-a)(-b) = (-a)(-b) + a(b - b).$$
+
+De haakjes uitwerkend met de distributieve eigenschap ($a(b - b) = ab + a(-b)$):
+
+$$(-a)(-b) = (-a)(-b) + ab + a(-b).$$
+
+De tweede en derde term verwisselend:
+
+$$(-a)(-b) = (-a)(-b) + a(-b) + ab.$$
+
+Kijk nu naar de eerste twee termen aan de rechterkant:
+
+$$(-a)(-b) = \Big[ (-a)(-b) + a(-b) \Big] + ab.$$
+
+De gemeenschappelijke factor $(-b)$ uit de gehaakte termen buiten halend:
+
+$$(-a)(-b) = (-b)\Big[(-a) + a\Big] + ab.$$
+
+Omdat $(-a) + a = 0$, verdwijnt de eerste term volledig:
+
+$$(-a)(-b) = (-b)(0) + ab = 0 + ab = ab.$$
+
+Daarom:
+
+$$(-a)(-b) = ab. \quad \blacksquare$$
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: conceptuele 3D-bollenillustratie via Pixabay (CC0 Public Domain).*
+* *Algebraïsche bewijzen en afleidingen door KJ Runia.*

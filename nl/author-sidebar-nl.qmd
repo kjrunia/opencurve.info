@@ -1,0 +1,13 @@
+::: {.column-margin}
+::: {.author-sidebar}
+![](/kj_photo.png){.author-photo}
+
+::: {.author-name}
+[**KJ Runia, BSc (Hons) Maths Phys (Open) MInstP AMIMA**](/nl/about.html)
+:::
+
+::: {.author-bio}
+Heeft een Bachelor of Science (Honours)-graad in de wiskunde en de natuurkunde behaald aan de School of Mathematics and Statistics en de School of Physical Sciences van The Open University in Milton Keynes, Verenigd Koninkrijk. Studeert momenteel voor een MSc in de wiskunde met een sterke oriëntatie op theoretische natuurkunde (toegepaste wiskunde). Is lid van het Institute of Physics (IOP) en associate member van het Institute of Mathematics and its Applications (IMA).
+:::
+:::
+:::

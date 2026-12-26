@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /finding-the-normal-force-in-planar-non-uniform-circular-motion-using-polar-coordinates/
   - /finding-the-normal-force-in-planar-non-uniform-circular-motion-using-polar-coordinates/index.html
-  - /nl/de-normaalkracht-bij-een-versnelde-rotatie-in-een-vlak-met-polaire-coordinaten/
-  - /nl/de-normaalkracht-bij-een-versnelde-rotatie-in-een-vlak-met-polaire-coordinaten/index.html
 ---
 
 ::: {.column-screen}

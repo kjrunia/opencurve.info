@@ -1,0 +1,198 @@
+---
+title: "Het onzekerheidsprincipe van Heisenberg"
+description: "Waarom het onzekerheidsprincipe van Heisenberg niet over onhandige metingen of mystiek gaat, maar over fundamentele golfmechanica en Fourierparen"
+date: "2020-06-27"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/heisenbergs-uncertainty-principle/horizon-light-black-and-white-road-street-night-1003841-pxhere.com.jpg" class="nolightbox" alt="Nachtelijke langebelichtingsfoto in zwart-wit van een kronkelende weg met levendige rode en witte autolichtsporen, ter illustratie van doorlopende beweging en snelheid in de tijd" style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Misschien niet zo beroemd als de formule van Einstein, maar tegenwoordig zullen veel mensen toch minstens één keer van de uitdrukking "het onzekerheidsprincipe van Heisenberg" hebben gehoord. Het speelt een belangrijke rol in de kwantummechanica. Misschien heb je gehoord dat je, telkens wanneer je materie waarneemt of meet, door de grofheid of inherente onnauwkeurigheid van het meetinstrument, onvermijdelijk je eigen waarneming verstoort. Dat zou je er dan van weerhouden om kennis te vergaren met bevredigende zekerheid. Sterker nog, in het algemeen zou het onzekerheidsprincipe van Heisenberg stellen dat niets zeker kan zijn. Met het risico kleurloos en cliché over te komen: al deze uitspraken zijn volkomen en absoluut fout. Laten we eens kijken naar wat het echt zegt, zullen we?
+:::
+
+::: {style="width: 60%; margin: 1.5rem auto;"}
+![Werner Heisenberg in Göttingen in 1924.](/posts/heisenbergs-uncertainty-principle/HeisenbergWerner_1924_Göttingen.jpeg){#fig-heisenberg fig-alt="Zwart-witfoto van een jonge Werner Heisenberg in een pak, staand achter laboratoriumapparatuur en een schoolbord met Duits handschrift."}
+:::
+
+# Fouriertransformatieparen
+
+Ruilverhoudingen. Wie heeft er niet een hekel aan? Weet je nog dat je ouders zeiden dat je dit mocht hebben maar dan dat niet, of misschien een beetje van dit maar dan minder van dat? Verrassend genoeg hebben minstens drie beroemde filosofen er een paar woorden over geschreven, elk op hun eigen manier treurend over het bestaan van ruilverhoudingen en hoe daarmee om te gaan. De één koos ervoor er helemaal opstandig van te worden en [schreef](https://en.wikipedia.org/wiki/I_Want_It_All_(Queen_song)): "I want it all, I want it all, and I want it now!" (May, 1988). De andere twee kozen er echter pragmatischer voor en [postuleerden](https://en.wikipedia.org/wiki/You_Can%27t_Always_Get_What_You_Want) dat "you can't always get what you want" (Jagger & Richards, 1968). Zij wisten uiteraard dat het leven je soms Fouriertransformatieparen brengt. Het bekendere voorbeeld is natuurlijk het onzekerheidsprincipe van Heisenberg.
+
+::: {.callout-note appearance="minimal"}
+Beperk je het bereik van mogelijke posities van een deeltje in de ruimte ($\Delta x$), dan vergroot je het bereik van mogelijke momenta[^1] langs de $x$-richting ($\Delta p_x$), en omgekeerd.
+:::
+
+Dit wordt als volgt geformaliseerd:
+
+$$\Delta x \Delta p_x \geq \dfrac{\hbar}{2}.$$
+
+Voor de volledige duidelijkheid: het deltasymbool $\Delta$ is een bereik van een bepaalde grootheid. Meestal wordt een $\Delta$ gedefinieerd als het verschil tussen twee waarden. Stel dat je punt $A$ van je tuinhek op $0{,}1$ meter van je muur meet en punt $B$ op $0{,}7$ meter van je muur, dan is de $\Delta$ van de afstanden, oftewel de lengte tussen punten $A$ en $B$, gelijk aan $0{,}7 - 0{,}1 = 0{,}6$ meter.
+
+In het principe van Heisenberg staat dat het product van het *bereik* van mogelijke posities $\Delta x$ en het *bereik* van mogelijke momenta $\Delta p_x$ groter is dan of gelijk aan een bepaald getal. Let wel: een piepklein getal. Het symbool $\hbar$ staat voor de [constante van Planck](https://en.wikipedia.org/wiki/Planck_constant) gedeeld door $2\pi$, en het resultaat wordt vervolgens nog eens doormidden gehakt.
+
+Dit betekent dat wanneer de één groter wordt, $\Delta p_x$ bijvoorbeeld, de ander kleiner wordt, in dat geval $\Delta x$. En omgekeerd.
+
+::: {.callout-tip collapse="true"}
+## Klik hier als je een beetje wilt rekenen. Het is heel eenvoudig.
+
+Zomaar even voor een intuïtief inzicht in deze relatie: stel dat $\dfrac{\hbar}{2} = 1$ en dus dat $\Delta x \Delta p_x = 1$. Stel nu verder dat $\Delta x = 0{,}5$. Welke waarde moet $\Delta p_x$ dan hebben om aan deze vergelijking te voldoen? Juist: $\Delta p_x$ moet $2$ zijn, want $0{,}5 \times 2 = 1$, anders is de vergelijking onwaar.
+
+Laten we $\Delta x$ nu kleiner maken. Met andere woorden, we gaan proberen de locatie veel nauwkeuriger te pinpointen. Zeg dus: $\Delta x = 0{,}001$. Welke waarde moet $\Delta p_x$ dan aannemen om aan de vergelijking te voldoen? Je raadt het goed: $\Delta p_x$ moet nóg groter worden: $\Delta p_x = 1000$, want $0{,}001 \times 1000 = 1$. Zou je de situatie omdraaien, dus de grootte van $\Delta p_x$ verkleinen, dan moet op zijn beurt $\Delta x$ groter worden.
+
+In werkelijkheid is $\dfrac{\hbar}{2}$ veel kleiner dan 1. Sterker nog, het is ongeveer $5{,}273 \times 10^{-35}\text{ J}\cdot\text{s}$. Dat zijn vierendertig nullen achter de komma en dan eindigend op 5273. Het is ongelooflijk klein. Geen zorgen, we komen daar nog op terug.
+
+Hopelijk zie je nu de relatie tussen $\Delta x$ en $\Delta p_x$ zoals geformuleerd door Heisenberg. Ze vullen elkaar aan. Wanneer een bereik van mogelijke waarden groter wordt, met andere woorden wanneer de $\Delta$, het bereik aan waardeopties, groter is, wordt de werkelijke waarde onzekerder. Vandaar het woord 'onzekerheid' in het onzekerheidsprincipe van Heisenberg.[^2]
+:::
+
+Maar hoe komt dit? Hoewel dit principe een centrale rol speelt in de kwantummechanica, is het fundamenteel gezien geen kwantummechanische wet. Het principe bestaat algemener in vele situaties in de natuurkunde en, nog algemener, in de wiskunde.
+
+In de wiskunde zegt men van de variabelen positie en momentum dat ze een Fouriertransformatiepaar vormen. In weer andere wiskundige jargon: positie en momentum zijn zogenaamde geconjugeerde variabelen.
+
+# Geluid
+
+Een bekend, niet-kwantummechanisch voorbeeld van het onzekerheidsprincipe is het bepalen van de toonhoogte van een geluid. Hoe 'hoog' een noot is hangt af van de frequentie.
+
+De meest vertrouwde manier waarop we geluidsgolven afbeelden is een simpele sinusgolf. Hij stelt het simpelst mogelijke geluid voor. Ook is het het saaist mogelijke geluid.
+
+De $x$-as stelt de tijd voor. De $y$-as stelt de amplitude van het geluid voor, de hardheid, de intensiteit ervan. Zoals je ziet herhaalt de geluidsgolf zich in de tijd; het patroon is cyclisch. Eén volledige cyclus is wanneer de plot klaar is met omhooggaan, omlaaggaan, verder omlaaggaan en weer omhooggaan. De tijd die nodig is om één cyclus te voltooien wordt aangeduid met het symbool $T$, de periode genaamd.[^3] Deze geluidsgolf heet dus periodiek.
+
+![Een tijd-amplitudeplot van een sinusoïdale geluidsgolf.](/posts/heisenbergs-uncertainty-principle/Sin-x.png){#fig-sine-time .img-border fig-alt="Een doorlopende periodieke sinusgolf geplot op een raster tegen de tijd op de x-as en amplitude op de y-as."}
+
+Hoe korter de periode, hoe sneller de cycli, hoe hoger de toon. Anders gezegd: hoe hoger de frequentie, hoe hoger de toon. De wiskundige relatie tussen periode $T$ en frequentie $f$ is de volgende uitdrukking:
+
+$$f = \dfrac{1}{T}.$$
+
+Wordt de periode korter, dus de waarde van $T$ kleiner, dan wordt de waarde van $f$ groter, wat een hogere toon betekent.
+
+Aangezien de tijdsperiode $T = 2\pi\text{ seconden}$ is, ziet het frequentiediagram eruit als een piek bij $\dfrac{1}{2\pi}\text{ Hz}$. In dit frequentiediagram is de $x$-as de frequentie en de $y$-as nog steeds de amplitude.
+
+![Een frequentie-amplitudeplot van de geluidsgolf van @fig-sine-time. Hij toont de exacte frequentie waarbij die geluidsgolf bestaat.](/posts/heisenbergs-uncertainty-principle/Frequency-sin-x.png){#fig-sine-freq .img-border fig-alt="Eén enkele scherpe verticale groene piek op een raster bij frequentie f gelijk aan één gedeeld door twee pi, tonend één discrete frequentie."}
+
+Er zijn nu dus twee manieren waarop we de geluidsgolf kunnen beschrijven: via frequentie (@fig-sine-freq) of via verandering in de tijd (@fig-sine-time).
+
+Merk op dat de als functie van de tijd geplotte geluidsgolf (@fig-sine-time) geen begin noch einde heeft. Voor zover wij weten gaat die plot gewoon eeuwig door, tot een oneindige hoeveelheid tijd, in beide richtingen. Stel dat we de vraag zouden stellen: op welk tijdstip precies bestaat het geluid? Het antwoord is: altijd. *Er is geen bepaald, specifiek tijdstip waarop het bestaat.*
+
+Met andere woorden, we kunnen schrijven dat $\Delta t = \infty$.
+
+Merk echter op dat de frequentieplot er heel eindig uitziet: slechts één streep. Eén goed gedefinieerde, eindige streep. Zouden we de vraag stellen welke frequentie het geluid exact heeft, dan luidt het antwoord: er is een bepaalde, specifieke, *exacte* frequentie waarbij het bestaat, en die is $\dfrac{1}{2\pi}\text{ Hz} \approx 0{,}16\text{ Hz}$.
+
+# Fourieranalyse
+
+In werkelijkheid wordt geen enkel geluid oneindig lang volgehouden. Tokkel een gitaarsnaar aan en hij sterft weg terwijl de energie langzaam dissipeert. Ook is hij op een gegeven moment begonnen, wat betekent dat hij daarvoor niet bestond. Met andere woorden: in werkelijkheid bestaat een geluidsgolf meestal in een eindig tijdsbereik.
+
+Laten we onze geluidsgolf beperken tot een bereik in de tijd, zodat hij meer lijkt op het geluid van een 'blip' en minder op een oneindige toon van verveling. Wederom stelt de $x$-as de tijd voor en de $y$-as de amplitude.
+
+![Een tijd-amplitudeplot van een zogenaamde wavelet, een korte geluidspuls. In tegenstelling tot de geluidsgolf in @fig-sine-time is hij niet oneindig lang. Het is nu ook lastiger om zijn frequentie te bepalen.](/posts/heisenbergs-uncertainty-principle/Morlet-wavelet.png){#fig-wavelet-time .img-border fig-alt="Een Morlet-wavelet met een gelokaliseerd golfpakket met oscillerende pieken gecentreerd rond t gelijk aan 4 op een raster, elders plat."}
+
+Zoals je ziet bestaat het geluid nu in een beter gedefinieerd tijdsbereik van ruwweg 1,5 seconden. Met andere woorden, $\Delta t \approx 1{,}5\text{ seconden}$. Dat is een heel stuk kleiner dan de oude $\Delta t = \infty$.
+
+Nu vragen we ons af: wat is zijn frequentie? De moeilijkheid is nu dat het lastig is een exacte periode $T$ aan te wijzen. Het verloop van de plot is behoorlijk anders dan die van onze oneindig lange sinusgolf. Ja, we kunnen wel zo'n beetje die cycli herkennen waarnaar we zoeken, maar geen enkele cyclus heeft dezelfde vorm, dus technisch gezien hebben we het met meerdere cycli tegelijk te maken. En raad eens: zijn frequentie-amplitudeplot ziet er zo uit:
+
+![De frequentie-amplitudeplot van de wavelet in @fig-wavelet-time. Hij is verre van een specifieke, exacte frequentie. In uiteenlopende mate is het eigenlijk een paar frequenties tegelijk.](/posts/heisenbergs-uncertainty-principle/Morlet-wavelet-frequency-FT.png){#fig-wavelet-freq .img-border fig-alt="Een doorlopend frequentiespectrum met een brede centrale piek omringd door kleinere zijlobben op een raster, meerdere frequenties representerend."}
+
+Zoals je ziet is het lastig geworden de exacte frequentie van onze wavelet te pinpointen. Hij bestaat bij een verscheidenheid aan frequenties en amplitudes.
+
+Dus terwijl het 'tijdsvenster' van de geluidsgolf exacter is geworden, is de frequentie nu 'onzekerder' geworden.
+
+::: {style="width: 50%; margin: 1.5rem auto;"}
+![Portret van Joseph Fourier](/posts/heisenbergs-uncertainty-principle/Portrait of Joseph Fourier.jpg){fig-alt="Gegraveerd historisch portret van de Franse wiskundige en natuurkundige Joseph Fourier in een elegante jas met geborduurde kraag."}
+:::
+
+De briljante wiskundige Joseph Fourier ontdekte dat een wavelet zoals in @fig-wavelet-time eigenlijk geconstrueerd kan worden door vele oneindige golven op vele frequenties bij elkaar op te tellen. Anders gezegd: de Fourieranalyse laat zien dat onze wavelet de culminatie is van een superpositie van vele golven op vele frequenties.
+
+![De wavelet onderaan is geconstrueerd uit vele oneindige golven op vele verschillende frequenties, gesuperponeerd op elkaar. Dit betekent automatisch dat de exacte frequentie van de wavelet fundamenteel moeilijker te bepalen is dan de frequentie van de geluidsgolf in @fig-sine-time.](/posts/heisenbergs-uncertainty-principle/Morlet-wavelet-Fourier-analysis.png){#fig-wavelet-fourier .img-border fig-alt="Stapel sinusoïdale golven met oplopende frequenties op een raster, onderaan sommerend tot één gelokaliseerd waveletpakket."}
+
+Nu begrijp je waarom de frequentie-amplitudeplot is veranderd van een zeer specifieke waarde in @fig-sine-freq naar de bredere verzameling frequenties in @fig-wavelet-freq. In dat laatste geval 'bevat' de wavelet meerdere golven op *meerdere* frequenties, dus wanneer je zijn tijd-amplitudeplot *Fouriertransformeert* naar zijn frequentie-amplitudeplot, is de frequentie 'onzeker' geworden.
+
+::: {.callout-note appearance="minimal"}
+De relatie tussen tijd $\Delta t$ en frequentie $\Delta f$ in de gewone klassieke natuurkunde is fundamenteel complementair. Geen kwantummechanica nodig.
+
+In wiskundig jargon zijn tijd en frequentie zogenaamde [Fouriertransformatieparen](https://en.wikipedia.org/wiki/Conjugate_variables) of [geconjugeerde variabelen](https://en.wikipedia.org/wiki/Conjugate_variables).
+
+De term 'onzekerheidsprincipe' slaat op het algemene verschijnsel dat Fouriertransformaties (zoals tussen tijd en frequentie) een fundamentele, wiskundige ruilverhouding inhouden tussen typen informatie die door de twee getransformeerde variabelen worden gedragen. Heisenberg toonde vervolgens aan dat dit principe ook in de kwantummechanica geldt. En zo heet het onzekerheidsprincipe in de kwantummechanica het onzekerheidsprincipe van Heisenberg.
+:::
+
+# De relatie van De Broglie
+
+Tijd om terug te keren naar de kwantummechanica. Weet je nog dat de beste beschrijving van een deeltje een [golffunctie](/nl/dit-is-geen-atoom/#wavefunctions) is? Een golffunctie is de wiskundige uitdrukking van een deeltje dat alle mogelijke toestanden bevat die het kan aannemen zodra we het meten.
+
+In plaats van een *tijd*-amplitudeplot laten we een deeltje nu zien via een *ruimte*-amplitudeplot. Om het iets makkelijker te maken nemen we de golffunctie van een deeltje waarvan de amplitude alleen langs één ruimtedimensie varieert, $x$.
+
+Hier is een weergave van de golffunctie van een deeltje langs één ruimtedimensie (langs een 'rechte lijn'). De $x$-as stelt een positie in de ruimte voor. De $y$-as stelt de amplitude van de golffunctie voor (die evenredig is met de kans het deeltje op precies die positie $x$ aan te treffen).
+
+![Een weergave van de golffunctie van een vrij deeltje. Merk op dat dit niet is hoe het er werkelijk uitziet. Zo bestaat een echte golffunctie in de complexe ruimte, die we hier niet hebben geplot. Het doel is illustreren, niet accuraat in kaart brengen. Merk verder op dat het vrije deeltje nog geen specifieke positie heeft, want het is een vrij deeltje!](/posts/heisenbergs-uncertainty-principle/Free-electron-wave-function.png){#fig-free-electron .img-border fig-alt="Grafiek van een oneindige, onbegrensde sinusgolf die de golffunctie van een vrij deeltje voorstelt, met een duidelijk gedefinieerde golflengte lambda over de x-as."}
+
+Het was de eminente Franse natuurkundige [Louis de Broglie](https://en.wikipedia.org/wiki/Louis_de_Broglie)[^4] die de relatie formuleerde tussen de golflengte $\lambda$ van de golffunctie van een deeltje en zijn momentum $p$:
+
+$$\lambda = \dfrac{h}{p},$$
+
+waarbij $h$ de [constante van Planck](https://en.wikipedia.org/wiki/Planck_constant) is. Dit is overigens de vergelijking die beter bekendstaat als de materiegolfhypothese van De Broglie, die stelt dat materie, zoals elektronen, een golfachtig kenmerk bezit.[^5] Hiermee [won](https://www.nobelprize.org/prizes/physics/1929/broglie/facts/) hij zowaar de Nobelprijs.
+
+Herschrijven we dit om $p$ op te lossen, dan krijgen we:
+
+$$p = \dfrac{h}{\lambda}.$$
+
+Duidelijk: het momentum van een golf wordt bepaald door zijn golflengte. Hoe kleiner de golflengte, hoe groter het momentum. Wat is de golflengte? Het is de lengte tussen twee pieken (of twee dalen). Hoe hoger de frequentie, hoe kleiner de golflengte. Kijk nu nog eens naar @fig-free-electron. Zoals je ziet heeft de oneindige golf van een vrij deeltje een goed gedefinieerde golflengte. De logische conclusie is dat het *momentum* óok goed gedefinieerd is. Niettemin laat @fig-free-electron óok zien dat de *positie* van het deeltje helemaal niet gedefinieerd is!
+
+Laten we dit omdraaien en het bereik van mogelijke posities van ons deeltje beperken. Het is niet langer een vrij deeltje. Het is nu ingesloten binnen een eindig bereik van locaties.
+
+![De positie van ons vroegere vrije deeltje is nu beperkt tussen $x = 0$ en $x = \pi$. Met andere woorden, $\Delta x$ is nu beperkt tot $\pi$ breed. Er is geen goed gedefinieerde golflengte, want de golffunctie heeft verschillende waarden op verschillende plekken. Ze is er wel, maar niet zo goed gedefinieerd als in de golffunctie in @fig-free-electron.](/posts/heisenbergs-uncertainty-principle/Electron-wave-function.png){#fig-bound-electron .img-border fig-alt="Grafiek van een gelokaliseerde elektronengolffunctie strikt beperkt tussen x gelijk aan 0 en x gelijk aan pi, met platte nul-lijnen buiten deze grens."}
+
+Wat we in @fig-bound-electron hebben gedaan is $\Delta x$ kleiner maken dan het was in @fig-free-electron (waar hij oneindig groot was). Sterker nog, $\Delta x = \pi$ breed. Volgens hetzelfde Fouriertransformatiemechanisme als bij het tijd-frequentiepaar zal de complementaire zuster van de positieruimte $\Delta x$, namelijk de momentumruimte $\Delta p_x$, nu onzekerder worden.
+
+Om een begrensde golffunctie te construeren zoals die in @fig-bound-electron, laat de Fourieranalyse zien dat je, weer, een stel golven op verschillende frequenties in superpositie nodig hebt (op elkaar gestapeld).
+
+![Een Fourier-deconstructie van de golffunctie in @fig-bound-electron. Vele golven, vele frequenties. Daardoor is het momentum minder goed gedefinieerd.](/posts/heisenbergs-uncertainty-principle/Electron-wave-function-Fourier-analysis.png){#fig-bound-electron-fourier .img-border fig-alt="Meerdere sinusgolven van verschillende frequenties gestapeld op een raster, onderaan combinerend tot een ruimtelijk begrensde golfpuls."}
+
+::: {.callout-note appearance="minimal"}
+Als het op quanta aankomt, stelt het onzekerheidsprincipe van Heisenberg dus dat er een fundamentele ruilverhouding bestaat tussen informatie over positie en informatie over momentum.[^6] Dit komt doordat ze een Fouriertransformatiepaar of geconjugeerde variabelen zijn.
+
+Dit betekent ook: beperk je een deeltje tot een minuscule $\Delta x$, dan begint zijn golffunctie momenta $\Delta p_x$ overal te bevatten. Hij zal veel meer snelheidsmogelijkheden innemen, inclusief de veel hogere snelheden. Zou je vervolgens een meting uitvoeren, dan is de kans het met hogere snelheden te vinden nu veel groter!
+:::
+
+# Schaal en effect
+
+Op de schaal van de grote boze wereld zien we dit effect nooit. Sluit je een bowlingbal op in een beperkte ruimte, dan zie je zijn momentum niet dramatisch toenemen. Hij begint niet opeens op en neer te stuiteren. Omgekeerd: swoop je de bowlingbal met aanzienlijk momentum weg, dan begint hij niet opeens overal en nergens tegelijk op te doeken: zijn positie is nog steeds behoorlijk duidelijk. Je zult niet plotseling kwantumtunnelen door de kegels of tegelijk op alle bowlingbanen van de buren rollen. Raakt hij geen enkele kegel, dan komt dat niet doordat hij opeens in een toestand van superpositie verkeert met betrekking tot zijn mogelijke bestaanslocaties. Je bent gewoon niet zo goed.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![](/posts/heisenbergs-uncertainty-principle/sport-alley-recreation-pxhere.com.jpg){fig-alt="Een vrouw in bowlingkleding die een bowlingbal over een felverlichte baan gooit."}
+:::
+
+Je zult in je alledaagse objecten geen van deze kwantumeffecten opmerken. Pas als je met deeltjes te maken hebt. Of atomen. Maar zodra de massa toeneemt, verandert alles. Waarom? Deels omdat de constante van Planck zo verdraaid klein is.[^7] Hij is maar $5{,}273 \times 10^{-35}\text{ J}\cdot\text{s}$, weet je nog? Dat is klein.
+
+Al deze kennis maakt wel leuke berekeningen mogelijk. Sluit je bijvoorbeeld een bowlingbal met een massa van $7{,}2\text{ kg}$ ($16\text{ lb}$) op in een doos waar $\Delta x = 22\text{ cm}$ ($8{,}66\text{ inch}$), dan zal volgens het onzekerheidsprincipe van Heisenberg de snelheid van de bal $3{,}283 \times 10^{-35}\text{ m/s}$ zijn. Dat betekent dat hij na $965{,}9$ miljard jaar een afstand kan hebben afgelegd gelijk aan de diameter van een proton. Die hoeveelheid tijd is zeventig keer de leeftijd van ons huidige heelal. Toegegeven, kwantummechanische effecten zijn niet nul, maar zoals je ziet (of liever: zoals men kan berekenen) zijn deze effecten op onze alledaagse schaal volkomen betekenisloos.
+
+Soms willen rare films zoals [What the #$*! Do We (K)now!?](https://www.imdb.com/title/tt0399877/reference) en [What the Bleep!?: Down the Rabbit Hole](https://www.imdb.com/title/tt0499596/reference) je doen geloven dat zulke kwantumdingen evengoed kunnen gebeuren. Ze noemen het onzekerheidsprincipe van Heisenberg alsof het een magische wet is die ons toestaat wat dan ook te doen. Ik hoop dat deze post heeft laten zien dat het onzekerheidsprincipe van Heisenberg daar niet over gaat. Ook heeft het onzekerheidsprincipe zelf zijn wortels niet in de kwantummechanica. Het is in wezen golfmechanica, de klassieke stof, die elke eerstejaars natuurkunde in het eerste of tweede semester moet leren.
+
+Een paar maanden geleden stuitte ik op een video met een vraag van een Australische senator aan het hoofd van de *Commonwealth Scientific and Industrial Research Organisation*, een Australische federale overheidsinstantie die verantwoordelijk is voor wetenschappelijk onderzoek. De senator had duidelijk, laten we zeggen, 'iets gelezen over het onzekerheidsprincipe van Heisenberg'. Tijdens een senaatshoorzitting van een wetgevende commissie vroeg de senator of onderzoek naar klimaatverandering met voorzichtigheid behandeld zou moeten worden, aangezien het onzekerheidsprincipe van Heisenberg nauwkeurige metingen in de weg staat.[^8]
+
+Ik vermoed dat de discussie ging over een studie waarin een satelliet infraroodstraling gebruikt voor oppervlakte- en/of atmosferische remote sensing. Hij vervolgde met de stelling dat, aangezien infrarood licht lagere frequenties heeft dan zichtbaar licht, het 'erg moeilijk' is om de eigenschappen van infraroodstraling te begrijpen op basis van het onzekerheidsprincipe van Heisenberg.
+
+Er ging vanalles (fout) in deze ene korte spreektijd van de senator, zoals gebruikelijk wanneer iemand niet zo bijgespijderd is in kwantumfysica. Dat is begrijpelijk, maar niet minder knagend om [aan te zien](https://twitter.com/MichaelM_ACT/status/1235123136602898433?s=20) (de link opent een nieuw tabblad en leidt naar een korte video op Twitter).
+
+Hoe dan ook, ik hoop oprecht dat dit artikel op z'n minst een splintertje kennis heeft bijgedragen om de kiezers van de wereld te educeren, zodat we allen zo geïnformeerd en verantwoordelijk mogelijk kunnen stemmen op de juiste personen voor de juiste banen, naast ieders geprefereerde sociaaleconomische ideaal.
+
+Als je één ding uit deze post mee zou moeten nemen, dan is het dat het onzekerheidsprincipe van Heisenberg niks spiritueels is en ook niks met wetenschappelijke meetfouten te maken heeft: het is ouderwetse golfmechanica en Fourieranalyse, eerstejaarsstof op de universiteit. Het werkt en het werkt goed. Het leidt er niet toe dat de wetenschap dingen over het heelal niet kan weten. Sterker nog, het heeft onze kennis ervan vergroot. Sterker nog, geen enkel modern informatiedevice had zonder hem gewerkt. Je leest dit immers met een elektronisch apparaat dat bestaat dankzij Fourier, Heisenberg en De Broglie, onder anderen. Alles met een beetje meer wiskunde en meer natuurkunde tegelijk.
+
+---
+
+### Afbeeldingscredits en referenties
+
+* *Foto Werner Heisenberg door [Friedrich Hund](https://en.wikipedia.org/wiki/Friedrich_Hund), een Duits natuurkundige die deze foto maakte in 1924 in Heisenbergs woonplaats Göttingen. Geüpload naar Wikimedia Commons onder [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) door Friedrich Hunds zoon, [Gerhard Hund](https://en.wikipedia.org/wiki/Gerhard_Hund). Kleurgecorrigeerde versie door Martin Geisler.*
+* *Portret van Joseph Fourier door Julien-Léopold Boilly (1823). [Wellcome Collection](https://wellcomecollection.org/works/mzp484w6) onder [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+* *Bowlingbaanfoto via Pixabay / pxhere.com (CC0 Publiek domein).*
+
+[^1]: Momentum is het product van massa $m$ en snelheid $v$, dus $p = mv$. Het is een maat voor de hoeveelheid beweging van een object.
+[^2]: Sterker nog, het is statistiek. Het $\Delta$-teken zou net zo goed een $\delta$-teken (of $\sigma$) kunnen zijn, dus $\sigma_x \sigma_{p_x} \geq \dfrac{\hbar}{2}$, wat zijn statistische karakter nauwkeuriger aanduidt. De golffunctie draait immers om kansen.
+[^3]: Het is ook mogelijk de tijdsafstand tussen twee pieken of twee dalen te meten.
+[^4]: Vele natuurkundigen hebben geprobeerd zijn achternaam verkeerd uit te spreken. Hij moet klinken als 'broy', waarbij de *r* achter in de keel wordt gevormd, zoals de Franse *r*, een 'droog' soort *r*. In [dit interview](https://www.ina.fr/video/AFE04002106) met hem hoor je de Franse presentator zijn naam uitspreken (net na 0:16 seconden). Het is dus níet 'brog-ly' en ook niet 'bro-ly'. Dank je.
+[^5]: Merk op dat dezezelfde vergelijking laat zien dat dit golfachtige gedrag van grote lichamen zoals onze lichamen, hersenen, bowlingballen, tennisballen en dieren volkomen en absoluut verwaarloosbaar is, zoals we aan het eind van deze post zullen demonstreren.
+[^6]: Een ander paar is energie en tijd. Dat is interessant in de context van Hawkingstraling. Dat komt nog, geen zorgen.
+[^7]: En omdat het aantal interacties tussen atomen exponentieel toeneemt, waardoor elk kwantumeffect verdwijnt door decoherentie.
+[^8]: Hij zocht in wezen een 'wetenschappelijke' manier om klimaatwetenschap in twijfel te trekken, waarvan hij, zo lijkt het, geen voorstander is. Ik pretendeer niets te weten over de Australische politiek, of zelfs op grote diepte over klimaatwetenschap; maar wanneer een wetgever kwantumfysica begint te citeren, tja, dáár weet ik wel het een en ander van.

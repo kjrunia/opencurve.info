@@ -1,0 +1,65 @@
+---
+title: "Even een minuutje: hoe werken gepolariseerde zonnebrillen?"
+description: "Hoe kwantumvelden, oscillerende elektronenwolken en verticale polarisatie verblindende schittering van wegen, water en schermen wegfilteren"
+date: "2019-08-02"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/how-do-polarised-sunglasses-work/blue-sunglasses.webp" class="nolightbox" alt="Portret van bovenaf van een ontspannen vrouw met helder turquoise haar die een donkere zonnebril draagt, liggend aan de rand van een zwembad." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Volgens ons beste begrip van het waarneembare universum is dat gevuld met een alomtegenwoordig elektromagnetisch veld. Bepaalde storingen van dat veld corresponderen met wat wij (elektromagnetische) straling noemen, waarvan we het zichtbare deel licht noemen, of lichtdeeltjes, of fotonen. Deze storingen kunnen specifieke maar uiteenlopende frequenties hebben, die we, wanneer zichtbaar, kunnen waarnemen als rood, geel, groen, blauw of violet. Elk foton heeft een frequentie: een zekere waarde die in de loop van de tijd op en neer gaat. Het blijkt dat ontdekken wát er precies in de tijd verandert, de sleutel is tot het antwoord op de vraag hoe gepolariseerde zonnebrillen werken.
+:::
+
+Traditioneel is het nuttig om het elektromagnetische veld wiskundig in twee componenten te splitsen: het magnetische en het elektrische deelveld. Voor een wat diepere bespreking van dit onderwerp, zie [Waarom breken glas en vloeistoffen licht, precies?](/nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/) Geometrisch staan deze deelvelden loodrecht op elkaar. Kijk maar naar @fig-em-field.
+
+![Een cartoon van het elektromagnetische veld. Het bestaat uit vijf delen (a–e), hieronder beschreven.](/posts/how-do-polarised-sunglasses-work/electromagnetic-field-5.png){.img-border #fig-em-field fig-alt="Diagram in vijf delen met 3D-veldvolume, loodrechte elektrische en magnetische vlakken, oscillerende golfvectoren en meerdere fotonoriëntaties."}
+
+**Deel a.** Een driedimensionaal elektromagnetisch veld (EM-veld) doordringt het waarneembare universum. Hier is het afgebeeld als een eindig blok, maar dat is slechts een cartoonachtige metafoor. In werkelijkheid heeft het de vorm van het universum, en het is schijnbaar oneindig, of, om preciezer te zijn: het is overal waar je maar kunt kijken.
+
+**Deel b.** Zoals gezegd blijkt het erg nuttig om het EM-veld wiskundig in twee componenten te splitsen: de magnetische en elektrische deelvelden, hier afgebeeld als twee vlakken die loodrecht op elkaar staan.
+
+**Deel c.** Wanneer een foton door de ruimte reist, wordt dáár het EM-veld verstoord. Het is een lokale verandering van elektrische en magnetische waarden, heen en weer in de tijd. Zeer belangrijk om te benoemen: er gaat niets in de ruimte op en neer of links en rechts; het is slechts een cartoon die veranderende waarden van de betreffende deelvelden uitbeeldt. Het enige wat werkelijk door de ruimte voert, is de baan van het foton, weergegeven door een oranje pijl.
+
+**Deel d.** Voor onze gepolariseerde zonnebrillen is alleen het elektrische deelveld relevant, dus hebben we de magnetische pijlen weggelaten; alleen de elektrische pijlen staan getekend.
+
+**Deel e.** Natuurlijk bestaat geen lichtbundel uit slechts één foton. In werkelijkheid suist een bundel miljarden fotonen door de ruimte. De oriëntatie van hun EM-componenten staat onder allerlei hoeken.
+
+# Binnenin de bril
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Een cartoon van atomen in de gepolariseerde filter van zonnebrillen. Gemiddeld staan ze in een keten op een rij zodanig dat de elektronenwolk vooral op en neer kan bewegen, niet links en rechts. Het materiaal is verticaal gepolariseerd.](/posts/how-do-polarised-sunglasses-work/polarized-filter.jpg){.img-border #fig-filter fig-alt="Schematische illustratie van drie horizontale rijen atomen met oranje kernen en diffuse elektronenwolken, met pijlen die laten zien dat de oscillatie vooral verticaal plaatsvindt."}
+:::
+
+De atomen van gepolariseerde zonnebrillen staan zo in een keten van atomen op een rij dat ze de meeste bewegingsruimte hebben in de verticale richting, zoals afgebeeld in @fig-filter. Inkomende fotonen dragen hun energie, via het EM-veld, over aan de wiegelende elektronenwolk, die nog meer begint te wiegelen, maar alleen in de verticale richting. Die laatste activeert het EM-veld met een verticaal gerichte component van het elektrische deelveld, waardoor de verticaal gepolariseerde delen van de inkomende lichtbundel worden voortgeplant.
+
+Fotonen met een horizontale polarisatie, dat wil zeggen met een horizontaal gericht elektrisch deelveld, doen de lange ketens van de atomen van de zonnebril in de horizontale richting wiegelen. Hun energie wordt verdeeld over miljarden atomen, horizontaal, en wordt slechts als warmte gedissipeerd: te laag voor voortplanting van licht. Kortom, dit soort fotonen verdwijnt simpelweg en de zonnebril wordt een beetje warm.
+
+Tot slot: fotonen met een storing van het elektrische deelveld onder een hoek tussen horizontaal en verticaal in, komen soms door, en dissiperen soms.
+
+# Waarom zijn gepolariseerde zonnebrillen verticaal gepolariseerd?
+
+Wanneer licht een oppervlak raakt, bestaat het uitgaande of gereflecteerde licht vooral uit fotonen met dezelfde elektrische oriëntatie als die van het reflecterende oppervlak. Wegen en water reflecteren dus vooral horizontaal gepolariseerd licht. Tijdens het besturen van een voertuig wil je verblindende schittering door reflecties van de weg of het water natuurlijk voorkomen.
+
+# Piloten
+
+Computerschermen zenden ook gepolariseerd licht uit. Houd je een gepolariseerde zonnebril ervoor en draai je hem, dan wordt het licht van het scherm op een gegeven moment geblokkeerd.
+
+::: {style="width: 70%; margin: 1.5rem auto;"}
+![Een gepolariseerde zonnebril die 90 graden gedraaid wordt voor een LCD-monitor, waarmee wordt gedemonstreerd dat kruispolarisatie het doorgelaten licht volledig dooft.](/posts/how-do-polarised-sunglasses-work/Polarized-sunglasses.gif){#fig-rotation fig-alt="Demonstratie waarin een gepolariseerde zonnebril 90 graden voor een computerscherm wordt gedraaid en volledig zwart wordt door kruispolarisatie."}
+:::
+
+Daarom dragen piloten [geen gepolariseerde zonnebrillen](https://www.faa.gov/pilots/safety/pilotsafetybrochures/media/sunglasses.pdf): een lichte draai van het hoofd zou het onmogelijk maken om snel en betrouwbaar vitale informatie van hun instrumenten af te lezen. Dus, ondanks wat dure merken je graag willen laten geloven, is een zonnebril met gepolariseerde filters die zoiets heet als "aviator sunglasses" nutteloos in de echte luchtvaart.
+
+Om te controleren of jouw zonnebril echte gepolariseerde filters heeft, kantel hem voor een ingeschakeld computerscherm. Zo weet je welke bril je thuis moet laten voordat je een vliegtuig gaat besturen.
+
+# Bioscoop
+
+Voor het kijken naar een 3D-film in de bioscoop is een ander type gepolariseerde bril nodig. Dus, in tegenstelling tot wat veel mensen je misschien verteld hebben: het is níet zo dat het ene lens verticaal gepolariseerd is en het andere horizontaal. Klopt, je linkeroog moet net iets andere beelden ontvangen dan je rechteroog, maar dat wordt bereikt op een veel vindingvollere manier.
+
+Omdat je het publiek de film wilt kunnen laten kijken ondanks hun (soms onwillekeurige) hoofdbewegingen, benutten zowel de filmprojector als de 3D-brillen slim [cirkelpolarisatie](https://en.wikipedia.org/wiki/Polarized_3D_system#Circularly_polarized_glasses). Anders zou, op het moment dat je je hoofd liefdevol naar de schouder van je metgezel laat zakken, een simplistische links-rechtscombinatie van horizontale en verticale polarisatie elke filmster op het grote zilveren scherm veranderen in een vaag en plat personage.

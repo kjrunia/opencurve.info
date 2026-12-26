@@ -1,0 +1,88 @@
+---
+title: "De formule waarmee Albert Einstein de Nobelprijs won en die ons de hele tijd van zonnebrand zou moeten weerhouden"
+description: "Waarom intensiteit geen ionisatie veroorzaakt, maar frequentie wél"
+date: "2019-03-10"
+categories: [natuurkunde]
+lang: nl
+image: /posts/the-formula-that-got-albert-einstein-the-nobel-prize/Albert-14-years-enlarged.webp
+---
+
+::: {.column-screen}
+<img src="/posts/the-formula-that-got-albert-einstein-the-nobel-prize/Albert-14-years-enlarged.webp" alt="Een portret van een 14-jarige Albert Einstein in 1893" style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+In 1921 won Albert Einstein [de Nobelprijs](https://www.nobelprize.org/prizes/physics/1921/einstein/facts/) "for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect". Geen woord over relativiteit. Nee dus, hij won de prijs niet met $E=mc^2$. Al is dat zijn beroemdste vergelijking, die overigens niet de volledige versie is, het is niet de formule waarmee hij de Nobelprijs won. We schrijven haar op zodra we hebben beschreven wat dit foto-elektrisch effect is.
+:::
+
+![Een kopie van pagina 5 van The Times van 10 november 1922: één enkele zin die de Nobelprijs voor Natuurkunde 1921 voor Albert Einstein en die van 1922 voor Niels Bohr aankondigt.](/posts/the-formula-that-got-albert-einstein-the-nobel-prize/The-Times-Article.jpg)
+
+Verschillende dingen zijn opgebouwd uit verschillende moleculen. Verschillende moleculen zijn opgebouwd uit verschillende atomen. Verschillende atomen bestaan uit uiteenlopende kernsamenstellingen en verschillende aantallen elektronen. Tot zover niets nieuws, misschien, maar dit is het punt: als elektronen aan bepaalde hoeveelheden energie worden blootgesteld, kunnen ze uit hun kern weggeslingerd worden.
+
+Een atoom waaruit één of meer elektronen zijn weggeschoten, heet een *ion*. Het proces heet *ionisatie*. Of dat gebeurt, hangt af van een paar dingen, zoals het soort materiaal (het type atomen en hoe ze aan elkaar gebonden zijn) en de specifieke energie waaraan het wordt blootgesteld.
+
+Als ionisatie aan het oppervlak van een materiaal wordt bereikt met gewoon licht, noemen we dat het foto-elektrisch effect: licht (het 'foto'-deel) zorgt ervoor dat elektronen hun kern verlaten (het 'elektrische' deel).
+
+![Een schematische weergave van de ionisatie van een atoom (niet op schaal). (1) De gele wolk geeft de (waarschijnlijke) verblijfplaats van een elektron weer. De kleine roze kern stelt de atoomkern voor. (2) Fotonen van een specifieke kleur stralen op het atoom in. (3) Het elektron is weggevlogen. De kern blijft over. Het atoom is een ion geworden.](/posts/the-formula-that-got-albert-einstein-the-nobel-prize/ionisation-diagram.jpg)
+
+# Niet over intensiteit
+
+Één merkwaardigheid is het vermelden waard. Sterker nog, het was deze puzzel die Albert tot zijn vergelijking bracht. Het bleek dat het om de *frequentie* van de lichtstraal gaat, dus de kleur van het licht, en *niet* om de *intensiteit* ervan, dus het vermogen per vierkante meter, oftewel Joule per seconde (watt) per vierkante meter.
+
+Stel je in het diagram hierboven voor dat een miljard gele fotonen op het atoom in zou stralen en er niets zou gebeuren: het elektron zou gewoon blijven waar het was. Stel je nu een miljard miljard miljard miljard gele fotonen voor die het atoom naderen. Nog steeds zou er niets gebeuren, want het gaat niet om intensiteit.
+
+Geel licht is minder energierijk dan blauw licht, dus als je de lamp zou vervangen door een bron die zuiver blauw licht levert, dan zou het met zelfs maar één blauw foton zomaar kunnen gebeuren (al zou je onmogelijk precies moeten mikken, dus het is logisch om er in de praktijk veel te gebruiken). Dit bracht veel wetenschappers in verwarring, maar Albert loste het op en won de Nobelprijs.
+
+Met zijn ontdekking kreeg de kwantumfysica vaart. Hij, en andere goede natuurkundigen uit zijn tijd, toonden aan dat licht opgevat kon worden als kleine pakketjes energie, die wetenschappers fotonen gingen noemen. Een lichtstraal was voortaan een stroom van fotonen. De intensiteit, het aantal fotonen per seconde per vierkante meter, doet er niet toe, maar de frequentie van een foton, oftewel de energie per foton, wél.
+
+# DNA
+
+Hoewel dit allemaal interessant en nuttig is voor wetenschappelijke doeleinden, willen we zeker niet dat er elektronen van de DNA-moleculen van onze huid losraken uit hun atoomgrenzen. Atomaire bindingen zouden vernietigd worden en ons DNA zou muteren. Hoewel verbazingwekkende moleculair-biologische processen in ons lichaam dit soort defecten in een duizelingwekkend, eigenlijk onvoorstelbaar aantal gevallen herstellen, kunnen sommige fouten door de mazen van het net glippen en zelfs het begin worden van tumorgroei. Het is daarom belangrijk te weten welke energiegebieden onze geliefde lichaamselektronen kunnen laten losschieten, zodat de mensheid kan leren zulke gevaarlijke omgevingen te vermijden.
+
+Het probleem ontstaat als we in het midden- tot hogerenergiegebied van elektromagnetische straling komen, of licht, of fotonen, als je wilt. We hebben het hier over het gevaarlijke soort ultraviolet, het type UV dat DNA-mutaties veroorzaakt: UVB om precies te zijn. Een UVB-foton is ongeveer $1{,}8$ keer energierijker dan een foton van het geelachtige licht in je huis en bijna een miljoen keer energierijker dan een foton van een mobiele telefoon. Wees dus niet bang om thuis te zijn. Zodra je echter een voet buiten de deur zet: wees bang. Niet voor het donker, maar voor het licht, want ioniserend UVB-licht wordt uitgezonden door de Zon.
+
+![Een diagram (niet op schaal) van elektromagnetische straling, of fotonen, als je wilt. Uiterst rechts: gevaarlijke soorten straling (kosmische straling, röntgenstraling, gammastraling, UV-licht). Midden: zichtbaar licht. Uiterst links: fotonen met de laagste energie (wifi, mobiele telefoons, magnetrons). Frequenties zijn uitgedrukt in gigahertz (GHz).](/posts/the-formula-that-got-albert-einstein-the-nobel-prize/EN-Spectrum.jpg)
+
+Gelukkig, zoals eerder gezegd, zijn onze lichamen in de loop van de evolutie in staat geworden de schade indien nodig te herstellen. Daarom zijn zelfs röntgenfoto's prima en zorgen ziekenhuizen en tandartsen ervoor dat ze je geen doses energierijke fotonen geven die je niet zou overleven. Voortdurende controle op het gebruik en de effecten is een vereiste.
+
+Het is deels echter een kwestie van de [wet van de grote aantallen](https://nl.wikipedia.org/wiki/Wet_van_de_grote_aantallen). Als het aantal vrij rondvliegende elektronen groot genoeg is, worden die zelf de belangrijkste oorzaak van een groeiend aantal beschadigde DNA-moleculen, en uiteindelijk zullen sommige reparaties mislukken of zelfs helemaal niet plaatsvinden. Hoewel het dus niet direct gevaarlijk is, raden we wel wat [achtergrondlezing](https://www.nhs.uk/live-well/healthy-body/sunscreen-and-sun-safety/) aan over het onderwerp zonnebaden. Gebruik UV-bescherming. Word niet verbrand. En geef je lichaam de kans te herstellen van meedogenloze ioniserende UV-straling. Vergeet magnetrons, het probleem is knapperige huid.
+
+# De formule
+
+Dan komen we nu eindelijk bij de formule waarmee Albert de Nobelprijs won. Hier is ze:
+
+$$\frac{1}{2}m_ev^2_\text{max} = h\nu - \phi$$
+
+Ze ziet er niet zo brutaal uit als die andere, hè? En toch is dit de formule waarmee we kunnen uitrekenen of bijvoorbeeld de elektronen van de koolstofatomen in ons lichaam worden weggeschoten door de fotonen van de lamp op je wc (dat doen ze niet). Of of de laseraanwijzer er wat elektronen uit slaat (doet hij niet), die we toch gebruiken, omdat we moeten wijzen naar dingen op onze PowerPoint-slides, die wat dat betreft best slecht ontworpen kunnen zijn (zijn ze).
+
+Dus, $\frac{1}{2}m_ev^2_\text{max}$ betekent maximale kinetische energie, simpelweg de energie waarmee een elektron bij zijn kern wegvliegt. Als die waarde kleiner dan of gelijk aan nul blijkt te zijn, gebeurt er met het elektron helemaal niets. Het blijft aan zijn kern plakken. Is ze groter dan nul, dan gaat hij ervandoor.
+
+Het symbool $h$ is een constante waar we ons niet al te druk over hoeven te maken. Het is een getal en het heet de constante van Planck. De Griekse letter $\nu$ is de frequentie van het foton. In het diagram hierboven zijn er een paar genoemd. Let op: $h\nu$ betekent $h \times \nu$ en is de energie van een foton. Wiskundigen, natuurkundigen, ingenieurs en ander volk laten het $\times$-teken nu eenmaal liever weg. De Griekse letter $\phi$ is de zogenoemde arbeidsfunctie. Dat is de minimale energie die nodig is opdat het foto-elektrisch effect optreedt. De waarde hangt af van het type atoom, molecuul, materiaal en oppervlak waarvan je het foto-elektrisch effect wilt berekenen.
+
+![Een van toelichting voorziene uitsplitsing van Einsteins formule voor het foto-elektrisch effect](/posts/the-formula-that-got-albert-einstein-the-nobel-prize/EN-law-explained.png)
+
+# Tot slot
+
+::: {.callout-note appearance="minimal"}
+Merk op dat Einsteins formule geen enkele term bevat die betrekking heeft op het *aantal* fotonen dat per seconde per vierkante meter op het desbetreffende atoom straalt, oftewel de *intensiteit*. Alleen de *frequentie* is belangrijk. Dat betekent dat atomen, zoals die van je lichaam, ongemoeid blijven, ongeacht het vermogen van de straling waaraan ze worden blootgesteld. Er kan wat warmte ontstaan, maar er is geen ionisatie. Het mogelijke gevaar zit in de frequentie ($\nu$), zoals die van UV-licht en hoger. Daar spelen zowel de dosering als het herstellend vermogen een cruciale rol.
+:::
+
+::: {style="width: 35%; float: right; margin: 0 0 1rem 1.5rem;"}
+![De jonge Albert Einstein](/posts/the-formula-that-got-albert-einstein-the-nobel-prize/Young-Albert.jpg)
+:::
+
+De waarde van de constante van Planck is $h = 6.626070 \times 10^{-34}\text{ J}\cdot\text{s}$ (Joule-seconde). De waarde van de arbeidsfunctie van koolstof, waarvan ons hele lichaam is gemaakt, ons DNA incluis, is $\phi = 8.0108831 \times 10^{-19}\text{ J}$. Als een wifi-foton een frequentie heeft van 2,5 GHz, kun je zelf uitrekenen of hij de elektronen uit een koolstofatoom zou rukken. Denk eraan 2,5 GHz om te rekenen naar $2.5 \times 10^9\text{ s}^{-1}$ (per seconde).
+
+Dankzij Albert is het uitrekenen hiervan kinderspel geworden. We kunnen de wiskunde op de achterkant van een envelop doen. Als alle termen aan de rechterkant van het gelijkteken groter dan nul blijken te zijn, verkoop dan onmiddellijk je router en, te oordelen naar het spectrumdiagram, moet je zeker ook maar liever het licht op de wc niet aandoen. Veel succes met de berekening! (Of bekijk de [uitwerking](https://opencurve.info/en-back-of-the-envelope-photo-electric-effect/).)
+
+<div style="clear: both;"></div>
+
+---
+
+*Featured image: een 14-jarige Albert Einstein, gefotografeerd in 1893. Credits: Emilio Segrè Visual Archives / American Institute of Physics / Science Photo Library / Universal Images Group.*
+
+*Kleinere afbeelding van een nog jongere Albert Einstein: credits Emilio Segrè Visual Archives / American Institute of Physics / Science Photo Library / Universal Images Group.*
+
+*Krantenartikel: "Nobel Prize for Einstein." Times, 10 Nov. 1922, p. 5. The Times Digital Archive.*

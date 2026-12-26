@@ -1,0 +1,165 @@
+---
+title: "Is straling van magnetrons schadelijk voor de gezondheid?"
+description: "Waarom magnetronstraling niet-ioniserende elektromagnetische energie is die slechts wrijving in watermoleculen veroorzaakt zonder DNA of vitaminen te beschadigen"
+date: "2019-07-07"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/is-microwave-oven-radiation-unhealthy/PIXNIO-299799-4665x3110.webp" class="nolightbox" alt="Moderne keuken met ingebouwde magnetron, hedendaagse keukenkasten en een gedekte eettafel met wijnglazen." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Sommigen zeggen dat de straling in een magnetron slecht is voor onze gezondheid. En dat het slecht is voor ons eten. Waar die beweringen vandaan komen, is onduidelijk. Hoewel de magnetron[^1] in de jaren zestig onze huizen introk, zijn sommigen er nooit helemaal van afgekomen dat hij ongezond zou zijn. In dit artikel bekijken we wat die straling is en hoe die voedsel en vitaminen beïnvloedt. Daarna geven we antwoord op de vraag: is straling van magnetrons schadelijk voor de gezondheid?
+:::
+
+# Het woord "straling"
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Pripyat, bij Tsjernobyl, Oekraïne. Als we "straling" horen, associëren we dat mogelijk met de [ramp van Tsjernobyl](https://en.wikipedia.org/wiki/Chernobyl_disaster). Dat is absoluut helemaal niet wat magnetronstraling is.](/posts/is-microwave-oven-radiation-unhealthy/pripyat-1366159_1280.jpg){#fig-pripyat fig-alt="Griezelig interieur van een verlaten ziekenhuisgang in Pripyat bij Tsjernobyl met afbladderende verf, puin op de vloer en open raamkozijnen."}
+:::
+
+In de natuurkunde is "straling" de emissie of overdracht van energie in de vorm van golven of "deeltjes". Niet alle straling is een bedreiging voor de gezondheid van onze soort, want we zijn er in de meeste gevallen voor geëvolueerd om ze te weerstaan. Straling uit kernreactoren is gevaarlijk. Dat we zijn geëvolueerd om de straling van theelichtjes te verdragen, zal je daarentegen niet verbazen.
+
+Terwijl de samenleving zich er doorgaans niet om bekommert wat de natuurkunde onder "straling" verstaat, is dát wat we in dit artikel gebruiken.
+
+::: {.callout-note appearance="minimal"}
+Straling is **niet altijd gevaarlijk**. Er zijn meer dingen in het dagelijks leven dan je denkt die vormen van straling zijn.
+:::
+
+::: {style="width: 45%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Bananen zijn van nature radioactief. Onze soort heeft geen moeite met deze achtergrondstraling. (Foto: Pixabay).](/posts/is-microwave-oven-radiation-unhealthy/accident-994009_1280.jpg){fig-alt="Een zware zwarte leren laars op het punt een weggegooide gele bananenschil op een betonnen vloer te verpletteren."}
+:::
+
+Een paar voorbeelden van bronnen van straling: bananen (die van nature radioactief zijn), magneten, kaarsen, centrale verwarming, club- en podiumlicht, om het even welke lichtbron trouwens, inclusief je badkamerverlichting, menselijke lichamen, magnetrons, de zon, de uranium- en plutoniumstaven van een kerncentrale, en verder: *alles* wat je met je ogen kunt zien, zendt of reflecteert op dit moment straling uit.
+
+Kijk je partner, of je vriend(in) met meer, de volgende ochtend recht in de ogen, liggend naast je: of je wil of niet, zij hebben letterlijk hun straling over je hele lichaam uitgestort, nu net nog, en doen dat nog steeds, de hele tijd. En niet in een of andere spirituele of venerische zin, nee: je bent blootgesteld geweest en word blootgesteld aan echte stralen elektromagnetische straling die uit hun lichaam komt,[^2] op energieniveaus die letterlijk meer dan honderdduizend keer hoger liggen dan magnetronstraling.
+
+::: {.callout-note appearance="minimal"}
+In feite is het in alle voorbeelden hierboven hetzelfde type straling als magnetronstraling, namelijk **elektromagnetische straling**. Het verschil is dat de voorbeelden *meer dan honderdduizend keer energieker* zijn dan magnetronstraling. Met uitzondering van een groot deel van de straling van de zon, en de uranium- en plutoniumstaven. Die omvatten gevaarlijke vormen van ioniserende straling, en betreffen meer dan alleen de elektromagnetische soort.
+:::
+
+# Ioniserende straling
+
+De gevaarlijke vorm van straling heet ioniserende straling. Dit is het type straling waar veel mensen aan denken bij het woord "straling". Magnetronstraling is dat niet.
+
+::: {.callout-note appearance="minimal"}
+Als inkomende straling zóveel energie heeft dat ze één of meer elektronen van hun kern wegrukt, noemen we dit **ioniserende straling**. Een atoom dat één of meer elektronen heeft verloren, geldt als geïoniseerd, en dus noemen we het een ion.
+:::
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Het proces van ionisatie: een intact neutraal atoom (1) wordt geraakt door hoog-energetische straling (2), die zijn omloopbanen-elektronen wegrukt en een kaal ion of kern (3) achterlaat.](/posts/is-microwave-oven-radiation-unhealthy/ionisation%20diagram.jpg){#fig-ionisation fig-alt="Diagram in drie stappen met een oranje rond atoom, hoog-energetische paarse deeltjes die zijn electronschaal wegrukken, en een kale positieve kern die achterblijft."}
+:::
+
+Waarom is dit gevaarlijk? Nu, ons lichaam is gemaakt van lange ketens en knopen van verstrengelde atomen. Onze huid, organen, cellen, DNA, het bestaat allemaal uit biljoenen atomen. Die atomen zijn alleen maar in staat deze lange ketens en knopen te vormen omdat hun elektronen ze op deze manier bij elkaar houden.
+
+Als ioniserende straling die elektronen dus van hun kern wegrukt, dan vallen onze moleculen, cellen, DNA uit elkaar. Schade aan ons DNA is extra gevaarlijk, want dat kan uitgroeien tot kankergezwel. Gelukkig zijn onze lichamen geëvolueerd met bepaalde superkrachten, die het mogelijk maken beschadigde cellen en zelfs DNA tot een verbluffende graad te repareren.
+
+Helaas zijn er grenzen. Een voldoende krachtige dosis ioniserende straling kan schade aanrichten voorbij de reparatievermogens van ons lichaam, en daarmee kanker veroorzaken.
+
+::: {.callout-note appearance="minimal"}
+Ioniserende straling breekt atomen af, dus moleculen, dus organische cellen. Als het reparatiemechanisme van ons lichaam overweldigd wordt door de hoeveelheid ionisatie, kan dat uiteindelijk leiden tot kanker en orgaanfalen. Magnetronstraling daarentegen is helemaal niet ioniserend. Verre van. Ze is simpelweg niet energiek genoeg. Nog niet in de buurt.
+:::
+
+Voorbeelden van ioniserende straling zijn:
+
+* *subatomische deeltjesstraling*: zoals protonen, neutronen, los of gecombineerd tot een atoomkern,[^3] en ook elektronen en positronen[^4] die rondvliegen, grofweg jouw richting uit;
+* *hoog-energetische elektromagnetische straling*: kosmische straling, gammastraling,[^5] röntgenstraling,[^6] en ultraviolet licht (UV) van hogere energie.
+
+# Elektromagnetische straling
+
+Magnetronstraling is elektromagnetische straling. Wat is dat laatste dan? In de natuurkunde hebben we een van de succesvolste theorieën ooit geformuleerd, de kwantumelektrodynamica (QED), die in de jaren dertig ontstond. Richard Feynman leverde grote bijdragen aan QED. Het is de eerste theorie binnen het grotere natuurkundige raamwerk dat kwantumveldentheorie (QFT) heet. Kortom: zonder QED hadden we geen elektromagnetisme-gebaseerde technologie zoals microprocessors gehad, wat betekent: geen televisies, computers, mobiele telefoons of internet.
+
+::: {.callout-note appearance="minimal"}
+De ruimte in het hele waarneembare universum is gevuld met driedimensionale velden. Velden zijn zelfs een *eigenschap* van de ruimte. Ruimte zonder velden bestaat niet. Waar ruimte is, komen velden.
+
+Er zijn veel velden. Twee ervan zijn het **elektromagnetische veld** en het **elektronenveld**.
+
+Oscillaties op specifieke frequenties in het elektromagnetische veld nemen wij waar als **fotonen**, "deeltjes" licht, soms zichtbaar licht, maar meestal onzichtbaar licht.
+
+Oscillaties op specifieke frequenties in het elektronenveld nemen wij waar als **elektronen**. Meten we ze, door er bijvoorbeeld in het laboratorium met een elektrische sonde mee te interageren, dan nemen we ze waar als "deeltjes".
+
+Elektronen beïnvloeden het elektromagnetische veld. Dat laatste beïnvloedt op zijn beurt elektronen. Fotonen zíjn oscillerende delen van het elektromagnetische veld, en dus beïnvloeden elektronen fotonen, terwijl fotonen elektronen beïnvloeden. Maar elektronen worden alleen beïnvloed door fotonen wanneer die laatste *specifieke* energiewaarden hebben, niet zomaar *een* energiewaarde.
+
+Fotonen, of de verstoringen van het elektromagnetische veld die een magnetron veroorzaakt, hebben niet de benodigde energiewaarde om de atomen in ons lichaam te ioniseren.
+:::
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Een schematische weergave van twee velden die het hele waarneembare universum doordringen. Hier zien ze eruit als twee dimensionale vlakken die boven elkaar zweven maar in werkelijkheid zijn het driedimensionale velden die alle ruimte doordringen. Elektronen zijn specifieke oscillaties in het elektronenveld (geel), terwijl fotonen oscillaties zijn in het elektromagnetische veld (groen).](/posts/is-microwave-oven-radiation-unhealthy/EN-Fields-a.jpg){#fig-fields fig-alt="Schematisch diagram met twee evenwijdige vlakken: een bovenste geel vlak als het elektronenveld en een onderste groen vlak als het elektromagnetische veld met golffluctuaties."}
+:::
+
+# Hoe weten we dat?
+
+Max Planck, de Duitse theoretisch natuurkundige (1858–1947), vond een manier om de energiewaarden voor fotonen te berekenen. Einstein gebruikte vervolgens de formule van Planck om een andere formule op te stellen waarmee we kunnen berekenen of atomen door bepaalde vormen van straling geïoniseerd zouden worden.
+
+::: {style="width: 45%; margin: 1.5rem auto;"}
+![Max Planck in 1933. Nobelprijswinnaar en een van de grondleggers van de kwantummechanica.](/posts/is-microwave-oven-radiation-unhealthy/Max_Planck_1933.jpg){#fig-planck fig-alt="Historisch sepia portret van de Duitse theoretisch natuurkundige Max Planck met ronde bril, boordje en strikdas."}
+:::
+
+Na nog veel meer bijdragen van briljante geesten ontstond de tak van wetenschap waarmee we nu de kracht van elektromagnetische straling kunnen benutten, inclusief die van de magnetron, radiosignalen, televisie-uitzendingen, wifi en mobiele telefonie.
+
+Was straling in een magnetron gevaarlijk, dan zouden de gewone gloeilampen in je huis je ter plekke tot een warme pulp liquideren. Planck, Einstein en de anderen zouden zich in hun graf omdraaien.
+
+# Warmte
+
+Dat wetende, is de natuurlijke vraag: hoe zit het dan met al die warmte? Als magnetronstraling werkelijk zo laag-energetisch is, hoe slaagt hij er dan in eten gloeiend heet te maken? Het antwoord is wrijving.
+
+Weet je nog die keer dat je een stuk staaldraad een tijdje snel heen en weer boog, en dat de buigplek uiteindelijk heet werd? Dat kwam doordat je veel moleculen snel genoeg heen en weer had bewogen om de draad door wrijving te verwarmen. Je hebt geen levensbedreigende hoeveelheden energie nodig, slechts mechanisch werk, om iets heet te maken. Magnetronstraling doet dat vooral met de watermoleculen in voedsel.
+
+::: {.callout-note appearance="minimal"}
+Onder invloed van het oscillerende elektromagnetische veld in de magnetron roteren de gepolariseerde watermoleculen ongeveer 2.400.000.000 keer per seconde heen en weer (2,45 GHz). Wrijving met hun omgeving genereert warmte.
+:::
+
+Het is als je handen heel snel tegen elkaar wrijven: dat geeft wrijving en veroorzaakt warmte. Daarom is het makkelijker om vast voedsel in een magnetron te verwarmen dan vloeistoffen, zoals een kop water: in dat laatste ondervinden watermoleculen minder weerstand en wrijving dan in een dichtere matrix.
+
+De straling doet niets met de atomaire structuur. Ze brengt moleculen slechts in beweging, net zoals een vlam dat doet, of een gewone oven. Moleculen in beweging brengen: dat is alles wat er aan de hand is.
+
+# Vitaminen
+
+::: {.callout-note appearance="minimal"}
+Vernietigt magnetronstraling vitaminen? Zoals gezegd is de straling niet-ioniserend, dus ze verbreekt geen chemische bindingen rechtstreeks. **Warmte doet** dat echter wél. Net zoals vlammen en gewone ovens voedsel verwarmen en via die warmte vitaminen afbreken, zo doet dat ook de warmte-energie die in een magnetron ontstaat.
+:::
+
+Hoe langer voedsel aan warmte wordt blootgesteld, hoe meer vitaminen er worden afgebroken. Als voedsel dus snel verwarmd wordt, gaan er minder vitaminen verloren. Groenten snel verwarmen in een efficiënte magnetron spaart vaak meer vitaminen dan een lange kookbeurt op het fornuis.
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Vitaminen worden afgebroken door warmte, niet door magnetronstraling zelf.](/posts/is-microwave-oven-radiation-unhealthy/flame-871136_1280.jpg){#fig-flame fig-alt="Macro-close-up van levendig blauwe gasvlammen die tegen de metalen bodem van een kookpan likken."}
+:::
+
+Bovendien betekent groenten koken in water en het kookvocht weggooien dat je de opgeloste wateroplosbare vitaminen in de gootsteen giet. In een magnetron is minimale water nodig, dus de voedingsstoffen blijven op je bord.
+
+Ten slotte: hoewel magnetronstraling geen carcinogene verbindingen creëert, kan voedsel verbranden op een gewone kachel of barbecue dat wél doen. Voedsel dus niet tot een kooltje laten verbranden en dan opeten.
+
+# Is straling van magnetrons schadelijk voor de gezondheid?
+
+::: {.callout-note appearance="minimal"}
+Dankzij de kwantumfysica is magnetronstraling niet ongezond en maakt ze voedsel niet radioactief. Er blijft geen reststraling achter in het voedsel zodra de oven uitgezet wordt: het is als een lichtschakelaar omzetten, alleen dragen de fotonen honderdduizend keer minder energie dan zichtbaar licht.
+:::
+
+Vertelt iemand je dat magnetrons ongezond zijn, vraag dan om de exacte kwantummechanische vergelijkingen die hun bewering staven. Was de kwantummechanica niet correct, dan werkten computers niet, waren mobiele telefoons chique presse-papiers en bestond het internet niet.
+
+Volgens diezelfde natuurkunde: pas wel op voor het UV-licht van de zon in de zomer. Vermijd onafgeschermd contact met kosmische straling, gammastraling en hoog-energetische deeltjesbundels.[^7] Wat je dus ook doet: maak geen wandeling buiten het internationale ruimtestation ISS zonder ruimtepak.
+
+Verwarm in plaats daarvan wat broccoli in de magnetron, eet een banaan, en geniet van de wiskunde en natuurkunde van het dagelijks leven.
+
+<div style="clear: both;"></div>
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: moderne keuken via Pixnio (CC0 Public Domain).*
+* *Foto van Pripyat door Denys Reznik via Pixabay (CC0).*
+* *Portret van Max Planck (1933), German Federal Archives (Bundesarchiv, Bild 183-R01144 / CC-BY-SA 3.0).*
+* *Foto's van de kookvlam, de bananenschil en het kanoën via Pixabay (CC0).*
+
+[^1]: Vroege modellen werden oorspronkelijk als "elektronische ovens" op de markt gebracht.
+[^2]: Vooral infrarode straling. Onze lichamen zijn ook een beetje radioactief: in onze weefsels vervallen elke seconde zo'n 4.000 tot 5.000 atoomkernen (vooral kalium-40 en koolstof-14) (4.000–5.000 Bq).
+[^3]: Ook bekend als alfastraling.
+[^4]: Ook bekend als bètastraling.
+[^5]: Zeer doordringende elektromagnetische straling die ontstaat bij radioactief verval of astronomische processen.
+[^6]: Diagnostische röntgenonderzoeken gebruiken streng gereguleerde, lage doses die de weefselreparatiemechanismen makkelijk aankunnen.
+[^7]: Tenzij de blootstelling wordt toegediend voor gerichte medische therapie door oncologieprofessionals.

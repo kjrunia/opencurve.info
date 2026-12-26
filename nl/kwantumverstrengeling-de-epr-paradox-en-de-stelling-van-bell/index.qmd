@@ -1,0 +1,202 @@
+---
+title: "Kwantumverstrengeling: de EPR-paradox en de stelling van Bell"
+description: "Hoe Einstein, Podolsky en Rosen de kwantummechanica uitdaagden, en hoe John Bell een stelling bedacht om lokaal realisme te testen"
+date: "2020-06-10"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/John_bell_2.jpg" class="nolightbox" alt="Zwart-witfoto van de theoretisch natuurkundige John Stewart Bell, glimlachend met de handen op de heupen voor een schoolbord vol natuurkunde-vergelijkingen bij CERN." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Wanneer de toestand van een subatomair deeltje niet door een golffunctie beschreven kan worden zonder de toestand van een ander subatomair deeltje mee te nemen, spreken we van kwantumverstrengeling. Het is het bijzondere geval waarin beide deeltjes alleen maar door één en dezelfde golffunctie beschreven kunnen worden. Ze zijn niet langer aparte entiteiten en hebben geen aparte golffuncties. De verbluffende consequentie is dat het uitvoeren van een meting aan het ene deeltje onmiddellijk effect heeft op de meting van het andere deeltje, hoe ver ze ook van elkaar verwijderd zijn. In dit artikel, het tweede deel van onze miniserie over kwantumverstrengeling, bespreken we de EPR-paradox die Einstein en collega's naar voren brachten. Daarna bespreken we de stelling van Bell, die natuurkundigen in staat stelde Einsteins voorstel te toetsen. Had Einstein gelijk?
+:::
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Een weergave van de spin van een elektron. Let wel: dit is niet hoe een elektron er werkelijk uitziet, noch hoe zijn spin eruitziet. De kwantumwereld is simpelweg te vreemd om accuraat af te beelden met 'klassieke' begrippen zoals hier gedaan. We tekenden hier een vaag bolvormig ding dat schijnbaar ronddraait, wat het niet is en wat hij niet doet. Maar het is het beste wat we hebben. Hoewel, het beste dat we hebben is eigenlijk iets anders: een wiskundige uitdrukking, de golffunctie.](/posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spins-EN.jpg){#fig-spins fig-alt="Tekening van een wazige blauwe bol met een pijl die rechtsslidraai aangeeft, naast driedimensionale assen x, y en z op een textuurachtergrond."}
+:::
+
+# Korte samenvatting
+
+Allereerst een korte samenvatting van de [vorige post](/nl/kwantumverstrengeling-niet-lokaliteit-en-de-toestand-van-een-tweedeeltjessysteem/):
+
+::: {.callout-note appearance="minimal"}
+1. We gebruikten de eigenschap spin als manier om tussen de twee verstrengelde elektronen te onderscheiden;
+2. De oriëntatie van de spin van een elektron wordt uitgedrukt als spin omhoog (tegen de klok in) of spin omlaag (met de klok mee) langs de meetas;
+3. Je kunt naar believen kiezen langs welke as je de spin wilt meten, in drie dimensies;
+4. Welke as je ook kiest, de uitkomst is altijd spin omhoog of spin omlaag (er bestaat geen spin-een-beetje-naar-rechts, bijvoorbeeld);
+5. We kunnen deeltjes zodanig verstrengelen dat ze óf altijd tegengestelde spin opleveren óf altijd identieke spin; eenmaal zo geprepareerd wijken ze bij meting nooit af van deze correlatie;
+6. We gebruikten de tegengesteld-spin-verstrengeling in ons voorbeeld en doen dat hier opnieuw;
+7. De kwantummechanica stelt dat vóór meting geen van beide elektronen een specifieke spin heeft: de golffunctie bevat alle mogelijke meetuitkomsten, in dit geval met betrekking tot zowel spin omhoog als spin omlaag (wat gekarakteriseerd kan worden als nog geen definitieve spin hebben);[^1]
+8. Zodra je de spin van het ene elektron langs een bepaalde as meet, klapt de spin van het andere elektron onmiddellijk naar de tegengestelde oriëntatie langs diezelfde as, ongeacht de ruimtelijke afstand tussen de twee verstrengelde deeltjes.[^2]
+:::
+
+# De EPR-paradox
+
+Hoewel Einstein de kwantummechanica begreep als weinig anderen, en terwijl hij deze voorspellingen en resultaten accepteerde, waren de niet-lokale implicaties van kwantumverstrengeling hem een doorn in het oog. Punt 8 van de vorige sectie beviel hem niet. Er lijkt nul tijdsvertraging te zijn tussen het beïnvloeden van een deeltje in Amsterdam (door zijn spin te meten) en het beïnvloeden van zijn verstrengelde deeltje in Boston. Dat schendt een cruciale consequentie van Einsteins speciale relativiteitstheorie: geen signaal of stukje informatie, wat dan ook in dit heelal eigenlijk, kan de lichtsnelheid overschrijden[^3] want anders *zou causaliteit niet bestaan*. Met andere woorden: konden informatie of signalen sneller dan het licht reizen, dan zou een gevolg kunnen plaatsvinden vóórdat zijn oorzaak had plaatsgevonden. Zacht uitgedrukt: dat lijkt niet het heelal waarin jij en ik leven.
+
+Einstein, Podolsky en Rosen (EPR) hypostuleerden daarom dat er iets anders, iets geheims gaande was in de natuur, ver uit het zicht van theoretische en experimentele natuurkundigen. De kwantummechanica zoals die toen bekend was moest *incompleet* zijn. Uiteraard erkenden ze de successen ervan, maar als het op kwantumverstrengeling aankwam, beweerden ze dat er iets ontbrak in de theorie van het beschrijven van de natuur via golffuncties.
+
+Om het schijnbare sneller-dan-licht-signaal op te lossen, stelden ze voor dat er *eigenlijk* gaande was dat de deeltjes altijd al in een specifieke toestand verkeerden. *Toen het elektronenpaar van elkaar werd gescheiden, hadden ze vanaf het begin, vanaf het moment van hun creatie, altijd al óf spin omhoog óf spin omlaag.*
+
+Stel dat er een paar handschoenen werd gemaakt. Zoals alle handschoenparen waren ze altijd elkaars tegengestelde wat 'handigheid' betreft.[^4] De één was altijd links, de ander altijd rechts. En was de eerste toevallig rechts, dan was de ander links. (Anders hou je een handschoen van een ander paar vast.)
+
+Stel dat de machine die het paar maakte elke handschoen in een apart doosje deed. We kunnen niet zien welke handschoen in welk doosje ging totdat we het openmaken. De doosjes werden naar Amsterdam en Boston gestuurd. De experimenteel natuurkundigen openen het doosje in Amsterdam: het is de rechter! En dus *weten we nu meteen* dat die in Boston de linker is. Geen magie, geen niet-lokaliteit, geen lichtsnelheid-schende streken.
+
+![Een paar handschoenen in aparte doosjes illustreert Einsteins intuïtieve klassieke beeld van verborgen variabelen.](/posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Gloves.jpg){#fig-gloves fig-alt="Illustratie van een wereldbol met transparante doosjes in Boston en Amsterdam, elk met één handschoen, gescheiden door de oceaan."}
+
+Dit was volgens Einstein en zijn vrienden wat er bij elektronen aan de hand was. Een elektronenpaar had altijd al specifieke spins bij aanvang. Het is pas in Amsterdam en Boston dat we het 'doosje openen', oftewel hun spin meten. Het is nu slechts logisch dat je, zodra je weet welke spin het Amsterdamse elektron heeft, *onmiddellijk* weet welke spin het Bostonse elektron heeft.
+
+Zo zei Einstein: niet-lokaliteit is een illusie. Het zijn gewoon gewone lokale natuurwetten en een beetje logisch denken. Ten eerste is de spin-oriëntatie slechts voor ons verborgen en niet principieel onzeker. Ten tweede is er geen spookachtige werking op afstand,[^5] zoals hij het beroemd omschreef.[^6]
+
+In het alledaagse jargon noemen natuurkundigen dit een lokale versie van de theorie van de 'verborgen variabelen'. 'Verborgen variabelen' slaan op de dingen die we nog niet kunnen zien (zoals de spin-oriëntatie of andere variabelen die daarop invloed hebben) omdat onze kwantummechanische beschrijving (de golffunctie) incompleet is; ze zijn er echter wél, ze bestáán, ze bestaan niet *nog niet*, volgens de theorie van de verborgen variabelen.
+
+# De ongelijkheden van Bell
+
+Helaas overleed Albert Einstein in 1955. En Niels Bohr, de andere grote natuurkundige met wie hij placht te debatteren over de fundamentele aard van de kwantummechanica, overleed in 1962. In beide gevallen te vroeg om het paper van John Stuart Bell uit 1964, "On the Einstein Podolsky Rosen Paradox", te kunnen lezen.[^7] Bell realiseerde zich dat Einsteins voorstel in beginsel toetsbaar was. Het leverde een duidelijke voorspelling op, de ongelijkheid van Bell genaamd.
+
+Hier moeten we aantekenen dat door de jaren heen meer dan één ongelijkheid van Bell door natuurkundigen naar voren is gebracht.[^8] Om de ongelijkheid van Bell uit te leggen passen we een versie toe van [David Mermins](https://en.wikipedia.org/wiki/N._David_Mermin) oorspronkelijke versie, zoals beschreven in zijn fantastische *Boojums All the Way Through: Communicating Science in a Prosaic Age*.[^9]
+
+Herinner je uit punt 3 van eerder dat we de spin-oriëntatie van een elektron langs elke willekeurige as kunnen meten. We gaan langs *drie* assen meten. Deze assen staan onder een hoek van 120° ten opzichte van elkaar.
+
+![Drie meetassen gescheiden door hoeken van 120 graden.](/posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-axes-EN.jpg){#fig-spin-axes fig-alt="Illustratie van een centraal wazig deeltje met drie lineaire meetassen gelabeld as 1, as 2 en as 3, gerangschikt onder hoeken van 120 graden."}
+
+De eerste as is de spin-oriëntatie langs de verticale as, die we met de volgende symbolen voor spin omhoog en spin omlaag aanduiden:
+
+$$\uparrow \quad \downarrow$$
+
+De spin-oriëntaties omhoog en omlaag worden ook langs deze tweede as gemeten:
+
+$$\nwarrow \quad \searrow$$
+
+En de spin-oriëntaties langs de derde as worden aangeduid met:
+
+$$\nearrow \quad \swarrow$$
+
+Stel je nu twee verstrengelde elektronen voor die in de ruimte van elkaar gescheiden zijn. De gebruikelijke kwantummechanische beschrijving van elk elektron is dat ze zich in een superpositie van spins omhoog en spins omlaag bevinden voor alle drie de assen.
+
+Behalve, zegt Einstein, nee, nee, niet echt: verborgen achter het 'sluier van superpositie' bevinden ze zich in feite al in definitieve, specifieke spin-oriëntaties voor elk van de drie assen. We weten alleen nog niet welke, totdat we ze meten!
+
+Hij zegt dat het elektron in Amsterdam *mogelijk al in de volgende specifieke spintoestanden verkeert:*
+
+$$\left( \uparrow \searrow \swarrow \right)_A$$
+
+Dus langs as 1 is het spin omhoog, langs as 2 spin omlaag en langs as 3 óok spin omlaag.
+
+Einstein vervolgt dat het verstrengelde elektron in Boston *per definitie al in de tegengestelde toestanden moet verkeren:*
+
+$$\left( \downarrow \nwarrow \nearrow \right)_B$$
+
+En zo, concludeert Einstein, krijg je zodra je daadwerkelijk in Amsterdam langs de eerste as meet, *natuurlijk de tegengestelde spin* in Boston. Puur logisch!
+
+Bells inzicht was dat als je dit hele betoog voor alle mogelijke combinaties zou uitwerken, je een voorspelling kon krijgen van een verhouding van uitkomsten. Dit is hoe dat gaat.
+
+Ten eerste: meet je in Amsterdam langs as 1, dan betekent dat niet dat je in Boston langs diezelfde as moet meten. Je kunt er prima voor kiezen langs as 3 te meten. Met de twee voorbeelden hierboven zouden je resultaten simpelweg zijn dat je in Amsterdam spin omhoog krijgt en in Boston óok spin omhoog:
+
+$$\left( \uparrow \right)_A \text{ en } \left( \nearrow \right)_B$$
+
+Bell betoogde vervolgens: tel je het aantal keren dat je op deze manier de combinaties omhoog-omhoog, omlaag-omlaag en uiteraard omhoog-omlaag en omlaag-omhoog krijgt, dan zou je verhoudingen van deze combinaties moeten krijgen die met het experiment overeenkomen. Komen die verhoudingen echter níet uit de experimenten, dan is Einsteins hypothese onjuist. In dat geval is er iets heel anders aan de hand. De elektronen waren *niet* al in een specifieke toestand, wat op zijn beurt betekent dat *het niet-lokale meeteffect bij kwantumverstrengeling wel degelijk bestaat!*
+
+# De stelling van Bell
+
+Laten we ze allemaal bij elkaar zetten. Neem eerst ons voorbeeld hierboven:
+
+$$\left( \uparrow \searrow \swarrow \right)_A \quad \text{en} \quad \left( \downarrow \nwarrow \nearrow \right)_B$$
+
+Meet je in Amsterdam langs as 1 en in Boston langs as 1, dan krijg je spin omhoog, spin omlaag. Meet je in Amsterdam langs as 1 en in Boston langs as 2, dan krijg je spin omhoog, spin omhoog. En zo verder, enzovoort! We hebben het in een tabel gezet:
+
+::: {style="width: 60%; margin: 1.5rem auto;"}
+![Alle negen meet-ascombinaties tussen Amsterdam (A) en Boston (B).](/posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-01.jpg){#fig-combinations fig-alt="Handgeschreven 3-bij-3-raster met detectorcombinaties voor waarnemers A en B over drie meetassen."}
+:::
+
+Hier zie je alle mogelijke combinaties van meetuitkomsten langs de drie mogelijke assen van de elektronen in Amsterdam (A) en Boston (B). We gebruikten U voor spin omhoog en D voor spin omlaag.
+
+Bell zegt vervolgens: als Einstein gelijk had en de toestanden van de spin-oriëntaties langs deze drie assen waren er al, dan zijn dit de verwachte uitkomsten.
+
+Laten we ons richten op het aantal UD- of DU-combinaties, oftewel op het aantal keren dat we tegengestelde spin-oriëntaties aantreffen, ongeacht langs welke assen ze gemeten zijn. We hebben ze geel gemarkeerd.
+
+::: {style="width: 60%; margin: 1.5rem auto;"}
+![Tegengestelde spin-uitkomsten geel gemarkeerd voor de eerste toestandsconfiguratie.](/posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-02.jpg){#fig-comb-02 fig-alt="Een 3-bij-3-raster met vijf cellen geel gemarkeerd, combinaties aangevend waarbij spinmetingen tegengestelde resultaten opleveren (UD of DU)."}
+:::
+
+Precies vijf van de negen keer vind je tegengestelde spinrichtingen.
+
+Laten we andere spincombinaties controleren. Stel dat het elektron in Amsterdam stiekem in de volgende spintoestanden verkeert, $\left( \downarrow \nwarrow \swarrow \right)_A$, en het elektron in Boston dan de tegengestelde is, $\left( \uparrow \searrow \nearrow \right)_B$. Tellen we opnieuw het aantal keren dat we tegengestelde spins krijgen, dan vinden we, weer, vijf van de negen.
+
+::: {style="width: 60%; margin: 1.5rem auto;"}
+![Tegengestelde spin-uitkomsten geel gemarkeerd voor een alternatieve toestandsconfiguratie.](/posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-03.jpg){#fig-comb-03 fig-alt="Een 3-bij-3-raster voor een andere spintoewijzing met vijf cellen geel gemarkeerd voor tegengestelde spin-uitkomsten."}
+:::
+
+Stel, puur voor de volledigheid, dat die in Amsterdam volledig spin omlaag is, $\left( \downarrow \searrow \swarrow \right)_A$, en die in Boston zijn tegengestelde, $\left( \uparrow \nwarrow \nearrow \right)_B$. In dat geval zouden we in negen van de negen keer tegengestelde spins krijgen.
+
+::: {style="width: 60%; margin: 1.5rem auto;"}
+![Alle negen uitkomsten leveren tegengestelde spins op wanneer de begintoestanden volledig uniform zijn.](/posts/quantum-entanglement-the-epr-paradox-and-bells-theorem/Spin-combinations-EN-04.jpg){#fig-comb-04 fig-alt="Een 3-bij-3-raster met alle negen cellen geel gemarkeerd, 100 procent tegengestelde spin-uitkomsten representerend."}
+:::
+
+::: {.callout-note appearance="minimal"}
+En zo stelt deze specifieke ongelijkheid van Bell dat de kans ($P$) op het vinden van tegengestelde spins langs alle drie de assen minstens $\dfrac{5}{9}$ oftewel ~55,6% is (en hoogstens 1 oftewel 100%). Met andere woorden:
+
+$$P(\text{tegengesteld}) \geq \dfrac{5}{9}.$$
+
+Wordt deze ongelijkheid door het experiment geschonden, dan is de onderliggende lokale theorie van verborgen variabelen bewezen onjuist.
+:::
+
+# Experimentele uitkomsten
+
+In de afgelopen decennia zijn vele experimenten uitgevoerd om meerdere versies van de ongelijkheid van Bell te toetsen. Meestal betroffen deze tests fotonen in plaats van elektronen en metingen van polarisatie in plaats van spin.
+
+Stuart Freedman en John Clauser voerden in 1972 de eerste experimentele Bell-test uit, toetsend een versie van de zogenaamde CH74-ongelijkheid.[^10]
+
+De meest gevierde test werd in 1982 uitgevoerd door Alain Aspect en collega's. Zoals Bell oorspronkelijk had voorgesteld, konden ze de twee detectors willekeurig van meetoriëntatie laten wisselen terwijl de verstrengelde fotonen onderweg waren, wat elke sneller-dan-licht-communicatie tussen de detectors uitsloot.[^11]
+
+Bij alle tests werden de ongelijkheden van Bell ondubbelzinnig geschonden. In plaats daarvan was de statistische uitkomst volledig congruent met de voorspellingen van de kwantummechanica. De conclusie is onontkoombaar: Einsteins lokale theorie van verborgen variabelen was onjuist. Er is niets lokaals aan het meten van verstrengelde deeltjes.
+
+In onze specifieke drie-as-opstelling onder hoeken van 120° voorspelt de kwantummechanica dat de kans op het meten van tegengestelde spins langs willekeurig gekozen assen gelijk is aan:
+
+$$P(\text{tegengesteld}) = \cos^2\left(\frac{120^\circ}{2}\right) = \cos^2(60^\circ) = \left(\frac{1}{2}\right)^2 = 0.25 \quad (25\%),$$
+
+oftewel 50% over de bijpassende en niet-bijpassende deelverzamelingen, wat duidelijk de klassieke ondergrens van $\dfrac{5}{9} \approx 55.6\%$ schendt.
+
+# Conclusies
+
+In de kwantummechanica hebben deeltjes die nog niet gemeten zijn geen definitieve, specifieke toestand. In plaats daarvan worden ze het best beschreven door een golffunctie die alle mogelijke toekomstige toestanden omvat die ze eenmaal gemeten kunnen aannemen.
+
+Wanneer een deeltje alleen in tandem met een ander deeltje beschreven kan worden, oftewel wanneer beide deeltjes alleen door één en dezelfde golffunctie beschreven kunnen worden, zijn ze maximaal kwantumverstrengeld.[^12]
+
+Als hun verstrengeling inhoudt dat hun spins altijd op een bepaalde manier met elkaar correleren, hetzij identieke spins hetzij tegengestelde spins, dan heeft een meting aan het ene deeltje, waardoor het in één van de mogelijke definitieve toestanden klapt, een *onmiddellijk* effect op de toestand van het andere deeltje: het stort ter plekke in de correlerende, definitieve toestand.
+
+Einstein vond dit niets, want het leek te impliceren dat signalen sneller dan het licht tussen deeltjes reisden. Hij postuleerde dat deeltjes altijd al in definitieve toestanden verkeerden vanaf het moment dat ze gescheiden werden, waarbij de natuur die waarden simpelweg voor ons verborgen hield.
+
+John Bell toonde aan dat Einsteins hypothese tot meetbare statistische grenzen leidt. Decennia van experimentele tests bevestigden dat de natuur deze grenzen schendt. Deeltjes dragen geen vooraf bepaalde lokale eigenschappen met zich mee vóór waarneming.
+
+En als dat waar is, dan is niet-lokaliteit een inherent kenmerk van de kwantummechanica.
+
+Niemand kent het ultieme fysische mechanisme hierachter. Theoretische modellen die dit verkennen omvatten niet-lokale verborgen variabelen (zoals de pilootgolftheorie van De Broglie-Bohm) en moderne meetkundige conjecturen zoals ER=EPR van Juan Maldacena en Leonard Susskind.
+
+Einsteins ongemak met deze intrinsieke onbepaaldheid leidde tot zijn beroemde uitspraak: "God does not play dice."
+
+Maar alle experimenten tot op heden suggereren dat de natuur wél dobbelt, en ze werpt de dobbelstenen daar waar klassieke intuïtie ze niet meer volgen kan.
+
+---
+
+### Afbeeldingscredits en referenties
+
+* *Afbeelding bovenaan: theoretisch natuurkundige John Stewart Bell bij CERN, juni 1982. Foto: CERN ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
+* *Spinillustratie en handschoendiagram door KJ Runia.*
+
+[^1]: Analoog toonde het [dubbelspleetexperiment](/nl/het-dubbelspleetexperiment/) aan dat deeltjes vóór meting nog geen specifieke locatie hebben.
+[^2]: Of, als hun verstrengeling zodanig was geprepareerd dat ze altijd identieke spin hebben, dan zou het andere elektron onmiddellijk naar de identieke spin-oriëntatie langs dezelfde meetas klappen.
+[^3]: In een vacuüm.
+[^4]: 'Handigheid' is in deze context een vorm van de meer gegeneraliseerde term [chiraliteit](https://en.wikipedia.org/wiki/Chirality).
+[^5]: In het Duits schreef hij *spukhafte Fernwirkung*.
+[^6]: Einstein, A., Podolsky, B. and Rosen, N. (1935) "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?", *Physical Review*, 47(10), pp. 777–780. doi: [10.1103/PhysRev.47.777](https://doi.org/10.1103/PhysRev.47.777).
+[^7]: Bell, J. S. (1964) "On the Einstein Podolsky Rosen Paradox", *Physics Physique Fizika*, 1(3), pp. 195–200. doi: [10.1103/PhysicsPhysiqueFizika.1.195](https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195).
+[^8]: Naast zijn [oorspronkelijke ongelijkheid](https://en.wikipedia.org/wiki/Bell's_theorem#Original_Bell's_inequality) is er bijvoorbeeld de veelgebruikte [CHSH-ongelijkheid](https://en.wikipedia.org/wiki/CHSH_inequality).
+[^9]: Mermin, N. D. (1990) *Boojums all the way through: communicating science in a prosaic age*. Cambridge: Cambridge University Press.
+[^10]: Freedman, S. J. and Clauser, J. F. (1972) "Experimental Test of Local Hidden-Variable Theories", *Physical Review Letters*, 28(14), pp. 938–941. doi: [10.1103/PhysRevLett.28.938](https://doi.org/10.1103/PhysRevLett.28.938).
+[^11]: Aspect, A., Dalibard, J. and Gérard, R. (1982) "Experimental Test of Bell's Inequalities Using Time-Varying Analyzers", *Physical Review Letters*, 49(25), pp. 1804–1807. doi: [10.1103/PhysRevLett.49.1804](https://doi.org/10.1103/PhysRevLett.49.1804).
+[^12]: In de echte wereld interactieert macroscopische materie continu met biljoenen omringende deeltjes, wat onmiddellijke kwantumdecoherentie veroorzaakt die macroscopische systemen verhindert verstrengelde toestanden te behouden.

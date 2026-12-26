@@ -1,0 +1,102 @@
+---
+title: "Waarom heeft jouw koffie geen getij"
+description: "De invloed van de maan op kleine dingen is klein"
+date: "2019-03-02"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/why-your-coffee-does-not-have-tides/coffee2x.jpg" alt="Een wit koffiekopje gevuld met een woeste zee, met een rood-witte vuurtoren op een rotsachtig eilandje en een klein zeilbootje dat tussen de golven navigeert." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+De maan draait om de aarde en haar zwaartekracht veroorzaakt de getijden. Maar waarom hebben zwembaden geen getij? Of een kop koffie? Menselijke lichamen bestaan grotendeels uit water. Worden die niet getij-beïnvloed door de maan? Als je je al deze mooie vragen stelt, dan klopt wat jij denkt dat de getijden veroorzaakt vermoedelijk niet, en hier is waarom.
+:::
+
+Weet je nog, op de middelbare school, toen de natuur- of scheikundelerares alle lucht uit een grote, transparante buis zoog waarin een veertje en een klein stalen kogeltje of zoiets zaten? En dat ze je vroeg te voorspellen wat het eerst op de bodem zou vallen als ze de buis omdraaide?
+
+Natuurlijk bleken beide voorwerpen met exact dezelfde snelheid op de bodem te vallen. We leerden dat het niet uitmaakte dat de stalen kogel meer massa had dan het veertje. De zwaartekracht van de aarde werkt op beide hetzelfde. Sterker nog: alles wat door de zwaartekracht van onze planeet 'naar beneden wordt getrokken', wordt met dezelfde snelheid naar beneden getrokken, hoeveel massa die dingen ook hebben (mits we elke vorm van wrijving negeren).
+
+# Maanzwaartekracht
+
+Hoewel de zwaartekracht van de maan kleiner is dan die van de aarde, is het principe hetzelfde. Ongeacht de massa van een voorwerp valt het recht op het maanoppervlak af, met precies dezelfde snelheid als elk ander ding. Op 2 augustus 1971 demonstreerde NASA-commandant David Scott dat een veertje en een hamer [tegelijk](https://apod.nasa.gov/apod/ap111101.html) op de maanbodem neerkomen.
+
+::: {style="width: 75%; margin: 0 auto;"}
+![Een geologische hamer en een witte valkveer op het stoffige maanoppervlak na de val-experimenten van commandant David Scott tijdens Apollo 15, naast de schaduw en het folie van de maanlander. Foto: [NASA](https://commons.wikimedia.org/wiki/File:Apollo_15_F%26H.jpg)](/posts/why-your-coffee-does-not-have-tides/Apollo_15_FH.jpg)
+:::
+
+De zwaartekracht van de maan is sterk genoeg om een merkbaar effect op de aarde te hebben, dat weten we allemaal. Inderdaad, het is de reden dat onze oceanen getijden hebben. Maar als zwaartekracht, of die nu op onze planeet werkt of op de maan, op elk voorwerp dezelfde werking heeft ongeacht zijn massa, hoe komt het dan dat ons bad bijvoorbeeld geen getijden kent? Ja, het heeft minder massa, maar volgens het experiment van commandant David Scott zou dat niet uit moeten maken. En als de zwaartekracht van de maan in staat is aan enorme watermassa's als oceanen te trekken zodat ze letterlijk meters hoog stijgen, waarom gaat ons rubberen eendje dan niet zweven zodra de maan langs ons huis raast?
+
+Het antwoord klinkt zowel vanzelfsprekend als tegenstrijdig: omdat de kracht van de zwaartekracht van de maan verwaarloosbaar klein is, behalve wanneer dat niet zo is.
+
+# Het verkeerde beeld
+
+Laten we kijken naar het vereenvoudigde plaatje van figuur 1. Om het wat minder gecompliceerd te maken, stellen we ons voor dat onze planeet volledig met water bedekt is. Even geen continenten.
+
+::: {style="width: 80%; margin: 0 auto;"}
+![Figuur 1. De getijden van de aarde en de maan. (Niet op schaal!)](/posts/why-your-coffee-does-not-have-tides/figure1.jpg)
+:::
+
+Eerste misvatting. Hoewel het intuïtief zo mag lijken, ontstaat de bolling bij punt A níet doordat de zwaartekracht van de maan eraan trekt, in tegenstelling tot wat vaak gedacht wordt.
+
+En in veel teksten kom je misschien de volgende onjuiste verklaring tegen voor de bolling bij punt B. "De trek van de maan is kleiner bij punt B dan bij punt A, dus punt B blijft min of meer waar het is, terwijl punt A meer naar de maan wordt getrokken. Alles tussen A en B wordt uitgerekt als kauwgom. Dus vanuit het perspectief van iemand die (op land) bij punt B staat, stijgt het water daar ook."
+
+Dit is ook grotendeels onjuist. Het klopt dat de zwaartekracht van de maan bij B kleiner is dan bij A. Maar dat is niet wat de bolling bij punt B veroorzaakt. Niet op de directe manier die hier gesteld wordt, althans.
+
+# Vele kleine beetjes maken samen veel
+
+Waarom kijken we niet even naar de punten C en D in twee verschillende, kleine watervlakken in figuur 2? De zwaartekracht van de maan werkt op deze punten onder een zekere hoek, weergegeven door de blauwe pijlen, oftewel vectoren. Tegelijkertijd ondervindt de hele aarde een lichte kracht richting de maan, gemodelleerd door de rode vector.
+
+::: {style="width: 80%; margin: 0 auto;"}
+![Figuur 2. De zwaartekracht van de maan die werkt op punten C en D en de hele aarde](/posts/why-your-coffee-does-not-have-tides/figure2.jpg)
+:::
+
+Punten C en D ondergaan dus twee gelijktijdige krachten, zoals expliciet getoond in figuur 3. Let op: de blauwe en rode vectoren hebben verschillende richtingen. Onze natuur- of wiskundelerares op de middelbare school leerde ons dat twee of meer krachten die op hetzelfde punt werken, gemodelleerd kunnen worden als één resulterende kracht.
+
+Nu moeten we twee belangrijke stappen zetten:
+
+1. Newton leerde ons dat een kracht een versnelling is, dus vanaf nu beschouwen we de pijlen in figuur 3 als versnellingen.
+2. Om de versnelling van de watervlakken bij punten C en D ten opzichte van het aardoppervlak te bepalen, trekken we de rode vector van de blauwe vector af. Wat overblijft is de groene vector, de resultantie.
+
+::: {style="width: 75%; margin: 0 auto;"}
+![Figuur 3. De resulterende krachten worden weergegeven door de groene vector](/posts/why-your-coffee-does-not-have-tides/figure3.jpg)
+:::
+
+In figuur 3 is te zien hoe de combinatie van de twee bruto krachten, blauw en rood, een netto-kracht oplevert zoals weergegeven door de groene vectoren. Let wel: de netto-krachten zijn zogenaamde schijnkrachten. Denk aan een auto die plotseling versnelt. Ten opzichte van de grond staat je hoofd een moment stil. Van binnenuit de auto gezien lijkt je hoofd echter door een onzichtbare kracht naar achteren geduwd te worden. Getijden worden dus veroorzaakt door zogenaamde getijdenkrachten, die schijnkrachten zijn.
+
+Doen we hetzelfde voor vele andere punten, dan krijg je veel groene vectoren zoals getoond in figuur 4. En raad eens: alle groene (nu zwarte) pijlen wijzen op een manier die veel lijkt op bollingen in het water.
+
+::: {style="width: 80%; margin: 0 auto;"}
+![Figuur 4. Een reeks netto-krachten (de groene pijlen zijn hier de zwarte pijlen)](/posts/why-your-coffee-does-not-have-tides/figure4.png)
+:::
+
+Dit toont aan dat er in werkelijkheid elk minuscule watervlakje wordt beïnvloed door een klein beetje netto-kracht in de richting van de plekken waar de bollingen zullen ontstaan, waardoor elk ander vlakje vóór het naar de bollingen wordt geduwd, waarmee de bollingen überhaupt ontstaan.
+
+In de tekening zijn alle pijlen relatief groot, zodat we ze daadwerkelijk kunnen zien. In werkelijkheid zijn de netto-krachten echter piepklein. Microscopisch piepklein.
+
+En dat is de sleutel tot het oplossen van het paradox. Hoewel een netto-kracht, voortkomend uit de zwaartekrachtinvloeden van de maan, volkomen verwaarloosbaar is op één enkel watervlak, is de hoeveelheid oceaan op aarde het tegenovergestelde van verwaarloosbaar, waardoor de som van alle netto-krachten op elk kubieke vlakje binnen de oceaanhoeveelheid zeer significant is, en in sommige gevallen, afhankelijk van de vorm van het land, gevaarlijk significant.
+
+# Conclusie
+
+De invloed van de maan op kleine dingen is klein. Je kop koffie, je lichaam, je bad, vijvers en meren worden er niet merkbaar door beïnvloed. Elk getij-hoogteverschil in een kop koffie kan dunner zijn dan een bacterie, waarvan de significantie onmiddellijk wordt geplet door de aanwezigheid van, nou ja, een bacterie in je koffie die zijn schoolslag oefent. Begint je koffie getij-effecten te vertonen, bereid je dan voor op de Apocalyps en/of ontsnapte dinosauriërs. In beide gevallen is er dan iets goed mis.
+
+Zelfs een meer ter grootte van het [Michiganmeer](https://goo.gl/maps/6adDET7G3BJ2) stijgt maar een paar centimeter, makkelijk tenietgedaan door zijn rimpelende oppervlak op een zonnige dag in mei. Je kunt je dus voorstellen dat je lichaam niets voelt. De druk die alleen al nodig is om zuurstof naar je hersenen te pompen, plet elke afzonderlijke getijdeninvloed van de maan, die sowieso kleiner zou zijn geweest dan de dikte van een haar. Voel je je minder capabel tot rationeel denken, dan weet je nu dat het niet de maan is. Maar controleer wel je bloeddruk.
+
+Bij een oceaan echter, een lichaam met vele, vele, vele kleine waterige onderdelen die vrij op en over elkaar kunnen rollen, glijden en schuiven, ontstaan er bollingen ongeveer daar waar de maan voorbijraast. De zwelling ontstaat echter door duwen, niet direct door trekken.
+
+::: {.callout-note appearance="minimal"}
+Kortom: een onvoorstelbaar aantal minuscule netto-krachtjes op elk kubiek stukje oceaan veroorzaken een opwaartse duw, waardoor de twee bollingen ontstaan. Meren, vijvers, baden, menselijke lichamen en koffiemokken komen niet in de buurt van zelfs maar een klein beetje van die hoeveelheid.
+:::
+
+::: {.callout-tip appearance="simple" title="Let op"}
+Het oorspronkelijke artikel verzuimde te vermelden dat de getijdenkracht een schijnkracht is, wat leidde tot een fundamentele verkeerde interpretatie van figuur 3 en 4. Dit is gecorrigeerd.
+:::
+
+---
+
+*Figuur 4 is een aangepaste versie (bijgesneden) van het origineel gemaakt door [Krishnavedala](https://en.wikipedia.org/wiki/User:Krishnavedala) onder [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en).*
+
+*We hebben de rotatie van de aarde, het corioliseffect, de aanwezigheid van de zon, de aanwezigheid van land, enzovoort niet meegerekend, om het simpel te houden. Dit verandert de situatie enigszins, maar niet de kern van het verhaal.*

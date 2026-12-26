@@ -91,7 +91,7 @@ With this one, we can probably visualise a whole bunch of sequences! Lastly, let
 
 Firstly, we let our JavaScript applet calculate the sequence starting at 10000. Then we let it calculate the sequence starting at 9999. And so on, downwards, until it reaches 4. And then have it all plotted, all at once! To prevent it from becoming too dense, as several sequences will overlap each other, we add a little transparency to each plot. If the same 'path' has been taken, that path will appear 'darker'. This is the result:
 
-![Overlay plot of Collatz sequence trajectories from 4 to 10000 on a dual log scale](10000-progression-log-reversed.png)
+![Overlay plot of Collatz sequence trajectories from 4 to 10000 on a dual log scale](10000-progression-log-reversed.PNG)
 
 This almost becomes some form of art. If you would frame this plot, without the titles, axes, and scales – just the plot – you could have a piece of geometrical art bearing the title 'The Collatz Conjecture' or something like that. 
 

@@ -1,0 +1,175 @@
+---
+title: "Waarom is glas transparant?"
+description: "Een helder geval van kwantumonverschilligheid"
+date: "2020-09-22"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+![](/posts/why-is-glass-transparent/aquarium-725798.jpg){width="100%"}
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Stel dat transparante materialen niet bestonden. Hoe zouden auto's er dan uitzien? Hoe zou je naar de koude wintermaan kunnen kijken vanuit je slaapkamerraam zonder zelf koud te worden? Zou lucht dan ook ondoorzichtig zijn? En de lenzen in onze ogen? En als alle materialen uit moleculen bestaan, hoe komt het dan dat de moleculen van glas transparant zijn en andere niet? Die laatste vraag werd afgelopen week gesteld door de oudste[^1] zoon van een van mijn beste vrienden.
+:::
+
+Allereerst geef ik een antwoord dat zo kort mogelijk is. Wil je meer weten, lees dan gerust door. Wel gewaarschuwd: het artikel is mogelijk een beetje lang. Het antwoord op deze schijnbaar eenvoudige vraag vraagt nu eenmaal om behoorlijk wat achtergrondkennis. Aan de andere kant, met zo'n briljante vraag... tja, dan vraag je er ook om.
+
+::: {.callout-note icon=true appearance="default" title="Kort antwoord"}
+Soms is de samenstelling van een molecuul zodanig dat de elektronen nauwelijks reageren op voorbijtrekkende fotonen. Voor zover het ons aangaat, laten ze hen met rust. Hooguit veranderen ze heel even van koers. Voor onze ogen is het materiaal dan transparant.
+
+Reageren de elektronen wél op inkomende fotonen, dan kunnen ze die reflecteren of al hun energie absorberen, waardoor de fotonen verdwijnen. Soms trillen ze alleen een beetje en laten ze de hele atomen ook een beetje meetrillen ([fonon](https://en.wikipedia.org/wiki/Phonon)), maar verder gebeurt er niet veel. Het materiaal warmt dan een miniem beetje op. Soms trillen de elektronen zo hevig dat ze die energie heel snel daarna weer uitstralen, waardoor nieuwe fotonen ontstaan die hun weg vervolgen naar de rest van het heelal. Voor ons is dat materiaal dan ondoorzichtig; de fotonen die uit het materiaal komen, belanden in onze ogen.
+
+Dit was dus de korte versie. Wil je meer weten, lees dan vooral door!
+:::
+
+# Moleculen, atomen, elementaire deeltjes
+
+Misschien weet je dit al, maar zeker voor de zekerheid: alle vaste stoffen, vloeistoffen en gassen bestaan uit moleculen. Hier zie je een foto van een stel zogenaamde pentaceen[^2]-moleculen, gemaakt door Canadese wetenschappers[1]. Deze moleculen zitten niet in glas, maar het geeft wel een beeld van hoe moleculen eruit kunnen zien.
+
+![Rupsachtige pentaceenmoleculen](/posts/why-is-glass-transparent/Pentacene_on_Ni111_STM-1.jpg){fig-align="center"}
+
+Elk rupsachtige ding is een molecuul. Als ze dicht genoeg bij elkaar blijven, vormen ze een vaste stof. Kunnen ze langs elkaar glijden, dan is het een vloeistof. En kunnen ze veel verder van elkaar wegbewegen, dan is het een gas.
+
+Je kunt nog nauwkeuriger kijken. Die moleculen bestaan uit atomen. Kijk zeker even naar deze gave foto van zo'n molecuul, die Zwitserse natuurkundigen en één natuurkundige aan de Universiteit Utrecht in 2009 wisten te maken[^3].
+
+![Een pentaceenmolecuul, bestaande uit vijf benzeenringen](/posts/why-is-glass-transparent/afm1-1.jpg){fig-align="center"}
+
+Mogelijk kun je vijf zeshoekige vormen met uitsteeksels onderscheiden. Op elke hoek en elk uitsteeksel bevindt zich een atoom. De individuele atomen zie je niet, daarvoor zijn ze te klein. Wel zie je de structuur die de keten van atomen vormt, en zo krijgt het molecuul zijn gestalte.
+
+Terug naar glas. Het raam in je slaapkamer bestaat uit verschillende soorten moleculen. Er zitten veel [siliciumdioxidemoleculen](https://en.wikipedia.org/wiki/Silicon_dioxide), [natriumcarbonaat](https://en.wikipedia.org/wiki/Sodium_carbonate)-moleculen, [calciumoxide](https://en.wikipedia.org/wiki/Calcium_oxide)-moleculen, [magnesiumoxide](https://en.wikipedia.org/wiki/Magnesium_oxide)-moleculen en een paar [aluminiumoxide](https://en.wikipedia.org/wiki/Aluminium_oxide)-moleculen in. Hier zie je een tekening van zo'n siliciumdioxidemolecuul.
+
+::: {style="width: 70%; margin: 0 auto;"}
+![Een molecuul van siliciumdioxide](/posts/why-is-glass-transparent/Silicon-dioxide-3D-balls-1.png.webp)
+:::
+
+Zien ze er in werkelijkheid echt zo uit? Nee, absoluut niet. Het is slechts een [conceptueel model](https://en.wikipedia.org/wiki/Conceptual_model). In de wetenschap is een model bedoeld als gereedschap en nooit als exacte kopie van de werkelijkheid. En toch gebruiken we modellen, want ze zijn behoorlijk handig om ons voor te stellen waarmee we werken en om er berekeningen op los te laten. Houd er wel rekening mee: zo ziet het er echt niet uit.
+
+Aan (het model van) het siliciumdioxidemolecuul zie je dat het uit drie atomen bestaat: één siliciumatoom (grijs) en twee zuurstofatomen[^4] (rood). Wellicht vraag je je ook af wat die twee kleine balkjes aan weerszijden voorstellen. Zij symboliseren de elektronen die alle atomen onderling met elkaar delen. Atomen kunnen aan elkaar plakken wanneer ze elektronen met elkaar delen. Met andere woorden, het verwijst naar hoe sterk de atoombinding is. Meer balkjes betekent een sterkere binding.
+
+Elk atoom bestaat uit nog kleinere onderdelen. Op één[^5] na zijn atomen opgebouwd uit drie soorten deeltjes: elektronen, protonen en neutronen. In de kern van het atoom zitten alle protonen en neutronen. De elektronen zwenken er min of meer in een wolkachtig soort bestaan omheen. Omdat elektronen zelf niet uit kleinere dingen bestaan, worden ze elementaire[^6] deeltjes genoemd. Hier zie je een model van een atoom.
+
+
+::: {style="width: 70%; margin: 0 auto;"}
+![Een model van een atoom](/posts/why-is-glass-transparent/atom-2.jpg)
+:::
+
+De kern (of 'nucleus') met alle protonen en neutronen is zo klein dat hij meestal wordt getekend als een puntje of een klein bolletje. Maar als je zou inzoomen, zou je een klont protonen en neutronen zien. Eromheen zit het wolkachtige elektron, of meerdere elektronen. (Wil je precies weten waarom een wolk het model is voor één of meer elektronen, lees dan [Dit is geen atoom]().)
+
+Het bestaat zeker dat een elektron verder van de kern verwijderd is dan hier getoond. Krijgt een elektron energie, dan springt het verder van de kern vandaan. Na een zeer korte periode kan het elektron terugvallen naar zijn oude positie. Doet hij dat, dan verlaat zijn energie het atoom weer in de vorm van licht. Eén van de manieren waarop het elektron energie ontvangt, is licht.
+
+# Licht
+
+Wat is licht? Is het een golf, bestaat het uit deeltjes? Lange tijd hadden natuurkundigen geen idee wat licht nu precies was. Sinds de zeventiende eeuw woedden grote debatten tussen natuurkundigen die [Sir Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton) aanhingen en natuurkundigen die [Christiaan Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens) aanhingen. Ik vrees een beetje dat sommige natuurkundedocenten op de middelbare school nog steeds denken dat het een groot mysterie is. Eén van mijn natuurkundedocenten vertelde ons op school dat hij nog steeds twijfelde tussen deeltjes of golven. Helaas voor hem: sinds iets minder dan honderd jaar weten we het.
+
+::: {style="width: 70%; margin: 0 auto;"}
+![Isaac Newton (links): licht = deeltjes (kleine bolletjes). Christiaan Huygens (rechts): licht = golven. Het juiste kwantummechanische antwoord is: licht = een verstoring van het hele heelal doordringende elektromagnetische veld. Afhankelijk van wat praktisch is, gebruikt men de wiskunde van klassieke golven of de wiskunde van fotonen (golfpakketten, geen bolletjes!) om ermee te werken. Natuurkundestudenten leren beide benaderingen te gebruiken.](/posts/why-is-glass-transparent/IsaacNewton-ChristiaanHuygens-1.jpg)
+:::
+
+Wat ik je nu ga vertellen is iets wat je op de middelbare school waarschijnlijk niet leert. Ik weet niet waarom, maar het kan zijn dat tekstboekauteurs de wiskunde te gecompliceerd vinden. Wat je gaat lezen is min of meer wat je op de universiteit als natuurkundestudent leert, alleen zonder de wiskunde.
+
+Het probleem met de vraag 'golf of deeltje' is dat die suggereert dat er maar één keuze is. Dat klopt niet. De vraag zou moeten zijn: wat is licht? Het antwoord: een veld[^7], één van de vele aanwezige velden die het heelal doordringen, in dit geval het *elektromagnetische veld*. En nog preciezer: licht is een *verstoring* van dit elektromagnetische veld. Die verstoring kun je beschrijven als golf of als deeltje, afhankelijk van wat praktischer is voor wat je onder handen hebt.
+
+Bovendien heeft het woord 'deeltje' in de moderne natuurkunde een andere betekenis dan je normaal zou verwachten. In de natuurkunde is een deeltje eigenlijk een pakketje, een golfpakket. Het is geen korreltje, geen klein bolletje of zelfs een punt. Het is een minuscule hoeveelheid informatie die we wiskundig beschrijven als een klein golfje (een verstoring).
+
+::: {style="width: 70%; margin: 0 auto;"}
+![[Richard Feynman](https://en.wikipedia.org/wiki/Richard_Feynman) was een belangrijke, Nobelprijswinnende natuurkundige die enorme bijdragen leverde aan de kwantumelektrodynamica.](/posts/why-is-glass-transparent/richardfeynman-2.jpg)
+:::
+
+Volgens één van de beste theorieën die we tot op heden van ons heelal hebben, de zogenaamde kwantumelektrodynamica[^8] (QED), wordt het heelal doordrongen door een meestal onzichtbaar, maar soms zichtbaar! elektromagnetisch veld. In de meeste gevallen doet dat veld helemaal niets. Je kunt het niet ruiken, je kunt het niet aanraken, je kunt het niet zien.
+
+Maar wanneer het elektromagnetische veld op een specifieke plek in het heelal wordt verstoord, bijvoorbeeld aan de binnenkant van de LED-lamp in je badkamer, dan zal die verstoring zich in alle richtingen voortplanten, vanaf die specifieke plek in het heelal naar de rest van het heelal, oftewel de ruimte van je badkamer. Die verstoring kun je zien! Ik weet niet hoe je huisdieren deze verstoring zouden noemen, maar mensen noemen het licht.
+
+::: {style="width: 70%; margin: 0 auto;"}
+![Albert Einstein](/posts/why-is-glass-transparent/132_1510416.jpg)
+:::
+
+Konden je ogen enorm ver inzoomen, dan zou je zien dat licht eigenlijk bestaat uit miljarden en miljarden en miljarden piepkleine verstoringen. Licht is een bundel piepkleine verstoringen in het alomtegenwoordige elektromagnetische veld. Die piepkleine verstoringen werden vroeger door [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein) en anderen 'lichtkwanta' genoemd. Maar sinds 1928 noemen we ze fotonen[^9]. In populaire boeken en tijdschriften, en zelfs door natuurkundigen, worden ze 'deeltjes' genoemd. Nogmaals: het zijn geen korreltjes of kleine bolletjes of wat dan ook. Het woord 'deeltje' verwijst naar het feit dat ze heel klein zijn, maar het zegt niets over hoe ze eruitzien. Als *model* worden soms kleine korreltjes of punten gebruikt, maar dat zijn ze niet. Fotonen zijn echter, net als elektronen, elementair.
+
+Op de middelbare school en op de universiteit wordt om licht te berekenen nog vaak het golfmodel van licht gebruikt. De grote wiskundige en natuurkundige [James Clerk Maxwell](https://en.wikipedia.org/wiki/James_Clerk_Maxwell) was één van de grondleggers van het wiskundige raamwerk van het golfmodel van licht. Hij en anderen vóór hem zijn de reden dat we nog steeds over 'lichtgolven' spreken in plaats van fotonen. Maxwells klassieke elektromagnetische theorie werkt zo goed dat natuurkundestudenten deze prachtige theorie verplicht moeten studeren. Het is dus helemaal niet verkeerd om over *licht*golven te spreken.
+
+![James Clerk Maxwell](/posts/why-is-glass-transparent/James_Clerk_Maxwell.png.webp){fig-align="center"}
+
+In de twintigste eeuw ontdekten natuurkundigen echter dat de kwantumelektrodynamica meer verschijnselen kon voorspellen en beschrijven dan Maxwells klassieke elektromagnetische theorie, waardoor de eerste de laatste min of meer verving. Anders gezegd: Maxwells theorie is nog steeds zeer nuttig in industriële toepassingen, maar met QED kun je wat Maxwells theorie kan *én veel meer*.
+
+Zo gaat het meestal in de natuurkunde. De [wet van de universele zwaartekracht](https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation) van [Sir Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton) werkt briljant. Je kunt hem zelfs toepassen op Marslandingen. Maar de zwaartekrachtstheorie van [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein), de zogenaamde [algemene relativiteitstheorie](https://en.wikipedia.org/wiki/General_relativity), kan wat Newtons theorie kan en veel meer, en nog preciezer ook. Zo heeft de algemene relativiteitstheorie Newtons wet van de universele zwaartekracht min of meer vervangen. En toch is die laatste verplicht op de middelbare school en op de universiteit. Hij is niet verkeerd. Zelfs erg nuttig! Maar hij heeft z'n beperkingen. Daarom leren we eerst over Newtons zwaartekracht en pas later moeten natuurkundestudenten Einsteins zwaartekracht leren. Zonder Einsteins algemene relativiteitstheorie zouden Google Maps en gps-systemen in auto's niet goed hebben gewerkt.
+
+Daarom leren natuurkundestudenten alles over Maxwells golftheorie en pas later over de kwantumelektrodynamica. En zonder kwantumelektrodynamica had je geen computerprocessors gehad, geen internet, geen mobiele telefoons, geen touchscreens.
+
+# Licht en energie
+
+De grote natuurkundige [Max Planck](https://en.wikipedia.org/wiki/Max_Planck) kwam op het idee dat elk foton een specifiek energieniveau heeft. Hij liet ook zien dat bij elk energieniveau een bepaalde lichtkleur hoort. Helderblauw licht draagt meer energie dan donkerrood licht. Soms heeft licht (fotonen) zóveel energie dat het (zij) voor onze menselijke ogen onzichtbaar is geworden. Hoogenergetisch ultraviolet[^10] licht (uv-licht) is voor ons onzichtbaar. Maar waren je ogen veel gevoeliger dan nu, dan zou je een zeer fel 'violet-der dan violetkleurig' licht zien. Omgekeerd kan licht ook heel weinig energie hebben. Zó weinig zelfs, dat we het niet meer kunnen zien. Daarom is infrarood[^11] licht voor ons onzichtbaar. Maar waren onze ogen iets gevoeliger, dan zouden we 'roder-dan-rood kleurig' licht zien.
+
+::: {style="width: 70%; margin: 0 auto;"}
+![Deze vrolijke verschijning was een natuurkundige en een genie. Zijn naam was Max Planck. Een foto uit 1933.](/posts/why-is-glass-transparent/Max_Planck_1933.jpg)
+:::
+
+Ook wifi en 4/5G zijn licht. De fotonen daarvan hebben heel weinig energie vergeleken met de fotonen in je badkamer. Waren onze ogen duizenden keren gevoeliger dan nu, dan had je gezien dat de antennes van de wifi-router en de mobiele telefoons in wezen lampen zijn die 'minder dan minder dan minder (duizenden keren 'minder dan') roodkleurig' licht uitstralen.
+
+Het elektromagnetische veld dat ons heelal doordringt kan dus op verschillende energieniveaus worden verstoord. Afhankelijk daarvan ziet licht er anders uit. Het heeft verschillende kleuren of is onzichtbaar, wat het meestal is. Onze ogen zijn niet de beste instrumenten om mee rond te kijken. Van alle mogelijke energieniveaus waar het elektromagnetische veld zich in kan bevinden, kunnen we er maar een paar onderscheiden. Dat energieportie noemen we zichtbaar licht.
+
+Een ander woord voor verstoringen van het elektromagnetische veld is *elektromagnetische straling*. Afhankelijk van het energieniveau van de straling gebruiken we er verschillende termen voor, zoals 'radioactieve straling' of 'gammastraling'. Maar al deze dingen, het badkamerlicht, de wifi, 4/5G voor de mobiele telefoon, de koplampen van de auto, de radiogolven van de buren, de bluetooth-speaker in de keuken, de röntgenfoto's bij de tandarts, de magnetron, zijn allemaal licht, zijn allemaal elektromagnetische straling, zijn allemaal verstoringen van één en hetzelfde elektromagnetische veld. *Het enige verschil is het energieniveau van die verstoring.*
+
+De juiste volgorde, van heel weinig tot dodelijke hoeveelheden energie, is als volgt: radio, wifi, magnetron[^12], 4/5G >> infrarood licht (afstandsbediening van de tv) >> zichtbaar licht (badkamerlicht, clublicht) >> uv-licht (pas op, smeer je in) >> röntgenstraling (alleen bediend door professionele medische werkers) >> gammastraling (dodelijk, behalve voor [Bruce Banner](https://opencurve.info/wp-content/uploads/2019/10/professor-hulk-1.jpg)) >> kosmische straling (dodelijk, behalve voor [Captain Marvel](https://opencurve.info/wp-content/uploads/2019/10/captain-marvel-image-brie-larson-1.jpg).
+
+::: {.callout-note appearance="minimal"}
+Aangezien de meeste elektronen in de muren van huizen nauwelijks reageren op elektromagnetische verstoringen (fotonen) op het energieniveau van wifi (heel weinig energie), zijn de muren voor wifi-fotonen bijna transparant. Daarom kun je wifi zomaar door de muren heen ontvangen. Waren je ogen gevoelig genoeg, dan had je het licht van de router door de muren heen kunnen zien. Dezelfde elektronen reageren echter wél op fotonen op het veel hogere energieniveau dat hoort bij zichtbaar licht. Daarom vliegen díe fotonen níet door de muur. En daarom vinden we muren nogal ondoorzichtige objecten. Desondanks reageren de elektronen weer níet op fotonen op de nog hogere, véél hogere energieniveaus van röntgenstraling. Dit is precies waarom muren perfect transparant zijn voor [Superman](https://en.wikipedia.org/wiki/Superman).
+
+Afhankelijk van de samenstelling van de moleculen en atomen reageren elektronen meer of minder op de aanwezigheid van fotonen op uiteenlopende energieniveaus. Reageren de elektronen van het materiaal niet op fotonen op het energieniveau dat hoort bij zichtbaar licht, dan is het materiaal voor ons transparant.
+:::
+
+Hieronder zie je een diagram van het volledige spectrum[^13] van elektromagnetische straling (klik om te vergroten). Zoals je ziet is maar een klein deel voor ons zichtbaar.
+
+![Een diagram (niet op schaal) van elektromagnetische straling, of fotonen, zo je wilt. De genoemde waarden zijn de frequenties van de fotonen, uitgedrukt in gigahertz (GHz). Hoe hoger de frequentie, hoe hoger de energie van het foton.](/posts/why-is-glass-transparent/EN-Spectrum.jpg)
+
+GHz verwijst naar de frequentie van het foton en is een maat voor het energieniveau van het foton. Hoe hoger de frequentie, hoe hoger het energieniveau. Bij ultraviolette straling wordt het gevaarlijk voor ons. Daar raken onze cellen beschadigd ('DNA-schade'). Zolang je niet te lang aan de zon wordt blootgesteld en röntgenfotografie slechts zeer kort plaatsvindt, komt het goed. Maar wees voorzichtig. Nogmaals: gammastraling en kosmische straling zijn dodelijk. Ik begrijp dat het helemaal geen prettig gevoel geeft, maar luister alsjeblieft naar je ouders als je een ruimtewandeling gaat maken. Trek dat ruimtepak aan.
+
+# Beïnvloedbare elektronen
+
+In de vorige eeuw ontdekten natuurkundigen zoals Albert Einstein dat elektronen beïnvloed kunnen worden door inkomende fotonen[^14]. Het hangt zeer sterk af van de manier waarop de elektronen gevangen zitten in de moleculen, wat afhangt van het type atomen, op welk energieniveau fotonen ze aan het reageren zetten.
+
+In het geval van glas voelen de elektronen elektromagnetische verstoringen wel een beetje. Daarom beginnen ze heel licht anders te wiebelen. Dat wiebelen veroorzaakt veranderingen in het deel van het elektromagnetische veld dat zich ín het glas bevindt. En die veranderingen beïnvloeden de fotonen (verstoringen in datzelfde elektromagnetische veld) zodanig dat ze heel licht van koers veranderen.
+
+![Er zwemt een beer in een bassin in een dierentuin. Het bassin is van opzij zichtbaar door een groot raam. Door refractie lijkt de kop van de beer boven het wateroppervlak zich op een andere plek te bevinden dan de rest van zijn ondergedompelde lijf. De beer lijkt onthoofd en toch leeft hij.](/posts/why-is-glass-transparent/808103800.jpg)
+
+Daarom kan het beeld achter glas er licht verwrongen uitzien. Hetzelfde gebeurt wanneer licht van lucht naar water gaat (want ook water bevat elektronen die reageren op inkomende fotonen). De elektronen doen niet zoveel, zodat de fotonen er gewoon doorheen kunnen, maar ze doen net genoeg om de fotonen licht van koers te laten veranderen. Of juist heel veel, zoals je ziet aan het water in de foto hierboven. In mijn artikel 'Waarom breken glas en vloeistoffen licht nu precies?' duiken we diep in dit fenomeen.
+
+# Waarom is glas transparant?
+
+::: {.callout-note appearance="minimal"}
+En zo is glas transparant omdat de elektronen in de moleculen van glas niet sterk kunnen reageren op inkomende elektromagnetische verstoringen (fotonen). Slechts een beetje. Dus buigen ze de oorspronkelijke baan van de fotonen heel licht af.
+:::
+
+Er bestaan materialen met elektronen die reageren op alle energieniveaus, behalve bijvoorbeeld die welke horen bij blauw licht. Dit betekent dat blauw licht er gewoon doorheen kan terwijl de rest wordt geabsorbeerd. Voor ons lijkt dit materiaal een blauw filter.
+
+Het is ook mogelijk materialen te maken met elektronen die op alle fotonen in het zichtbare deel van het spectrum reageren. Dat doen ze zo sterk dat fotonen volledig worden gereflecteerd. Dat noemen we een spiegel.
+
+![Close-up foto van een primaat die in een spiegel kijkt](/posts/why-is-glass-transparent/pexels-photo-1207875-1.jpeg)
+
+Merk op dat we het vooral hebben over fotonen die wij kunnen zien. Voor ons is de meeste glas transparant. Maar we kunnen ook glas produceren dat transparant lijkt omdat het zichtbaar licht doorlaat, terwijl het voor vogels tegelijk veel minder transparant is.
+
+Wij zijn niet in staat uv-licht te zien. Vogels wel. Wordt glas zodanig geproduceerd dat het zichtbaar licht doorlaat maar geen uv-licht, dan lijkt het voor vogels minder transparant, wat voorkomt dat ze ertegenaan vliegen.
+
+Het antwoord op de vraag 'En als alle materialen uit moleculen bestaan, hoe komt het dan dat de moleculen van glas transparant zijn en andere niet?' zou dus eigenlijk moeten luiden: 'Transparant voor wie? Voor vogels? Of voor mensen?'
+
+
+
+
+
+[^1]: Als ik me niet vergis, dertien op het moment dat ik dit schrijf.
+[^2]: Dinca, L. E. *et al.* (2015) "Pentacene on Ni(111): Room-Temperature Molecular Packing and Temperature-Activated Conversion to Graphene," *Nanoscale*, 7(7), pp. 3263–3269. doi: [10.1039/C4NR07057G](https://doi.org/10.1039/C4NR07057G).
+[^3]: Gross, L. *et al.* (2009) "The Chemical Structure of a Molecule Resolved by Atomic Force Microscopy,"" *Science*, 325(5944), pp. 1110–1114. doi: [10.1126/science.1176210](https://doi.org/10.1126/science.1176210).
+[^4]: 'Zuurstof' en 'oxide' stammen af van de oud-Griekse woorden voor 'scherp' (ὀξύς, oxús) en 'geboorte' (γένος, génos), en van het Latijnse woord voor 'zuur', acidus. Het woord 'di' ten slotte stamt af van het oud-Griekse δίς (dís), 'tweemaal'. Omdat het molecuul uit twee zuurstofatomen bestaat, is de officiële chemische naam van het molecuul dus siliciumdioxide.
+[^5]: het [waterstof](https://en.wikipedia.org/wiki/Hydrogen)-atoom
+[^6]: 'Elementair' stamt af van het Latijnse woord elementum, met een betekenis als 'eerste beginsel'. Er gaat niets dieper dan wat elementair is. Elementen vormen altijd de basis voor andere dingen.
+[^7]: In de wiskunde en natuurkunde noemen we dit een [ijkveld](https://en.wikipedia.org/wiki/Gauge_theory). Het is behoorlijk abstracte wiskunde. Maar hoe abstract ook, het heeft bewezen in de praktijk zeer toepasbaar te zijn. Zonder deze abstracte wiskunde hadden mobiele telefoons niet bestaan.
+[^8]: 'Quantum' is Latijn voor 'hoeveel'. Natuurkundigen gebruiken het woord als synoniem voor 'deeltje'. Meervoud is kwanta. 'Dynamica' stamt af van het oud-Griekse δυναμικός, dunamikós, 'krachtig' en verwijst naar de theorie die krachten en veranderingen van krachten beschrijft.
+[^9]: Dit stamt af van het oud-Griekse φῶς, phôs, wat ironisch genoeg 'licht' betekent.
+[^10]: 'Ultra' is Latijn voor 'voorbij'. Ultraviolet betekent dus 'voorbij violet'.
+[^11]: 'Infra' is Latijn voor 'onder'. Infrarood is dus 'onder' of 'minder dan' rood.
+[^12]: Wil je weten of magnetronstraling dodelijk is of niet, lees dan zeker mijn artikel 'Is magnetronstraling ongezond?'.
+[^13]: 'Spectrum' is Latijn voor 'verschijning'. Spreek je over het spectrum van iets, zoals elektromagnetisme, dan verwijs je dus naar al zijn verschijningsvormen.
+[^14]: Dit is waarvoor hij de Nobelprijs kreeg. Meer daarover lees je in mijn artikel 'De formule waarvoor Albert Einstein de Nobelprijs kreeg en die ons de hele tijd zonneslag zou moeten besparen'.

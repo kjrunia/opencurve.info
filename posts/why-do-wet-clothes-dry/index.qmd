@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /why-do-wet-clothes-dry/
   - /why-do-wet-clothes-dry/index.html
-  - /nl/waarom-droogt-natte-kleding/
-  - /nl/waarom-droogt-natte-kleding/index.html
 ---
 
 ::: {.column-screen}

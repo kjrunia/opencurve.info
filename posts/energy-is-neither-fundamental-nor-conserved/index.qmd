@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /energy-is-neither-fundamental-nor-conserved/
   - /energy-is-neither-fundamental-nor-conserved/index.html
-  - /nl/energie-is-niet-fundamenteel-en-niet-behouden/
-  - /nl/energie-is-niet-fundamenteel-en-niet-behouden/index.html
 ---
 
 ::: {.column-screen}

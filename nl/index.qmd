@@ -1,0 +1,40 @@
+---
+pagetitle: "OpenCurve (NL)"
+subtitle: ""
+page-layout: full
+anchor-sections: false
+toc: false
+listing:
+  - id: all-articles
+    contents: 
+      - "*/*.qmd"
+      - "!zwarte-gaten-als-een-verhaaltje-voor-het-slapengaan/**" # Sla dit feature article over in het grid
+    sort: "date desc"
+    type: grid
+    grid-columns: 2
+    categories: true
+    sort-ui: false
+    filter-ui: false
+    fields: [image, date, title, description, categories]
+format:
+  html:
+    grid:
+      body-width: 800px
+      sidebar-width: 200px
+      margin-width: 260px
+---
+
+::: {.lead style="max-width: 820px; margin-bottom: 1.5rem;"}
+Welkom bij **OpenCurve** — Een beetje wiskunde en natuurkunde *voor iedereen*.
+:::
+
+---
+
+{{< include /nl/zwarte-gaten-als-een-verhaaltje-voor-het-slapengaan/_lead.qmd >}}
+
+---
+
+## Alle artikelen
+
+::: {#all-articles}
+:::

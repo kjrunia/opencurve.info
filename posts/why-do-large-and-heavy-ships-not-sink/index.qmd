@@ -9,8 +9,6 @@ aliases:
   - /just-a-minute-why-do-large-and-heavy-ships-not-sink/index.html
   - /why-do-large-and-heavy-ships-not-sink/
   - /why-do-large-and-heavy-ships-not-sink/index.html
-  - /nl/maar-even-tussendoor-waarom-zinken-grote-zware-schepen-niet/
-  - /nl/maar-even-tussendoor-waarom-zinken-grote-zware-schepen-niet/index.html
 ---
 
 ::: {.column-screen}

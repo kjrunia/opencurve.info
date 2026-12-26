@@ -9,8 +9,6 @@ aliases:
   - /how-do-polarised-sunglasses-work/index.html
   - /just-a-minute-how-do-polarized-sunglasses-work/
   - /just-a-minute-how-do-polarized-sunglasses-work/index.html
-  - /nl/even-een-minuutje-hoe-werken-gepolariseerde-zonnebrillen/
-  - /nl/even-een-minuutje-hoe-werken-gepolariseerde-zonnebrillen/index.html
 ---
 
 ::: {.column-screen}

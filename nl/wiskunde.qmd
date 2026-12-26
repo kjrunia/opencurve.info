@@ -1,0 +1,17 @@
+---
+title: "Wiskunde"
+subtitle: "Artikelen en afleidingen in de wiskunde."
+page-layout: full
+anchor-sections: false
+listing:
+  contents: "*/*.qmd"
+  include:
+    categories: "{wiskunde,Wiskunde}"
+  sort: "date desc"
+  type: grid
+  grid-columns: 2
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [image, date, title, description, categories]
+---

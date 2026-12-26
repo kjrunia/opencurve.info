@@ -1,0 +1,83 @@
+---
+title: "Wanneer en waarom vermenigvuldig je kansen met elkaar?"
+description: "Een intuïtieve uitleg van onafhankelijke kansen en waarom gecombineerde uitkomsten overeenkomen met het nemen van een breuk van een breuk"
+date: "2019-01-20"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/when-and-why-do-you-multiply-probabilities/figure3.jpg" class="nolightbox" alt="Conceptueel rasterdiagram dat kansbreuken illustreert: zestien cirkels die overgaan van lege contouren naar blauwe en groene accenten." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Op school heb je misschien geleerd dat je kansen soms met elkaar moet vermenigvuldigen. We bespreken kort wanneer en waarom je dat doet.
+:::
+
+Allereerst een paar opmerkingen over de notatie van kansen. Bij het gooien van een dobbelsteen staat de gebeurtenis "een zes gooien" voor 1 van 6 elkaar uitsluitende mogelijkheden. We schrijven dat als een breuk, $1/6$, ofwel:
+
+$$\dfrac{1}{6}.$$
+
+We zeggen: de kans is 1 op 6 om een 6 te gooien. De kans is $\dfrac{1}{6}$, oftewel één-zesde.
+
+Dit betekent ook dat de kans om *een* getal te gooien, dat wil zeggen *elke* geldige uitkomst van 1, 2, 3, 4, 5 of 6, gelijk is aan:
+
+$$\dfrac{6}{6} = 1.$$
+
+Wanneer een uitkomst zeker zal plaatsvinden (100% zekerheid), is zijn kans gelijk aan 1. Is een uitkomst minder zeker, dan vertegenwoordigt zijn kans een breukdeel van 1.
+
+Tot slot een wezenlijke opmerking over het vermenigvuldigen van breuken: het berekenen van een $n$-de deel van een hoeveelheid, bijvoorbeeld 16, kan zowel door 2 te delen als door met $\dfrac{1}{2}$ te vermenigvuldigen:
+
+$$\dfrac{16}{2} = 16 \times \dfrac{1}{2} = 8.$$
+
+# Twee munten
+
+Stel dat je munt #1 in de lucht gooit. Hij landt op kop of op munt (@fig-single-coin). De kans op kop is $\dfrac{1}{2}$, en de kans op munt is eveneens $\dfrac{1}{2}$.
+
+![Kansboom voor één worp met één munt, met gelijke kansen (1/2) op kop en munt.](/posts/when-and-why-do-you-multiply-probabilities/figure1.png){#fig-single-coin fig-alt="Handgetekende schets van een geworpen munt die vertakt in twee gelijke neerwaartse pijlen gelabeld Kop en Munt, elk met een kans van één helft."}
+
+Stel je nu voor dat je munt #1 en munt #2 samen gooit, zoals geïllustreerd in @fig-two-coins.
+
+![Sequentiële kansboom voor het achter elkaar gooien van twee munten.](/posts/when-and-why-do-you-multiply-probabilities/figure2.png){#fig-two-coins fig-alt="Boomdiagram met de uitkomstvertakkingen van twee opeenvolgende muntworpen, splitsend in kop en munt voor munt 1 en verder vertakkend in kop en munt voor munt 2 met kansen van één helft."}
+
+Vraag jezelf af: van alle keren dat munt #1 op kop landt, hoe vaak landt munt #2 dan óók op kop? Munt #1 landt de helft van de keren op kop, en munt #2 landt op de helft van díe specifieke gelegenheden op kop.
+
+Wat is de helft van een helft? Wiskundig gezien:
+
+$$\underbrace{\dfrac{1/2}{2}}_{\text{helft van een helft}} = \dfrac{1}{2} \times \dfrac{1}{2} = \dfrac{1}{4}.$$
+
+# Een deel van een deel
+
+Beschouw @fig-grid. Stel dat we twee munten gooien over 16 onafhankelijke pogingen.
+
+![Visueel bewijs van gecombineerde kansen: 16 pogingen totaal, de helft kop op munt 1 (blauw), en de helft daarvan kop op munt 2 (groen).](/posts/when-and-why-do-you-multiply-probabilities/figure3.jpg){#fig-grid fig-alt="Visueel raster in drie stadia met zestien cirkels: zestien lege cirkels, acht cirkels gevuld met blauwe streken, en vier van die blauwe cirkels overgeschilderd in groen."}
+
+Munt #1 landt ruwweg de helft van de keren op kop, weergegeven door de 8 blauwe cirkels in het middelste paneel. Van die 8 gelegenheden: hoe vaak landt munt #2 dan ook op kop? Opnieuw: de helft van de keren. We verven deze gezamenlijke successen groen in het rechterpaneel (4 cirkels).
+
+Welke breuk van de oorspronkelijke 16 pogingen is groen? De helft (4) van de helft (8) van het totaal (16), dus 4 van de 16, oftewel $\dfrac{1}{4}$:
+
+$$\dfrac{1/2}{2} = \dfrac{1}{2} \times \dfrac{1}{2} = \dfrac{1}{4}.$$
+
+# Een munt en een dobbelsteen
+
+Stel dat je een munt gooit en tegelijk een zeszijdige dobbelsteen rolt. De munt op kop heeft een kans van $\dfrac{1}{2}$. De dobbelsteen op een zes heeft een kans van $\dfrac{1}{6}$.
+
+Over alle pogingen waarin de munt op kop valt (de helft van het totaal), in welke breuk laat de dobbelsteen dan óók een 6 zien? Het is één-zesde van die éne helft:
+
+$$\dfrac{1/2}{6} = \dfrac{1}{2} \times \dfrac{1}{6} = \dfrac{1}{12}.$$
+
+# Gecombineerde onafhankelijke gebeurtenissen
+
+Hebben de onafhankelijke gebeurtenissen $A$, $B$ en $C$ afzonderlijke kansen van respectievelijk $\dfrac{2}{3}$, $\dfrac{1}{6}$ en $\dfrac{4}{5}$, dan is de kans dat alle drie samen plaatsvinden simpelweg hun product:
+
+$$\underbrace{\dfrac{2}{3}}_{A} \times \underbrace{\dfrac{1}{6}}_{B} \times \underbrace{\dfrac{4}{5}}_{C} = \dfrac{8}{90} = \dfrac{4}{45} \approx 0{,}0889 \quad (\sim 8{,}9\%).$$
+
+Om de kans te vinden dat meerdere onafhankelijke voorwaarden samen plaatsvinden, bereken je een breuk van een breuk. En een breuk van een breuk nemen, is precies wat het vermenigvuldigen van breuken doet.
+
+---
+
+### Beeldcredits en referenties
+
+* *Alle diagrammen, kansbomen en visuele bewijzen door KJ Runia.*

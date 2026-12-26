@@ -5,11 +5,8 @@ page-layout: full
 anchor-sections: false
 toc: false
 aliases:
-  - /nl/
-  - /nl/index.html
   - /en/
   - /en/index.html
-  - /nl/posts/
   - /en/posts/
 listing:
   - id: all-articles

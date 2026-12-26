@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /the-copenhagen-interpretation/
   - /the-copenhagen-interpretation/index.html
-  - /nl/de-kopenhaagse-interpretatie/
-  - /nl/de-kopenhaagse-interpretatie/index.html
 ---
 
 ::: {.column-screen}

@@ -1,0 +1,51 @@
+---
+title: "Regenbogen: de band van Alexander"
+description: "Waarom de lucht tussen de primaire en secundaire regenboog merkbaar donkerder is"
+date: "2019-08-13"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/rainbows-alexanders-band/canim-lake-50095.webp" class="nolightbox" alt="Een dubbele regenboog boven een landschap, met de duidelijk donkere lucht tussen de primaire en secundaire bogen, bekend als de band van Alexander." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Heb je het nog niet gezien, de volgende keer dat je een regenboog ziet, ga je ernaar zoeken: een intens verschil tussen de binnen- en de buitenkant van de primaire regenboog. En de volgende keer dat je een regenboog ziet, weet je ook *waarom* dit zo is. Niet altijd even zichtbaar, maar zeker aanwezig als er genoeg waterdruppels voorhanden zijn en de lichtintensiteit voldoende is: er is dan een secundaire regenboog. De donkere ruimte tussen de primaire en secundaire boog heet **de (donkere) band van Alexander**.[^1]
+:::
+
+![Figuur 1: Twee regenbogen. De lucht onder de primaire boog is lichter dan de lucht tussen de primaire en de secundaire regenboog.](/posts/rainbows-alexanders-band/398px-Alexanders_band_gnangarra.jpg)
+
+Voor het geval je het niet wist: aan een regenboog zijn drie voorwaarden verbonden. De zon moet achter je schijnen. Er moeten regendruppels vóór je zijn, of dat nu duizenden meters hoog en ver weg is of zelfs maar een paar meter (bijvoorbeeld een sproeier op een gazon). En er mag niets, geen wolken of wat dan ook, in de weg staan tussen de zon, de regendruppels en je ogen.
+
+# Breking en dispersie
+
+Zoals je misschien weet worden lichtbundels gebroken door elk transparant materiaal dat ze tegenkomen. Twee keer zelfs, aan de twee oppervlakken waar ze doorheen gaan. Dit komt doordat licht, als een elektromagnetische storing, de elektrische eigenschappen van het materiaal verandert, wat op zijn beurt het elektromagnetische veld binnen het materiaal verandert, wat op zijn beurt de richting van het licht verandert. In een [eerder artikel](/nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/) zijn we dieper op de kwantumfysica van de zaak ingegaan.
+
+![Figuur 2: Een computeranimatie van een lichtbundel die een prisma binnengaat. Aan de twee oppervlakken van het prisma, waar het licht binnenkomt en uitgaat, wordt het rode deel van het licht minder sterk gebogen dan het violette deel, waardoor de lichtbundel effectief uiteenvalt in een spectrum van rood naar violet.](/posts/rainbows-alexanders-band/Light_dispersion_conceptual_waves.gif)
+
+Het toeval wil dat rood licht onder een kleinere hoek gebroken wordt dan violet licht, oftewel: rood licht wordt minder sterk "gebogen". Verder is de hoek tussen de invallende lichtstraal en rood licht dat de waterdruppel verlaat altijd *maximaal* ongeveer 42°, terwijl dat bij violet licht *maximaal* ongeveer 40° is. Met andere woorden: je zult geen violet licht de regendruppel zien verlaten onder 42°, in dat gebied is het allemaal rood. Alles daartussenin is geel, groen en blauw, de rest van de regenboogkleuren. Dit is afgebeeld in figuur 3. Dit is de reden waarom het "witte" licht van de zon, dat eerder een mengsel van alle regenboogkleuren is en helemaal niet wit, uiteenvalt in een specifieke volgorde van verschillende kleuren.
+
+![Figuur 3: Maximale afbuigingshoeken voor rode (42°) en violette (40°) lichtstralen die een regendruppel verlaten na één interne reflectie.](/posts/rainbows-alexanders-band/42-degrees.jpg)
+
+Stel nu dat er miljoenen kleine regendruppels in de lucht vóór je hangen. Afhankelijk van de hoogte van een regendruppel ten opzichte van jou, kun je zijn uitgaande licht (dat binnenin gebroken en gereflecteerd is) alleen onder een specifieke hoek zien. Sommige hangen op precies de juiste hoogte om alleen hun rode lichtbrekingen te laten zien, andere op een hoogte die je uitzicht biedt op hun violette lichtbrekingen.
+
+In figuur 4 zie je het verband tussen de (volgorde van de) kleuren die je kunt zien, de verschillende hoeken waaronder verschillende kleuren een regendruppel verlaten, en de hoogte van de regendruppel. Hangt de regendruppel laag genoeg, dan worden alle kleuren weer gemengd. Rood, geel, groen, violet: ze kunnen allemaal de regendruppel verlaten onder een hoek kleiner dan 40°. Daarom ontstaat er "binnen" de primaire regenboog weer "wit" licht.
+
+![Figuur 4: De kegel van lichtstralen die de regenboog vormt en het lichtere witte gebied onder de primaire boog, waar alle zichtbare golflengtes overlappen.](/posts/rainbows-alexanders-band/white-cone.jpg)
+
+Regendruppels reflecteren licht niet maar één keer, zoals in figuur 3. Soms wordt licht binnenin tweemaal gereflecteerd, zoals bij de eerste twee druppels in figuur 5. Zo ontstaat de omgekeerde volgorde van de kleuren van de secundaire regenboog. Soms verlaat licht de druppel maar bereikt het je oog nooit, omdat de druppels te hoog hangen. Een deel van het licht is in zekere zin "verloren". Daarom is de band tussen de primaire en secundaire regenboog extra donker vergeleken met de rest van de lucht.
+
+![Figuur 5: Interne straalgangen voor de primaire regenboog (één interne reflectie) en de secundaire regenboog (twee interne reflecties), met de onverlichte band van Alexander ertussen.](/posts/rainbows-alexanders-band/Rainbow_principle.jpg)
+
+<div style="clear: both;"></div>
+
+---
+
+*Figuur 1, foto van de band van Alexander door [Gnangarra](https://commons.wikimedia.org/wiki/File:Alexanders_band_gnangarra.jpg) onder [CC BY-SA 3.0 AU](https://creativecommons.org/licenses/by/3.0/au/).*
+
+*Figuur 5, illustratie van de primaire en secundaire regenboog door [CMG Lee](https://commons.wikimedia.org/wiki/User:Cmglee) onder [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en), aangepast door [@kjrunia](https://twitter.com/kjrunia).*
+
+[^1]: De Griekse filosoof Alexander van Aphrodisias noemde dit verschijnsel als eerste in een van zijn commentaren op Aristoteles' werk over meteorologie.

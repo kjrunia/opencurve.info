@@ -1,0 +1,109 @@
+---
+title: "Spiegeltje, spiegeltje, hoe zit dat met je spiegelschrift?"
+description: "Waarom spiegels links en rechts niet omkeren, en hoe meetkundige reflectie fundamenteel verschilt van een rotatietransformatie"
+date: "2019-03-03"
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/mirror-mirror-whats-up-with-the-mirror-writing/monkeymirror.webp" class="nolightbox" alt="Close-up van een kleine makaak die nieuwsgierig naar zijn eigen spiegelbeeld kijkt in een ronde motorruitenspiegel die hij in zijn hand houdt." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Heb je je ooit afgevraagd waarom zinnen, woorden en letters in de spiegel altijd uitsluitend links en rechts omgekeerd lijken, terwijl spiegelschrift vrijwel nooit ondersteboven wordt geprojecteerd? Er gebeuren dingen die misschien niet vanzelfsprekend zijn. Om te beginnen: spiegels keren links en rechts níet om.
+:::
+
+We zijn intelligente types met (soms te veel) zelfbewustzijn. We kijken in de spiegel en we weten dat het ons spiegelbeeld is, en niet iemand anders die ons aanstaart. Maar was je ooit in de veronderstelling dat bijvoorbeeld de linker- en rechterkant van je gezicht omgekeerd zijn, dan wil je misschien de diepte van dit inzicht heroverwegen. Je haalt je spiegelbeeld waarschijnlijk nog steeds in voor een echt ander persoon die tegenover je staat. Hoewel de situaties er hetzelfde uitzien, zijn ze niet gelijk, niet alleen in metafysische zin, maar, relevanter, in de *wiskundige* zin. Dit hangt samen met de reden waarom letters, woorden en zinnen door de spiegel links-rechts-omgekeerd lijken en vrijwel nooit ondersteboven geprojecteerd worden, maar daar komen we nog op.
+
+# Spiegelman
+
+Laten we het foto'tje hieronder even beschouwen. De Dasman die voor de spiegel staat en zijn das probeert te strikken voor een black tie-diner, kijkt naar *zichzelf* in de spiegel. Wie had dat gedacht? Ik weet het, maar blijf bij me, want zowel eigenaardig als cruciaal is het belangrijk om te erkennen dat hij het inderdaad zelf is, *en niet iemand anders*.
+
+![Barack Obama die zijn vlinderdas strikt voor een spiegel. (Foto door Pete Souza).](/posts/mirror-mirror-whats-up-with-the-mirror-writing/Barack_Obama_ties_his_tie.jpg){#fig-obama fig-alt="President Barack Obama van achteren gezien terwijl hij in een ovale vergulde wandspiegel kijkt en zijn witte vlinderdas verstelt, met zijn heldere frontale spiegelbeeld dat recht terugkijkt."}
+
+Laten we een gedachte-experiment doen. Stel dat Dasman een grote L op de palm van zijn linkerhand tekent en een grote R op die van zijn rechterhand:
+
+1. Dasman heeft een L op de palm van zijn linkerhand en een R op de palm van zijn rechterhand;
+2. Spiegelman is niet iemand anders: Spiegelman ís Dasman;
+3. Dasman drukt zijn *linker*hand met een L tegen de spiegel;
+4. Als een spiegel Dasmans links en rechts zou omkeren, zou Spiegelman de hand met een R moeten gebruiken, want dat is Dasmans *rechter*hand;
+5. Spiegelman doet dat niet: hij gebruikt de hand met een L;
+6. Dus: Dasmans *linker*hand met een L ís Spiegelmans *linker*hand met een L;
+7. Daarom: een spiegel keert links en rechts *niet* om.
+
+Punt 6 is misschien aanvankelijk het moeilijkst te vatten. Duidelijk: de L'en van beide Mannen zitten tegen de spiegel. Toch blijven we denken dat een spiegel links en rechts omkeert. Het cognitieve obstakel is misschien dat we, hoewel we accepteren dat ons spiegelbeeld wijzelf is, er hardop, nou ja, ingebouwd mee blijven omgaan alsof het *iemand anders* is die tegenover ons staat. Dagelijks hebben we vermoedelijk meer interactie met mensen die tegenover ons staan dan met onszelf in spiegelbeeld.
+
+We zijn eraan gewend geraakt om links en rechts mentaal om te keren, wat in onze interacties met alledaagse medemensen duidelijk nuttig is gebleken. We worden al op jonge leeftijd geleerd dat "jouw links haar rechts is" of "haar links jouw rechts is". Zo weet ook een hoogleraar mathematische fysica, wanneer ze zich *omdraait* om het publiek in de collegezaal weer aan te kijken, maar al te goed dat de reeksen vergelijkingen op het schoolbord links van haar in feite rechts van haar studenten zijn.
+
+Ironisch genoeg worden links en rechts omgekeerd *in de echte wereld* en niet in spiegels. Onze linkerhand is gewoon de linkerhand van ons spiegelbeeld, en niet "hun rechter", zo werkt het Spiegeluniversum nu eenmaal.
+
+# Transformatie
+
+Wacht, schreef ik daarnet "omdraaien" voor een bijzondere reden cursief? Inderdaad. Rotaties, reflecties en symmetrieën blijken lastig. Daarom volgt hier een belangrijk onderscheid:
+
+::: {.callout-note appearance="minimal"}
+Wiskundig gezien is iemand die tegenover je staat, of het nu je biologische kloon is, 180 graden *geroteerd* ten opzichte van jouw positie en richting, terwijl je gespiegelde zelf dat níet is. Je spiegelbeeld is in plaats daarvan een *reflectie*. Rotatie en reflectie zijn verschillende meetkundige transformaties. Zeggen dat een spiegel links en rechts omkeert, is simpelweg rotatie met reflectie verwarren.
+:::
+
+![Rotatie en reflectie zijn niet dezelfde meetkundige transformaties.](/posts/mirror-mirror-whats-up-with-the-mirror-writing/rotationreflection.jpg){#fig-rotation-reflection fig-alt="Diagram dat meetkundige transformaties vergelijkt met groene en blauwe driehoeken: de bovenste rij toont een vlakke reflectie over een horizontale as, terwijl gestippelde cirkelpijlen een rotatie van 180 graden demonstreren."}
+
+Na een rotatie van 180° moeten we het antoniem van "links" of "rechts" gebruiken, wat bij een reflectie niet nodig is. Het is echter hoogst aannemelijk dat men niet vaak gereflecteerde mensen tegenkomt. We hebben doorgaans met geroteerde tweebenigen te maken. Bij het kijken naar je spiegelbeeld moet je dus simpelweg ont-denken dat je gespiegelde zelf iemand anders is: je moet accepteren dat het gespiegelde zelf jíj bent.
+
+Grappig genoeg is het een stuk makkelijker om te accepteren dat een spiegel ook boven en onder niet omkeert. Stel je voor dat Dasman zijn hoofd tegen de spiegel stoot. Spiegelman stuit dan niet zijn voeten tegen het glas. Daarom keert een spiegel noch boven en onder, noch links en rechts om.
+
+# Waarom gespiegelde letters er raar uitzien
+
+Dus, hoe zit dat met spiegelschrift? Er gebeurt duidelijk *iets* met letters, woorden en manuscripten, zoals Leonardo da Vinci maar al te goed wist. Er gebeurt inderdaad iets, maar niet wat je misschien denkt. De spiegel heeft er in feite heel weinig mee te maken. Ik geef de ondoorzichtigheid van het materiaal waarop we doorgaans schrijven de schuld van ons gebrek aan direct inzicht.
+
+Kijk naar @fig-gamma. We vervangen een symmetrisch mens door een asymmetrisch object dat lijkt op de Griekse hoofdletter gamma ($\Gamma$), wat reflectie makkelijker visualiseerbaar maakt.
+
+![Een asymmetrisch object dat voor een spiegel staat. Punten A en B worden in het spiegelbeeld niet omgekeerd.](/posts/mirror-mirror-whats-up-with-the-mirror-writing/Figure1.png){#fig-gamma fig-alt="Perspectieftekening van een driedimensionaal gamma-vormig frame dat voor een spiegel staat, waarbij punt A linksboven en punt B rechtsboven aan exact dezelfde respective kanten in de reflectie blijven."}
+
+Zoals je ziet, zijn punten A en B in ons oorspronkelijke object in het gespiegelde object niet van plaats gewisseld. Stel je voor dat je zelf achter het oorspronkelijke object staat en naar de spiegel kijkt: punt A is dan links van je en punt B rechts van je. Exact hetzelfde geldt voor de spiegelreflectie: punt A blijft links en punt B blijft rechts.
+
+Stel je nu de vorm van het object afgedrukt voor op een groot vel papier, zoals getekend in @fig-sheet.
+
+![De letter gedrukt op een ondoorzichtig vel papier dat naar de kijker wijst.](/posts/mirror-mirror-whats-up-with-the-mirror-writing/Figure2.png){#fig-sheet fig-alt="Isometrische tekening van de gamma-vormige letter bevestigd aan de voorkant van een groot ondoorzichtig wit rechthoekig vel, evenwijdig aan het spiegelvlak geplaatst."}
+
+Op dit moment hebben we een letter op een vel papier geschreven, maar we kunnen hem niet in de spiegel zien, want de achterkant van het ondoorzichtige vel blokkeert het zicht. Wat doen we van nature? We draaien het papier om naar de spiegel toe.
+
+Zoals getoond in @fig-sheet-rotated, *roteren* we het papier. Kijk nu wat er met punten A en B gebeurd is: ze zijn van positie gewisseld! Waarom? Omdat *jij het papier 180 graden roteerde* om zijn verticale as!
+
+![Het vel wordt 180 graden om zijn verticale as geroteerd naar de spiegel. Punten A en B zijn als gevolg van de rotatie van plaats gewisseld.](/posts/mirror-mirror-whats-up-with-the-mirror-writing/Figure3.png){#fig-sheet-rotated fig-alt="Lijntekening met een gebogen pijl die een rotatie van 180 graden van het vel om zijn verticale as aanduidt, met de letter nu op de achterkant en punten A en B zijdelings verwisseld."}
+
+En wat doet de spiegel? Kijk naar @fig-mirror-rotated: de spiegel reflecteert simpelweg wat hem wordt voorgehouden, namelijk een al geroteerde letter.
+
+![De spiegel reflecteert getrouw wat hem wordt voorgehouden: een mechanisch geroteerde letter.](/posts/mirror-mirror-whats-up-with-the-mirror-writing/Figure4.png){#fig-mirror-rotated fig-alt="Lijntekening van het geroteerde vel naar de spiegel gericht, waarbij de spiegelreflectie getrouw de al geroteerde vorm toont met punt B links en punt A rechts."}
+
+# Conclusie
+
+::: {.callout-note appearance="minimal"}
+Letters zien er raar uit in spiegels omdat *jij* ze naar de spiegel toe roteerde. Het is deze rotatie om de verticale as die hun links-rechts-schikking omkeert, niet de spiegel.
+:::
+
+Omdat mensen papier vrijwel altijd om de verticale as roteren, ontstaat de illusie dat spiegels selectief links en rechts omkeren. Had je het vel verticaal om zijn horizontale as omgeklapt (over zijn bovenrand), dan zou de spiegelreflectie er juist ondersteboven uitzien!
+
+![Klik om te vergroten. Strip over de natuurkunde van het spiegeluniversum: spiegels reflecteren voor-naar-achter, ze roteren niet.](/posts/mirror-mirror-whats-up-with-the-mirror-writing/20190302EN-KJ-Alternate-Universe-111-squared---Mirrors.jpg){#fig-comic fig-alt="Strip van één paneel met een kind dat op zijn hoofd voor de spiegel staat en uitroept hoe raar hij eruitziet, terwijl een ouder in een fauteuil naar een telefoon kijkt, met uitleggende tekst onderaan, volledig in spiegelschrift."}
+
+Twee afsluitende gedachten om over te (be)pieken:
+
+1. De manier waarop je jezelf in de spiegel ziet (reflectie) verschilt fundamenteel van de manier waarop anderen je zien (rotatie).
+2. Om tekst eruit te laten zien als spiegelschrift heb je niet eens een spiegel nodig: schrijf op een transparant vel, roteer het 180 graden om de verticale as en houd het omhoog.
+
+Er is geen lepel, en er is geen magische spiegel die links en rechts omkeert: het was al die tijd je eigen rotatie.
+
+![De lepelbuigscène uit The Matrix: er is geen lepel.](/posts/mirror-mirror-whats-up-with-the-mirror-writing/matrixspoonbending.jpeg){#fig-matrix fig-alt="Filmstill uit The Matrix met Neo (Keanu Reeves) die geconcentreerd staart naar een vervormde, gebogen reflectie van zichzelf in het oppervlak van een metalen lepel."}
+
+*Volledigheidshalve: hoewel spiegels links en rechts niet omkeren, en ook boven en onder niet, keren ze wél voor en achter om, de loodrechte as orthogonaal aan het spiegeloppervlak in de 3D-ruimte. Omdat vlakke papierletters geen diepte-uitbreiding hebben langs deze normaalas, is die fysische inversie niet de oorzaak dat tekst achterstevoren leest.*
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: makaak die zijn spiegelbeeld onderzoekt in een motorruitenspiegel via Pixabay (CC0 Public Domain).*
+* *Foto van Barack Obama door Pete Souza (White House, publiek domein).*
+* *Meetkundige coördinaatillustraties en redactionele strip door KJ Runia.*
+* *Filmstill uit The Matrix (1999), Warner Bros.*

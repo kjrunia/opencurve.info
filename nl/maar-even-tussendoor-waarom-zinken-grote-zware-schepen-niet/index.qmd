@@ -1,0 +1,36 @@
+---
+title: "Maar even tussendoor: waarom zinken grote, zware schepen niet?"
+description: "Hoe de wet van Archimedes en hydrostatische druk verklaren dat enorme vaartuigen drijven, en waarom zwaartekracht zowel de oorzaak van zinken als van drijven is"
+date: "2019-03-05"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/why-do-large-and-heavy-ships-not-sink/yacht.webp" class="nolightbox" alt="Aanzicht vanaf het teakhouten dek van een zeiljacht onder vol wit zeil op diepblauw open water, met rollende groene heuvels in de verte." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Tot ze het door een vergissing toch doen, zinken schepen niet, ook de grote en zware niet. Studiegidsen leggen dit af en toe uit in termen van verschillende dichtheden. Hoewel dichtheid een handige parameter is, is het niet de fundamentele fysische oorzaak. Terwijl schepen door de zwaartekracht naar de bodem van de oceaan zinken, drijven ze óók dankzij de zwaartekracht.
+:::
+
+Wanneer een vaartuig te water wordt gelaten, zakt het iets onder het oppervlak tot het hydrostatisch evenwicht is bereikt. Omdat water en de ondergedompelde romp niet tegelijk hetzelfde volume kunnen innemen, verplaatst het ondergedompelde deel van de romp een identiek volume water. Deze verplaatsing zorgt voor een lichte stijging van het omringende waterniveau, hoewel de verandering in grote watermassa's onmerkbaar is.
+
+Ondanks dat het onmerkbaar is, oefent de zwaartekracht een neerwaartse kracht uit op elke kubieke centimeter van de verhoogde waterkolom. Via hydrostatische druk duwt dit verplaatste water terug tegen de ondergedompelde romp. Het gewicht van het verplaatste water is gelijk aan de netto opwaartse kracht die op het vaartuig wordt uitgeoefend. Deze krachtbalans staat bekend als de **wet van Archimedes**.
+
+![Hydrostatisch evenwicht van een drijvende massa die een volume water verplaatst.](/posts/why-do-large-and-heavy-ships-not-sink/Figure1and2.png){#fig-buoyancy fig-alt="Illustratie in twee stadia van een drijvend blok: het linkerpaneel toont het droge blok boven water, het rechterpaneel het gedeeltelijk ondergedompelde blok dat water verplaatst, met opwaartse blauwe drukpijlen die de neerwaartse zwaartekrachtpijl in evenwicht houden."}
+
+Terwijl het vaartuig door de zwaartekracht op het water drukt, duwt het omringende water via druk terug, óók gedreven door de zwaartekracht (@fig-buoyancy). Zolang de opwaartse kracht die het verplaatste water levert, gelijk is aan het totale gewicht van het schip, drijft het schip. Laterale waterdrukken werken even sterk op de ondergedompelde zijkanten in tegenovergestelde richtingen en heffen elkaar volledig op.
+
+De scheepsbouw benut dit evenwicht: rompen worden zo gevormd dat hun ondergedompelde volume een hoeveelheid water verplaatst waarvan de totale massa gelijk is aan die van het hele vaartuig. De verhouding van totale massa tot totale omsloten volume bepaalt de effectieve dichtheid van het schip. Hoewel dichtheid alledaagse waarnemingen verklaart, zoals olie die op aarde op water drijft, creëert dichtheid alleen geen drijfvermogen zonder een zwaartekrachtsveld.
+
+Aan boord van het internationale ruimtestation ISS, waar effectieve zwaartekracht ontbreekt, scheiden olie met lagere dichtheid en water met hogere dichtheid zich niet in lagen: zonder een hydrostatisch drukverval houdt het drijfvermogen op te bestaan.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: teakhouten dek van een cruisende jacht via Pixabay (CC0 Public Domain).*
+* *Schema's van drijfvermogen en verplaatsing door KJ Runia.*

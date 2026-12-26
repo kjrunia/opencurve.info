@@ -1,0 +1,166 @@
+---
+title: "Waarom droogt natte kleding?"
+description: "Hoe Ludwig Boltzmann, statistische microtoestanden en de tweede hoofdwet van de thermodynamica verklaren dat water onvermijdelijk verdampt in de lucht"
+date: "2019-06-20"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/why-do-wet-clothes-dry/laundry-183986.webp" class="nolightbox" alt="Was die te drogen hangt aan een rustieke houten spijkerhek, met weelderig groene berghellingen en ruige rotspieken op de achtergrond." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Op het noordelijk halfrond is de zomer aangebroken. De tijd is gekomen om het algemene publiek met waterpistolen achterna te zitten, door de waterstralen van de tuinsproeiers van de buren te springen, en ofwel een zachte, doorweekte zeekomkommer zorgvuldig op de buik van een mens tijdens zijn stranddutje te leggen,[^1] ofwel die mens simpelweg in het eigenlijk-nog-steeds-te-koude zeewater te dumpen, vooral als je van hem houdt. Aan het eind van de dag, na al die natte avonturen, is er niets dat beter is dan je kleren te drogen hangen in een verzachtend briesje frisse berglucht.
+:::
+
+Een paar jaar geleden vroeg een vriend wat natte kleding nu precies doet drogen. Hoe werkt dat, precies? Ik vond het een geweldige vraag, want wat op een simpel probleem lijkt, legt in werkelijkheid een van de fundamentele aspecten van de werking van ons universum bloot en vormt tegelijk een van de voornaamste oorzaken van hoofdpijn onder studenten: de tweede hoofdwet van de thermodynamica.
+
+TL;DR? Houd je niet van wiskunde (vwo-niveau) en lees je liever de "dashboard"-versie? Sla dan door naar de samenvatting onderaan. Iedereen anders: lees vooral door!
+
+# Een doos met gas
+
+Laten we ons eerst een simpeler beeld schetsen dan de werkelijke situatie waarin we dragen wat de laatste zomerse strandmode ook moge zijn. Voorlopig negeren we de zon, negeren we de wind, en negeren we de luchtvochtigheid.
+
+Stel je voor dat je kleurrijke zwemshort eigenlijk een simpele doos is met honderd gasmoleculen. De deeltjes stuiteren [chaotisch](https://en.wikipedia.org/wiki/Brownian_motion) heen en weer tegen elkaar en tegen de wanden van de doos zelf.
+
+Laat er nu een gat in de wand zitten. Stel je voor dat, door puur toeval, één molecuul door het gat uit de doos ontsnapt en aankomt in een container van precies dezelfde grootte. Dit betekent uiteraard dat er nu nog maar 99 gasmoleculen in de oorspronkelijke doos over zijn.
+
+::: {style="width: 70%; margin: 1.5rem auto;"}
+![Twee paren verbonden dozen met gasmoleculen die erin stuiteren. In (a) is één molecuul naar de rechter doos ontsnapt, 99 blijven over. In (b) zijn er twee ontsnapt, 98 blijven over.](/posts/why-do-wet-clothes-dry/box.jpg){#fig-box fig-alt="Handgetekend diagram van twee aangrenzende rechthoekige kamers verbonden door een opening: paneel (a) toont 99 stipjes links en 1 stipje rechts; paneel (b) toont 98 stipjes links en 2 stipjes rechts."}
+:::
+
+Kijk naar @fig-box(a). Aangenomen dat alle gasmoleculen er exact hetzelfde uitzien, op hoeveel manieren kunnen we ze rangschikken om hetzelfde resultaat te krijgen? Nu, in plaats van dit ene molecuul dat ontsnapt is, had *elk ander* van die honderd moleculen net zo goed kunnen ontsnappen. En zo, aangezien elk van de honderd gasdeeltjes in staat was de doos te verlaten, hadden precies honderd mogelijkheden tot dezelfde uitkomst kunnen leiden (d.w.z. 1 ontsnapt, 99 blijven over). Met andere woorden: precies honderd verschillende configuraties, of microtoestanden, leiden tot de macrotoestand van de doos die één molecuul verloren heeft terwijl er 99 binnen achterblijven. Laten we dit aantal $W$ noemen. En laten we het aantal voor de microtoestand waarin één molecuul ontsnapt is (en 99 binnenblijven) $W(1)$ noemen. Dus: $W(1) = 100$.
+
+Stel je nu voor dat niet één, maar twee deeltjes eruit vlogen, zoals afgebeeld in @fig-box(b). Dit betekent dat een ander aantal rangschikkingen tot deze situatie of macrotoestand had kunnen leiden. Voor het eerste deeltje bestonden 100 mogelijkheden. Voor het tweede deeltje bestonden echter nog maar 99 mogelijkheden, want één was al weg. Het product geeft $100 \times 99 = 9{,}900$. Omdat het er echter niet toe doet welk van de twee deeltjes eerst vertrekt en welke tweede, delen we door twee:
+
+$$W(2) = \frac{100 \times 99}{2} = 4{,}950.$$
+
+Algemener: om het aantal microtoestanden voor een willekeurige combinatie te berekenen, gebruiken we de binomiaalcoëfficiënt:
+
+$$W(k) = \frac{n!}{k!(n - k)!},$$
+
+waarbij $n$ het totale oorspronkelijke aantal moleculen is (100) en $k$ het aantal moleculen dat door de opening is ontsnapt.
+
+| Ontsnapt ($k$) | Binnen ($100-k$) | Aantal rangschikkingen $W(k)$ |
+|:---:|:---:|---:|
+| 0 | 100 | 1 |
+| 1 | 99 | 100 |
+| 2 | 98 | 4.950 |
+| 3 | 97 | 161.700 |
+| 4 | 96 | 3.921.225 |
+
+: Aantal mogelijke microtoestand-rangschikkingen $W(k)$ naarmate moleculen ontsnappen. {#tbl-microstates-initial}
+
+# Kansen
+
+In dit model gaat het systeem vanzelf verder tot een gelijke verdeling is bereikt: 50 ontsnapt, 50 binnen ($k = 50$).
+
+| Ontsnapt ($k$) | Binnen ($100-k$) | Aantal rangschikkingen $W(k)$ |
+|:---:|:---:|---:|
+| 0 | 100 | 1 |
+| 10 | 90 | $1{,}73 \times 10^{13}$ |
+| 25 | 75 | $2{,}43 \times 10^{23}$ |
+| 50 | 50 | $1{,}01 \times 10^{29}$ |
+| 75 | 25 | $2{,}43 \times 10^{23}$ |
+| 90 | 10 | $1{,}73 \times 10^{13}$ |
+| 100 | 0 | 1 |
+
+: Verloop van microtoestand-aantallen $W(k)$ met symmetrie rond het centrale evenwichtspunt. {#tbl-microstates-distribution}
+
+Zoals te zien in @tbl-microstates-distribution bereikt het aantal rangschikkingen een piek bij evenwicht ($k = 50$) en daalt daarna symmetrisch.
+
+Om de kans $P(k)$ te berekenen dat we een specifieke macrotoestand $k$ aantreffen, delen we zijn microtoestand-aantal $W(k)$ door de totaalsom van alle mogelijke rangschikkingen over alle configuraties:
+
+$$P(k) = \frac{W(k)}{\sum_{j=0}^{100} W(j)} = \frac{W(k)}{2^{100}}.$$
+
+De totaalsom van alle mogelijke rangschikkingen is:
+
+$$\sum_{j=0}^{100} \frac{100!}{j!(100-j)!} = 2^{100} \approx 1{,}268 \times 10^{30}.$$
+
+De kans dat alle 100 moleculen in de linker kamer achterblijven is astronomisch klein:
+
+$$P(0) = \frac{1}{2^{100}} \approx 7{,}9 \times 10^{-31} \quad (\sim 8 \times 10^{-29}\%).$$
+
+De evenwichtstoestand $P(50)$ heeft daarentegen een kans van ruwweg 7,96% (@fig-probability).
+
+![Discrete kansverdeling die toont dat de evenwichtstoestand (50 ontsnapt, 50 binnen) de hoogste kans heeft, gecentreerd rond ~8%.](/posts/why-do-wet-clothes-dry/probabilityplot.png){#fig-probability fig-alt="Staafdiagram met een symmetrische, klokvormige binomiale verdeling met een piek bij 50 ontsnapte moleculen en een kans van ongeveer 8 procent, uitlopend tot nul in de staarten."}
+
+Gegeven genoeg tijd drijft de willekeurige deeltjesbeweging het systeem onvermijdelijk naar de macrotoestand met het hoogste statistische gewicht.
+
+# Terug naar onze natte kleding
+
+::: {style="width: 40%; float: right; margin: 0 0 1rem 1.5rem;"}
+![Ludwig Boltzmann (1844–1906), pionier van de statistische mechanica.](/posts/why-do-wet-clothes-dry/Boltzmann2.jpg){.img-border #fig-boltzmann fig-alt="Zwart-wit portret van de Oostenrijkse natuurkundige Ludwig Boltzmann met bril en een volle, dichte baard."}
+:::
+
+Echte kleding bestaat natuurlijk niet uit een stijve doos met 100 gasmoleculen. Een doorweekte zwemshort bevat biljoenen watermoleculen die aan textielvezels gebonden zijn.
+
+Maar als de eerste doos onze natte kleding voorstelt, stelt de tweede doos de omringende atmosfeer voor.
+
+In een geïsoleerd systeem wisselen moleculen gelijkmatig uit. In de buitenlucht verschuiven verschillende omgevingsfactoren de kansverdeling:
+
+* **Zonneschijn** levert warmte-energie, waarmee de kinetische energie van watermoleculen toeneemt en de activeringsdrempel voor verdamping daalt.
+* **Wind** voert voortdurend verdampt waterdamp vlak bij de stof weg, waardoor lokale verzadiging wordt voorkomen.
+* **Lage relatieve luchtvochtigheid** garandeert dat de omringende lucht ruim onder het damp-evenwicht blijft.
+
+::: {.callout-note appearance="minimal"}
+Deze omgevingsfactoren verschuiven de evenwichtsverdeling dramatisch naar rechts: toestanden waarin 99,999% van de watermoleculen naar de lucht is ontsnapt, worden statistisch overweldigend bevoordeeld.
+:::
+
+Bovendien geldt: omdat het volume van de dampkring van de aarde praktisch oneindig is vergeleken met het volume van een zwembroek, overtreft de faseruimte aan beschikbare configuraties in de buitenlucht ruimschoots de configuraties binnen de textielvezels. Zelfs op een bewolkte, windstille dag zullen watermoleculen uiteindelijk door puur willekeurige moleculaire beweging in de kamer of naar buiten verspreid raken.
+
+Het was de Oostenrijkse natuurkundige [Ludwig Boltzmann](https://en.wikipedia.org/wiki/Ludwig_Boltzmann) (@fig-boltzmann) die vaststelde dat macroscopische thermodynamische toestanden direct geworteld zijn in het statistisch tellen van microscopische moleculaire configuraties.
+
+::: {style="width: 40%; margin: 1.5rem auto;"}
+![Het graf van Ludwig Boltzmann op de Zentralfriedhof in Wenen, gegraveerd met zijn entropieformule $S = k \log W$.](/posts/why-do-wet-clothes-dry/Zentralfriedhof_Vienna_-_Boltzmann.jpg){#fig-grave fig-alt="Marmeren grafsteen met een gebeeldhouwde bronzen buste van Ludwig Boltzmann, met de beroemde vergelijking S = k log W boven zijn hoofd gebeiteld."}
+:::
+
+# Entropie en de tweede hoofdwet
+
+Omdat het aantal microscopische rangschikkingen $W(k)$ oploopt tot onhandelbare ordes van grootte, werkte Boltzmann met de natuurlijke logaritme van $W$.
+
+Hij vermenigvuldigde deze logaritmische waarde met een universele constante ($k_\text{B} \approx 1{,}380649 \times 10^{-23}\text{ J/K}$), waarmee hij microscopische microtoestanden brugde naar macroscopische thermodynamische entropie $S$ (@fig-grave):
+
+$$S = k_\text{B} \ln W.$$
+
+| Ontsnapt ($k$) | Microtoestanden $W(k)$ | Entropie $S$ ($10^{-23}\text{ J/K}$) |
+|:---:|---:|---:|
+| 0 | 1 | 0,00 |
+| 10 | $1{,}73 \times 10^{13}$ | 42,1 |
+| 25 | $2{,}43 \times 10^{23}$ | 74,4 |
+| 50 | $1{,}01 \times 10^{29}$ | 92,2 |
+| 75 | $2{,}43 \times 10^{23}$ | 74,4 |
+| 90 | $1{,}73 \times 10^{13}$ | 42,1 |
+| 100 | 1 | 0,00 |
+
+: Thermodynamische entropie $S = k_\text{B} \ln W$ berekend over configuratietoestanden. {#tbl-entropy}
+
+Entropie bereikt precies bij het statistisch evenwicht haar maximum (@tbl-entropy).
+
+::: {.callout-note appearance="minimal"}
+Dit is de tweede hoofdwet van de thermodynamica: de entropie van een geïsoleerd systeem streeft naar een maximum.
+:::
+
+# Waarom droogt natte kleding?
+
+Hoewel warmte, briesjes en droge lucht verdamping versnellen, droogt kleding fundamenteel door kansrekening en statistiek.
+
+Het aantal ruimtelijke microtoestanden dat beschikbaar is voor watermoleculen die over de open atmosfeer verdeeld zijn, is onvoorstelbaar veel groter dan het aantal toestanden dat opgesloten zit binnen de draden van een zwembroek.
+
+::: {.callout-note appearance="minimal"}
+Er zijn ruim meer manieren waarop watermoleculen verspreid in de omringende atmosfeer gerangschikt kunnen zijn dan opgesloten in natte stof. Natte kleding droogt omdat het universum evolueert naar toestanden met een hogere kans, oftewel naar maximale entropie.
+:::
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: alpenwas drogend aan een houten hek via PxHere (CC0 Public Domain).*
+* *Portret van Ludwig Boltzmann (ca. 1875), publiek domein.*
+* *Foto van het graf van Boltzmann op de Zentralfriedhof Wenen door Daderot ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).*
+* *Kamerdiagrammen, kansplot en statistische berekeningen door KJ Runia.*
+
+[^1]: De auteur keurt dit niet goed; zeekomkommers moeten met rust gelaten worden.

@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /proof-that-the-square-root-of-2-is-irrational/
   - /proof-that-the-square-root-of-2-is-irrational/index.html
-  - /nl/bewijs-dat-wortel-2-irrationaal-is/
-  - /nl/bewijs-dat-wortel-2-irrationaal-is/index.html
 ---
 
 ::: {.column-screen}

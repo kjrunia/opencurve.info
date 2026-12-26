@@ -1,0 +1,82 @@
+---
+title: "Happy birthday meneer Einstein, happy Pi Day to you!"
+description: "Pi Day vieren, de verjaardag van Albert Einstein, en de verrassende verschijningen van pi in de algemene relativiteitstheorie, de getaltheorie en botsende blokken"
+date: "2019-03-14"
+image: /posts/happy-birthday-dear-albert-happy-pi-day-to-you/featured_image.webp
+categories: [wiskunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/happy-birthday-dear-albert-happy-pi-day-to-you/featured_image.webp" class="nolightbox" alt="Schuin bovenaanzicht van Portugees straatwerk (calçada portuguesa) met daarin de zwarte cijfers van pi ingelegd: 3 komma 1 4 1 5 9 2." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Pi Day is de dag waarop we de verjaardag van Albert Einstein (1879–1955) herdenken. Daarnaast vieren mensen het bestaan van $\pi$, want vandaag is 3/14, wat de eerste drie cijfers van het getal $\pi$ vormt in de Amerikaanse datumnotatie. Sommige West-Europese critici, op Twitter bijvoorbeeld, hebben gezegd dat men dat niet zou moeten doen omdat "wij hier" simpelweg de Amerikaanse datumnotatie niet gebruiken. Natuurlijk gebruikt *vrijwel de hele rest van de wereld* de Amerikaanse datumnotatie niet, maar dat heeft opgewekte mensen uit diezelfde rest van de wereld er niet van weerhouden om één keer per jaar de wiskunde in de schijnwerpers te zetten en te vieren.
+:::
+
+::: {layout="[60, 40]" layout-valign="top"}
+In [1988](https://doi.org/10.1038/news070312-6) bedacht een natuurkundige genaamd Larry Shaw (1939–2017), werkzaam bij het wetenschapsmuseum [Exploratorium](https://www.exploratorium.edu/pi) in San Francisco, het idee om wiskundige constanten te vieren op 14 maart (@fig-shaw). Wat begon als vruchtentaart eten met collega's werd een geliefde publieke traditie. Om 13:59 uur, wat de volgende cijfers 3.14159 oplevert, slingerde een cirkelvormige parade door het museum, met bezoekers die cijfers van $\pi$ droegen, taart aten en happy birthday zongen voor Albert Einstein.
+
+![Larry Shaw (1939–2017), de grondlegger van Pi Day, naast een uitstalling van vruchtentaarten in het Exploratorium in San Francisco.](/posts/happy-birthday-dear-albert-happy-pi-day-to-you/Prince-of-pi.jpg){#fig-shaw fig-alt="Foto van een lachende Larry Shaw met baard en lang grijs haar in een geruit overhemd, staand naast een tafel vol taarten in het Exploratorium."}
+:::
+
+# Verborgen pi's
+
+Een van de meest fascinerende aspecten van $\pi$ is dat het voorkomt in fundamentele vergelijkingen die totaal losstaan van simpele cirkels.
+
+Zo beschrijft de algemene relativiteitstheorie van Albert Einstein de meetkunde van de ruimtetijd via de veldvergelijkingen van Einstein:
+
+$$R_{\mu\nu} - \dfrac{1}{2}R g_{\mu\nu} = \dfrac{8\pi G}{c^4} T_{\mu\nu}.$$
+
+De zwaartekrachtkonstante $G$ en de kromming van de ruimtetijd zijn onlosmakelijk verbonden met $\pi$.
+
+::: {style="width: 40%; float: right; margin: 0 0 1rem 1.5rem;"}
+![De cijfers van $\pi$ ingelegd in de *calçada portuguesa* in Faro, Portugal.](/posts/happy-birthday-dear-albert-happy-pi-day-to-you/featured_image.jpg){#fig-calcada fig-alt="Traditioneel Portugees witstenen straatwerk met zwarte basaltsteentjes die het getal pi en zijn decimalen vormen."}
+:::
+
+Nog opmerkelijker: $\pi$ komt voort uit zuivere getaltheorie. In 1734 loste Leonhard Euler het beroemde [Bazel-probleem](https://en.wikipedia.org/wiki/Basel_problem) op, waarbij hij bewees dat de oneindige som van de omgekeerden van gekwadrateerde positieve gehele getallen direct convergeert naar $\pi^2/6$:
+
+$$\sum_{n=1}^\infty \dfrac{1}{n^2} = \dfrac{1}{1^2} + \dfrac{1}{2^2} + \dfrac{1}{3^2} + \dfrac{1}{4^2} + \dots = \dfrac{\pi^2}{6}.$$
+
+Eulers resultaat verbond priemgetallen, oneindige reeksen en de meetkunde van cirkels in één klap.
+
+# Botsende blokken en botsingen tellen
+
+Wat "humble pi" betreft: standup-wiskundige Matt Parker publiceerde een boek getiteld *Humble Pi* en demonstreerde hoe de klassieke mechanica $\pi$ kan benaderen met een [weegbalk](https://youtu.be/S26_O2B8h8k) (@fig-matt-parker).
+
+![Een screenshot van Matt Parkers [video](https://youtu.be/S26_O2B8h8k), waarin een fysieke weegbalk wordt opgebouwd om $\pi$ te schatten op Pi Day.](/posts/happy-birthday-dear-albert-happy-pi-day-to-you/MattParkerPiDay2019.jpg){#fig-matt-parker fig-alt="Screenshot van wiskundige Matt Parker die recht in de camera kijkt in een bibliotheekzaal terwijl assistenten op de achtergrond een lange meetbalk opbouwen."}
+
+Een van de fascinerendste plekken waar pi opduikt, is waar biljartballen tegen elkaar botsen en tegen de band aan de binnenrand van een biljarttafel. Gregory Galperin van de faculteit Wiskunde van de Eastern Illinois University schreef een [paper](https://doi.org/10.1070/RD2003v008n04ABEH000252) die laat zien hoe pi op een verbijsterend gave manier verkregen kan worden.
+
+The New York Times publiceerde er in 2014 een [blogpost](https://wordplay.blogs.nytimes.com/2014/03/10/pi/) over, maar niet vóór het YouTube-kanaal Numberphile, wederom een favoriet, het in 2012 al had laten [uitleggen](https://youtu.be/abv4Fz7oNr0) door professor Ed Copeland.
+
+Onlangs publiceerde het YouTube-kanaal 3Blue1Brown er echter ook een [video](https://youtu.be/HEfHFsfGXjs) over. (Ja, dat kanaal is ook een favoriet.)
+
+Daarin staat een prachtige simulatie en hij is hoe dan ook zeer aangenaam voor de oren. Grant Sanderson, de wiskundige achter de stem en de video's, doet bovendien uitstekend werk om de taal van het universum visueel te ontcijferen. Kijk [hier](https://youtu.be/HEfHFsfGXjs) zeker even. Het antwoord op "maar hoe" en "waarom überhaupt" geeft hij in een [tweede video](https://www.youtube.com/watch?v=jsYwFizhncE).
+
+Heb je hem nog niet gezien, steun je kin dan stevig met je hand terwijl de video afspeelt, want die kin zou richting het middelpunt van de aarde kunnen worden getrokken, radiaal (@fig-3blue1brown).
+
+![Het simuleren van botsende blokken om cijfers van $\pi$ te berekenen, gevisualiseerd door Grant Sanderson in een [video](https://youtu.be/HEfHFsfGXjs) op het YouTube-kanaal 3Blue1Brown.](/posts/happy-birthday-dear-albert-happy-pi-day-to-you/3Blue1Brown%20pi%202019.jpg){#fig-3blue1brown fig-alt="Donkere simulatiescreenshot met links een verticale wand en twee blokken van 1 kilogram en 10 kilogram op een wrijvingsloos oppervlak, met bovenaan een botsingsteller."}
+
+Een kleiner blok met massa $m_1 = 1\text{ kg}$ zit tussen een wand en een groter blok met massa $m_2$. Het grotere blok wordt in de richting van het kleinere blok gestuurd. De blokken ondergaan volledig elastische botsingen met elkaar en met de wand.
+
+Wordt de massaverhouding van de twee blokken gelijkgesteld aan machten van 100, dan geldt:
+
+* Bij $m_2 = 1\text{ kg} = 100^0\text{ kg}$ is het totale aantal botsingen **3**.
+* Bij $m_2 = 100\text{ kg} = 100^1\text{ kg}$ is het totale aantal botsingen **31**.
+* Bij $m_2 = 10{,}000\text{ kg} = 100^2\text{ kg}$ is het totale aantal botsingen **314**.
+* Bij $m_2 = 100^N\text{ kg}$ reproduceert het totale aantal botsingen de eerste $N+1$ cijfers van $\pi$!
+
+Zoals Grant Sanderson prachtig visualiseerde op 3Blue1Brown, vormt de behoudswet voor kinetische energie $\left(\dfrac{1}{2}m_1 v_1^2 + \dfrac{1}{2}m_2 v_2^2 = E\right)$ een ellips in de faseruimte, die via herschaalde coördinaten transformeert in een cirkel. Elke fysieke botsing correspondeert met een stap langs die cirkel, waarmee de botsingsdynamica wordt verbonden met de booglengte en meetkunde van $\pi$.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: straatcijfers van $\pi$ in Faro door KJ Runia ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).*
+* *Foto van Larry Shaw in het Exploratorium in San Francisco door Ronhip ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)).*
+* *Videostills met dank aan Matt Parker (Stand-up Maths) en Grant Sanderson (3Blue1Brown).*
+* Galperin, G. (2003). "Playing pool with $\pi$ (the number $\pi$ from a billiard point of view)", *Regular and Chaotic Dynamics*, 8(4), pp. 375–394. doi: [10.1070/RD2003v008n04ABEH000252](https://doi.org/10.1070/RD2003v008n04ABEH000252).

@@ -1,0 +1,134 @@
+---
+title: "Kwantumverstrengeling: niet-lokaliteit en de toestand van een tweedeeltjessysteem"
+description: "Wat lokaliteit en niet-lokaliteit in de natuurkunde betekenen, en hoe verstrengelde kwantumtoestanden onze klassieke intuïtie op de proef stellen"
+date: "2020-05-24"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/quantum-entanglement-non-locality-and-the-state-of-a-two-particle-system/quantum-entanglement.jpeg" class="nolightbox" alt="Abstracte digitale kunst van twee gloeiende gele etherische energiecentra, verbonden over diepzwarte ruimte door een lichtend magenta energiefilament, ter illustratie van kwantumverstrengeling." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Tot op de dag van vandaag zijn kwantumverstrengeling en zijn effecten verschijnselen die natuurkundigen koppijn bezorgen wanneer ze proberen dieper te begrijpen wat er werkelijk gebeurt. Deze serie over kwantumverstrengeling wordt een tweeluik. In deze post bespreken we wat bedoeld wordt met lokaliteit en niet-lokaliteit en wat kwantumverstrengeling is. De term kwantumverstrengeling is in de populaire cultuur al menigmaal gebruikt in verband met spiritualiteit, healing en een stormvloed aan new age-benaderingen van het menselijk bewustzijn. Dát is niet het soort 'kwantumverstrengeling' dat we hier bespreken. We kijken puur naar de fysica ervan, de oorspronkelijke en juiste betekenis. We bestuderen de toestand van een tweedeeltjessysteem. In de [volgende post](/nl/kwantumverstrengeling-de-epr-paradox-en-de-stelling-van-bell/) bespreken we wat Einstein en zijn vrienden voorstelden, wat Bell schreef en of Einstein gelijk had. En dan zijn er ook nog spannende kanttekeningen die we gaan verkennen.
+:::
+
+# De basis
+
+Laten we de basis nog eens doornemen. 'Deeltjes' zijn in klassieke zin helemaal geen deeltjes, ze zijn absoluut niet zoals piepkleine bolletjes of korreltjes. Ze worden het best beschreven door de *golffunctie*, een wiskundige uitdrukking die alle mogelijke toestanden bevat waarin het deeltje zich kan bevinden. Dat betreft zijn energieniveaus, zijn posities of een aantal andere eigenschappen die het kan hebben.
+
+Zolang er geen metingen op zijn uitgevoerd, heeft het deeltje geen definitieve toestand of toestanden. Het vertoont golfachtig gedrag, als gevangen in een waas van alle mogelijke toestanden. Maar zodra je het meet, klapt het deeltje uit zijn waas en lijkt het een deeltje, een écht deeltje in klassieke zin, met een definitieve toestand.
+
+Merk op dat 'de toestand van een elektron' kan slaan op een deeltje zonder definitieve verzameling toestanden wanneer er geen meting is uitgevoerd. De toestand van een elektron wordt dan het best beschreven door de golffunctie, die alle mogelijke definitieve toestanden bij meting bevat.
+
+Hierna worden 'golffunctie' en 'toestand' door elkaar gebruikt.
+
+In [Dit is geen atoom](/nl/dit-is-geen-atoom/) wordt de golffunctie besproken. In [Het dubbelspleetexperiment](/nl/het-dubbelspleetexperiment/) worden het golfachtige en het deeltjesachtige gedrag getoond.
+
+# Lokaliteit versus niet-lokaliteit
+
+Isaac Newton wist dat hij een probleem had toen hij zijn zwaartekrachttheorie formuleerde. Terwijl ze prachtig beschreef in welke mate twee massa's zwaartekracht op elkaar uitoefenen, verklaarde zijn theorie níet hóe ze dat deden. Hij vond de conclusie niet te verteren dat de zwaartekrachtinvloed tussen de Aarde en de Maan spookachtig leek te opereren over afstand, door het vacuüm heen. Hij schreef dat het "so great an Absurdity that I believe no Man who has in philosophical Matters a competent Faculty of thinking can ever fall into it" was. Beroemd stelde hij voor dit onopgeloste mysterie over te laten aan "the Consideration of my readers".[^1]
+
+Met andere woorden: Newton was geen voorstander van *niet-lokaliteit*. En toch hield zijn eigen theorie wel degelijk een onzichtbare kracht in die over enorme afstanden door het vacuüm opereerde. Bovendien leek het een *onmiddellijk* effect: zou de Zon plotseling verdwijnen, dan zou de Aarde onmiddellijk van zijn baan worden geslingerd. Vandaag de dag weten we uiteraard dat niets sneller kan reizen dan het licht, dus de zwaartekrachtveranderingen van de Zon zouden er ongeveer acht minuten over doen om de Aarde te 'bereiken'.
+
+In de jaren erna bleken fysische verschijnselen zoals magnetisme en elektriciteit in feite zeer *lokaal* te zijn. Het werd duidelijk dat er altijd een indirecte weg is waarlangs het ene object een ander object op afstand kan beïnvloeden. Wat wordt bedoeld met lokaliteit? Het mechanisme: een object interactieert met zijn directe omgeving, een veld ingebed in de driedimensionale ruimte waarin we leven, namelijk het elektromagnetische veld, dat die rimpel van verstoring vervolgens doorgeeft aan het andere object. In termen van 'velden' zou je kunnen zeggen dat op één bepaalde locatie de waarde van het veld door een of ander object wordt veranderd. Die waardeverandering verandert vervolgens de waarden van het veld in de directe omgeving, die op hun beurt de waarden in hun omgeving veranderen, enzovoort. Het is een beetje als 'de golf' gemaakt door duizenden sportfans in een stadion. Of als vallende dominostenen. Elke verandering is te allen tijde lokaal en de voortplanting van die verandering door de ruimte is beperkt tot de lichtsnelheid.
+
+![Tuimelende telefooncellen zijn zeker een 'lokaal verschijnsel'. Het kunstwerk *Out of Order* van David Mach staat in Kingston upon Thames (VK). Foto door 272447.](/posts/quantum-entanglement-non-locality-and-the-state-of-a-two-particle-system/phoneboxes-664728_1280.jpg){fig-alt="Sculptuur van klassieke rode Britse telefooncellen die als dominostenen in een gebogen rij langs een stoep vallen."}
+
+Vele jaren later verving Einstein Newtons theorie door zijn eigen zwaartekrachttheorie, de algemene relativiteitstheorie (AR). Ze toonde aan dat Newtons intuïtie klopte. Zwaartekracht kón niet *niet-lokaal* zijn en Einstein toonde aan dat ze dat ook niet is. In AR zijn de ruimte en de tijd zelf de rekbare substantie waardoor zwaartekrachtverstoringen zich met de lichtsnelheid voortplanten richting het andere object. Wanneer een massa de ruimte-tijd om zich heen kromt of verstoort, rimpelt die kromming of verstoring vervolgens door het heelal, onderweg om andere objecten te beïnvloeden. Sterker nog: op 11 februari 2016 mat een grote samenwerking van ongelooflijk getalenteerde wetenschappers deze zwaartekrachtrippelingen in de ruimte-tijd fysiek, zoals voorspeld door Einstein in 1916. Het leverde [drie sleutelfiguren](https://www.bbc.co.uk/news/science-environment-41476648) de Nobelprijs op.
+
+En dus lijkt er geen spookachtige beïnvloeding op afstand te bestaan in de natuurkunde. Zelfs vandaag de dag, in de moderne kwantumfysica, is ons beste begrip en onze succesvolste theorie dat kwantumvelden ons heelal doordringen en de media vormen waarlangs krachten zich voortplanten, beperkt door de lichtsnelheid.
+
+::: {.callout-note appearance="minimal"}
+*Niet-lokaliteit* houdt in dat een verandering in het ene stukje ruimte onmiddellijk een ander stukje ruimte beïnvloedt, ongeacht hun onderlinge afstand. *Lokaliteit* houdt in dat de verandering zich door de ruimte voortplant door uitsluitend aangrenzende stukjes ruimte te beïnvloeden, met maximaal de lichtsnelheid.
+:::
+
+# Spin
+
+Elektronen hebben verschillende eigenschappen. Eén van de duidelijkste is de (negatieve) lading. De [Stern-Gerlach-experimenten](https://en.wikipedia.org/wiki/Stern–Gerlach_experiment) toonden aan dat ze nog een eigenschap bezitten die de naam [spin-hoekmoment](https://en.wikipedia.org/wiki/Spin_(physics)) meekreeg, of kortweg spin, bij gebrek aan een betere term, want elektronen [zijn](/nl/dit-is-geen-atoom/) nu eenmaal niet echt zoals draaiende bolletjes.
+
+Niettemin hebben elektronen een *intrinsieke spin*, die op geen enkele zinnige manier beschreven kan worden als een klassiek-mechanische rotatie. Zoals bij elk object in de driedimensionale ruimte kun je zijn spin meten langs elke hoek binnen 360 graden in drie dimensies. Langs welke as je ook kiest: ze kunnen alleen maar met de klok mee of tegen de klok in draaien.[^2] Dit laatste heet *spin omhoog* en het eerste *spin omlaag*, volgens de [rechterhandregel](https://en.wikipedia.org/wiki/Right-hand_rule#A_rotating_body).
+
+![Waren elektronen zoals de hier getoonde piepkleine pluizige bolletjes, dan kun je hun spin voorstellen als een tegen-de-klok-in- of met-de-klok-mee-rotatie rond de meetas. Met behulp van de rechterhandregel kunnen we deze spin-omhoog of spin-omlaag aanduiden. Uiteraard kan in drie dimensies elke meetas onder elke hoek gekozen worden ten opzichte waarvan hij draaiend wordt aangetroffen. Disclaimer: deze klassiek-mechanische illustratie beeldt geen echte elektronen af noch echte kwantummechanische spins. Maar misschien is ze bruikbaar als gelijkenis. (Illustratie door KJ Runia)](/posts/quantum-entanglement-non-locality-and-the-state-of-a-two-particle-system/spins.jpg){.img-border fig-alt="Illustratie met drie wazige grijse bolvormige modellen van elektronenspin op een lichtblauwe achtergrond: spin omhoog, spin omlaag en willekeurige driedimensionale meetassen x, y en z."}
+
+# Symbolen
+
+Omdat we onze lezers serieus nemen, grijpen we deze gelegenheid aan om een paar wiskundige symbolen te introduceren die in latere fases van deze serie van pas zullen komen.
+
+Laten we het symbool $|A\rangle$ gebruiken om de toestand van het elektron in Amsterdam met betrekking tot zijn spin aan te duiden. Zolang we geen metingen op het elektron hebben uitgevoerd, heeft het geen definitieve toestand. Bij meting is zijn spin langs de verticale meetas echter altijd óf omhoog óf omlaag. Laten we deze twee mogelijke meetuitkomsten schrijven als $|\!\uparrow\rangle_A$ of $|\!\downarrow\rangle_A$.
+
+Evenzo, als de toestand van een elektron in Boston $|B\rangle$ spin omhoog of spin omlaag is, schrijven we $|\!\uparrow\rangle_B$ of $|\!\downarrow\rangle_B$.
+
+Aangenomen dat de toestand van het elektron in Amsterdam nog niet gemeten is, kunnen we dit (met betrekking tot spin) uitdrukken als een *combinatie* van beide spintoestanden:
+
+$$|A\rangle = \alpha |\!\uparrow\rangle_A + \beta |\!\downarrow\rangle_A.$$
+
+Daarom zeggen natuurkundigen vaak poëtisch dat het ongemeten deeltje zich tegelijk in beide spins bevindt, terwijl het nauwkeuriger is te zeggen dat het geen definitieve toestand heeft. Wiskundig is zijn toestand een amalgaam van alle mogelijke, *lineair gesuperponeerde* (bij elkaar opgetelde) algebraïsche oplossingen van de [vergelijking van Schrödinger](/nl/dit-is-geen-atoom/); daarom wordt gezegd dat het zich in kwantumsuperpositie bevindt.
+
+Wat zijn die $\alpha$ en $\beta$, vraag je? Nou, dat zijn waarschijnlijkheidsgetallen die we moeten vinden om onze uitdrukking te voltooien. De [Born-regel](https://en.wikipedia.org/wiki/Born_rule) stelt dat als we de golffunctie (de toestand) *kwadrateren* (de modulus ervan), we de kans(dichtheid) van beide mogelijke uitkomsten na de meting krijgen. Experimenten hebben inmiddels aangetoond dat beide uitkomsten, spin omhoog of spin omlaag, $|\!\uparrow\rangle_A$ of $|\!\downarrow\rangle_A$, in 50% van het totale aantal metingen voorkomen. Met andere woorden, de kans op het meten van beide spintoestanden is exact $\dfrac{1}{2}$. Stellen we dus $\alpha = \beta = \dfrac{1}{\sqrt{2}}$, dan geldt $|\alpha|^2 = |\beta|^2 = \dfrac{1}{2}$. Immers, $(\dfrac{1}{\sqrt{2}})^2 = \dfrac{1}{2}$, precies wat we willen. Dus de toestand (golffunctie) van ons Amsterdamse elektron met betrekking tot spin kan worden weergegeven door:
+
+$$|A\rangle = \dfrac{1}{\sqrt{2}} |\!\uparrow\rangle_A + \dfrac{1}{\sqrt{2}} |\!\downarrow\rangle_A.$$
+
+Analoog wordt de toestand van het elektron in Boston met betrekking tot spin dan weergegeven door:
+
+$$|B\rangle = \dfrac{1}{\sqrt{2}} |\!\uparrow\rangle_B + \dfrac{1}{\sqrt{2}} |\!\downarrow\rangle_B.$$
+
+Wat je hiervan mee moet nemen is het volgende: de toestand van een elektron *vóór meting* is de som van alle mogelijke toestanden (vermenigvuldigd met een waarschijnlijkheidsfactor, in dit geval $\dfrac{1}{\sqrt{2}}$).
+
+In het geval van spin gemeten langs de verticale as is de toestand van het elektron de som van twee mogelijke toestanden: spin omhoog $|\!\uparrow\rangle$ of spin omlaag $|\!\downarrow\rangle$.
+
+Merk op dat er andere mogelijkheden zijn: we zouden de spin langs een horizontale as kunnen meten. We zouden dat kunnen weergeven met spin links $|\!\leftarrow\rangle$ of spin rechts $|\!\rightarrow\rangle$. Of we zouden de spin kunnen meten onder hoeken van +120 of -120 graden vanaf de verticale as, wat we zouden kunnen weergeven als $|\!\nwarrow\rangle$ en $|\!\searrow\rangle$ of $|\!\nearrow\rangle$ en $|\!\swarrow\rangle$. Daar komen we nog op terug in de bespreking van de stelling van Bell in de volgende post.
+
+# Kwantumverstrengeling
+
+Dus, wat is kwantumverstrengeling? [Herinner je](/nl/dit-is-geen-atoom/) dat de meest volledige beschrijving van een deeltje de golffunctie is. Dat ging altijd over een vrij, enkel deeltje, dat met niets interactieert. In het geval van kwantumverstrengeling gaat dat echter niet meer op.
+
+::: {.callout-note appearance="minimal"}
+Wanneer de toestand van een deeltje niet langer beschreven kan worden zonder een beschrijving van de toestand van een ánder deeltje, dan worden die twee deeltjes kwantumverstrengeld genoemd. We kunnen geen van beide deeltjes nog beschrijven met *elk* één golffunctie. Ze kunnen alleen als tweedeeltjessysteem beschreven worden door *één en dezelfde golffunctie*.
+:::
+
+Dit heeft een verbluffende consequentie. Stel dat onze twee elektronen zodanig verstrengeld raken dat ze altijd tegengestelde spins hebben.[^3] Heeft de één 'spin omhoog', $|\!\uparrow\rangle$, dan heeft de ander altijd 'spin omlaag', $|\!\downarrow\rangle$, of omgekeerd.[^4] We hebben dus nu *één* systeem met *twee* deeltjes die altijd tegengestelde spins hebben, wat betekent dat de *totale spin* van ons systeem 0 is, nul. Laten we de totale spin van ons systeem aanduiden met $|S\rangle$.
+
+Vóór ons experiment plaatsvindt, zijn ze beide gescheiden. De één verblijft in een laboratorium in Amsterdam. De ander wordt naar Boston getransporteerd. Aangezien er op geen van beide deeltjes een meting heeft plaatsgevonden, verkeren ze in een superpositie volgens de *ene* golffunctie. Ze hebben geen exacte locatie (al is de één op het moment van meten zeer waarschijnlijk ergens in Amsterdam en, evenzo, de ander in Boston), liggen hun energieniveaus verspreid, en is hun spin noch omhoog noch omlaag langs deze of gene as.
+
+We kunnen deze hele situatie met betrekking tot de spins als volgt weergeven:
+
+$$|S\rangle = \dfrac{1}{\sqrt{2}} \left( |\!\uparrow\rangle_A |\!\downarrow\rangle_B - |\!\downarrow\rangle_A |\!\uparrow\rangle_B \right).$$
+
+Als je zorgvuldig naar de uitdrukking hierboven kijkt, zie je dat de toestand van de totale spin $|S\rangle$ van ons tweedeeltjessysteem een combinatie is van twee situaties: het elektron in Amsterdam is spin omhoog en dus is het elektron in Boston spin omlaag, *of* het elektron in Amsterdam is spin omlaag en het elektron in Boston is spin omhoog. Ze moeten van elkaar afgetrokken worden omdat de totale spin gelijk is aan 0, weet je nog? Vandaar het minteken. Ten slotte worden beide toestanden vermenigvuldigd met de breuk $\dfrac{1}{\sqrt{2}}$ omdat beide toestanden een kans van 50% hebben om voor te komen (wat je krijgt als je het geheel kwadrateert).
+
+En dus, wat betekent dit? Zodra je metingen uitvoert op die ene in Amsterdam en je vindt spin omhoog, dan heeft het andere elektron in Boston *onmiddellijk* spin omlaag langs die specifieke as bij meting, ook al was de kans vóór meting nog 50%! Hoe 'weet' het elektron in Boston wat de meetuitslag in Amsterdam was? En hoe weet hij dat zó snel? Sneller dan het licht! Bovendien blijkt dat je van het andere deeltje *altijd* een definitieve spin zult krijgen, *tegengesteld* aan degene die je als eerste mat. Zodra de meting in Amsterdam heeft plaatsgevonden, is de meetuitslag in Boston die tegengesteld is, plotseling altijd 100%! (Of andersom.) Er zijn nooit uitzonderingen!
+
+Met andere woorden, zodra je de meting doet, verandert de wiskundige beschrijving van
+
+$$|S\rangle = \dfrac{1}{\sqrt{2}} \left( |\!\uparrow\rangle_A |\!\downarrow\rangle_B - |\!\downarrow\rangle_A |\!\uparrow\rangle_B \right),$$
+
+naar óf
+
+$$|S\rangle = |\!\uparrow\rangle_A |\!\downarrow\rangle_B,$$
+
+oftewel de toestand van de totale spin is gelijk aan die in Amsterdam is spin omhoog en die in Boston is spin omlaag, of, omgekeerd:
+
+$$|S\rangle = |\!\downarrow\rangle_A |\!\uparrow\rangle_B.$$
+
+En hier komt het verbijsterende deel: dit zal altijd zo werken, *hoe groot de fysieke afstand tussen de twee deeltjes ook is*. Lokaliteit het raam uit. Welkom terug, niet-lokaliteit.
+
+Einstein accepteerde deze voorspelling van de kwantummechanica als correct. Maar hij moest er niets van hebben. Hoe 'wist' het andere deeltje *onmiddellijk* welke spin het moest vertonen, terwijl Einsteins fantastisch succesvolle relativiteitstheorieën steunden op de universele wet dat niets de lichtsnelheid kan overschrijden? Hij accepteerde de theorie, maar concludeerde dat ze niet compleet was. Er moest een of ander verborgen mechanisme zijn dat ze over het hoofd hadden gezien.
+
+We bespreken Einsteins poging het lokaliteitsprincipe en de universele snelheidslimiet te redden in de volgende post. Evenals het daaropvolgende werk van John Bell en Alain Aspect. Voorlopig laten we de vraag of Einstein gelijk had "over aan the Consideration of our readers".
+
+---
+
+### Afbeeldingscredits en referenties
+
+* *Afbeelding bovenaan door KJ Runia.*
+* *Telefooncellenfoto (David Machs Out of Order) door 272447 via Pixabay.*
+* *Spinillustratie door KJ Runia.*
+
+[^1]: Newton, I. (1756). *Four Letters from Sir Isaac Newton to Doctor Bentley: Containing Some Arguments in Proof of a Deity*. [Online beschikbaar](https://books.google.nl/books?id=hTl53UB77-kC&ots=Ogsd6IB8hm&dq=newton%20bentley&lr&pg=PA26#v=onepage&q&f=false).
+[^2]: Ja, dit klinkt alsof er een echte rotatie rond een as is in de klassieke zin. En misschien is dat in een diepe zin uiteindelijk zelfs zo; dit verdient echter een eigen post, dus voorlopig zij het gezegd: onze taal simpelweg te beperkt is om klassieke termen voor kwantummechanische verschijnselen te vermijden, hoe misleidend ook.
+[^3]: Spin-verstrengelde elektronen produceren is moeilijk, maar slimme experimenteel natuurkundigen hebben hun [manieren](https://phys.org/news/2015-07-spin-entangled-electrons.html).
+[^4]: Het is ook mogelijk ze zodanig te laten correleren dat ze identieke spin hebben, maar laten we dat voor ons voorbeeld niet doen.

@@ -1,0 +1,249 @@
+---
+title: "Afleiding van de lorentztransformaties uit de rotatie van referentiekaders om hun oorsprong, met fysieke tijd via een wick-rotatie naar imaginaire tijd"
+description: "Een meetkundige afleiding van de lorentztransformaties met wick-rotatie, complexe ruimtetijdcoördinaten en vlakke Euclidische rotaties"
+date: "2018-12-20"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/measure-1509707_1920.webp" class="nolightbox" alt="Close-up bovenaanzicht van gestapelde vintage houten meetlatjes met duidelijke millimeter- en inch-verdelingen." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+Alom bekend om hun centrale rol in Einsteins speciale relativiteitstheorie worden de lorentztransformaties hier afgeleid uit de rotatie van twee referentiekaders in standaardconfiguratie, waarbij de tijd als imaginaire coördinaat van de ruimtetijd wordt opgevat. Deze meetkundige benadering komt zelden voor in universitaire syllabi.
+:::
+
+> One might think this means that imaginary numbers are just a mathematical game having nothing to do with the real world. (...) It turns out that a mathematical model involving imaginary time predicts not only effects we have already observed but also effects we have not been able to measure yet nevertheless believe in for other reasons. So what is real and what is imaginary? Is the distinction just in our minds?
+>
+> --- Stephen Hawking
+
+Hoewel er veel afleidingen van de lorentztransformaties bestaan in studieboeken en collegedictaten, blijft een van de elegantste formuleringen de versie waar Henri Poincaré op alludeerde en die Hermann Minkowski vervolgens verkende in wat wij nu de Minkowski-ruimte noemen.
+
+Poincaré merkte op dat, wanneer de tijdscoördinaat als imaginaire grootheid wordt behandeld ($ict$), de transformaties die Hendrik Lorentz formuleerde vanzelf voortkomen uit een gewone Euclidische rotatie tussen twee referentiekaders in het complexe vlak.
+
+Het doel van dit artikel is de complete set lorentzboost-vergelijkingen af te leiden:
+
+$$
+t' = \dfrac{t - vx/c^2}{\sqrt{1 - v^2/c^2}}
+$$ {#eq-lorentz-t}
+
+$$
+x' = \dfrac{x - vt}{\sqrt{1 - v^2/c^2}}
+$$ {#eq-lorentz-x}
+
+$$y' = y,$$
+
+$$z' = z,$$
+
+waarbij $(t, x, y, z)$ en $(t', x', y', z')$ de coördinaten zijn van een gebeurtenis in twee inertiaalkaders. Het geprimeerde kader $\mathcal{E}$ beweegt met uniforme snelheid $v$ langs de positieve $x$-as ten opzichte van het ongeprimeerde kader $\mathcal{M}$. De lichtsnelheid in vacuüm wordt aangeduid met $c$, en de factor $\gamma = (1 - v^2/c^2)^{-1/2}$ is de lorentzfactor.
+
+# Standaardconfiguratie
+
+Stel dat Hermann in rust staat op de grond in kader $\mathcal{M}$, met zijn oorsprong $O$ aan zijn voeten. Albert reist in zijn auto en definieert kader $\mathcal{E}$ met oorsprong $O'$.
+
+Hun kaders staan in **standaardconfiguratie** (@fig-standard-config): op het begintijdstip $t = t' = 0 vallen hun ruimtelijke oorsprongen samen ($x = x' = 0$), en kader $\mathcal{E}$ beweegt langs de gemeenschappelijke $x$-as met constante relatieve snelheid $v$. Beweging langs de $y$- en $z$-assen is nul.
+
+::: {style="width: 70%; margin: 1.5rem auto;"}
+![Twee referentiekaders $\mathcal{M}$ en $\mathcal{E}$ in standaardconfiguratie.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/two-frame-of-reference-standard-configuration.png){.img-border #fig-standard-config fig-alt="Coördinatendiagram van de standaardconfiguratie met twee inertiaalreferentiekaders M (bruin) en E (blauw) die bewegen langs een gemeenschappelijke x-as met snelheid v."}
+:::
+
+In kader $\mathcal{M}$ is de verplaatsing van de oorsprong van $\mathcal{E}$ na verstreken tijd $\Delta t$ gegeven door de wet van uniforme beweging:
+
+$$
+\Delta x = v \Delta t
+$$ {#eq-uniform-motion}
+
+Vanuit Alberts perspectief in zijn auto staat hij in rust op zijn eigen oorsprong: $v' = 0$, dus $\Delta x' = 0$.
+
+# Invarianties
+
+::: {style="width: 70%; margin: 1.5rem auto;"}
+![Albert zendt op $t = t' = 0$ één foton $P$ uit dat zich voortplant langs de positieve $x$-as.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/photon-sent-through-spaces-with-deltas.png){.img-border #fig-photon fig-alt="Coördinatenassendiagram met referentiekaders M en E die aan hun oorsprong zijn uitgelijnd, met foton P dat zich voortplant langs de positieve x-as en intervallen Delta x en Delta x prime eronder gemarkeerd."}
+:::
+
+Stel dat Albert op het gesynchroniseerde tijdstip $t = t' = 0$ een foton $P$ langs de positieve $x$-as afschiet (@fig-photon). Omdat de transversale coördinaten niet veranderen ($y = y' = 0$ en $z = z' = 0$), richten we ons puur op $(x, t)$ en $(x', t')$.
+
+Volgens Einsteins tweede postulaat van de speciale relativiteitstheorie is de lichtsnelheid $c$ identiek in alle inertiaalreferentiekaders. Daarom geldt voor de door foton $P$ afgelegde afstand:
+
+$$\Delta x' = c\Delta t', \qquad \Delta x = c\Delta t.$$
+
+Beide relaties kwadrateren om positief-definiete grootheden te verzekenen en herschikkend:
+
+$$(\Delta x')^2 - (c\Delta t')^2 = 0,$$
+
+$$(\Delta x)^2 - (c\Delta t)^2 = 0.$$
+
+Beide uitdrukkingen gelijkstellend geeft:
+
+$$
+(\Delta x')^2 - (c\Delta t')^2 = (\Delta x)^2 - (c\Delta t)^2
+$$ {#eq-interval}
+
+Hoewel waarnemers in $\mathcal{M}$ en $\mathcal{E}$ verschillende ruimtelijke en tijdscoördinaten toekennen aan gebeurtenis $P$, zijn beiden het precies eens over de waarde van $(\Delta x)^2 - (c\Delta t)^2$. Deze grootheid is invariant.
+
+# Wick-rotatie en imaginaire tijd
+
+### Getallenverzamelingen en meetkundige transformaties
+
+::: {style="width: 75%; margin: 1.5rem auto;"}
+![Segment van de reële getallenlijn $\mathbb{R}$.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/500px-Real_number_line.png){.img-border #fig-real-line fig-alt="Horizontale reële getallenlijn met hele getallen van min 3 tot 3, met markeringen voor de wortel van 2, het getal van Euler en pi."}
+:::
+
+Historisch breidden de getalsystemen zich uit van telgetallen $\mathbb{N}$ naar gehele getallen $\mathbb{Z}$, rationale getallen $\mathbb{Q}$ en de reële continuüm $\mathbb{R}$ (@fig-real-line). Bewegingen tussen deze verzamelingen corresponderen met ééndimensionale translaties langs de lijn (@fig-number-sets).
+
+::: {style="width: 70%; margin: 1.5rem auto;"}
+![Translaties over getallenverzamelingen: bewegend langs $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$ en $\mathbb{R}$.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/number-sets.png){.img-border #fig-number-sets fig-alt="Schema in drie panelen met afbeeldingen tussen getallenverzamelingen (natuurlijke getallen N, gehele getallen Z, rationale getallen Q en reële getallen R), geïllustreerd met een figuur die langs getallenlijnen beweegt."}
+:::
+
+In de zestiende eeuw noodzaakte het oplossen van polynoomvergelijkingen de introductie van de imaginaire eenheid $i = \sqrt{-1}$. De reële lijn orthogonaal uitbreiden met een imaginaire as vormde het complexe vlak $\mathbb{C}$.
+
+Cruciaal: een reëel getal vermenigvuldigen met $i$ staat niet voor een translatie, maar voor een **kwartslagrotatie van $\pi/2$ ($90^\circ$)** in het complexe vlak (@fig-wick-concept).
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![Wick-rotatie: (a) 1 roteren met $\pi/2$ naar $i$; (b) de reële tijdscoördinaat $t$ roteren naar imaginaire tijd $it$.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/wick-rotation-of-1-and-real-time.png){.img-border #fig-wick-concept fig-alt="Diagram in twee panelen dat de wick-rotatie illustreert: het linkerpaneel toont een kwartslag van 90 graden van de reële as naar de imaginaire eenheid i; het rechterpaneel toont reële tijd t geroteerd naar imaginaire tijd it."}
+:::
+
+De gehele tijdscoördinaat vermenigvuldigen met $i$ transformeert reële tijd in imaginaire tijd: $t \mapsto it$. Deze wiskundige bewerking heet een **wick-rotatie**.
+
+### Ruimtetijddiagrammen en eenheden
+
+In de inleidende natuurkunde wordt afstand doorgaans verticaal uitgezet en tijd horizontaal (@fig-xt). De relativistische natuurkunde keert deze conventie om: afstand $x$ op de horizontale as en tijd $t$ op de verticale as (@fig-tx).
+
+::: {layout="[50, 50]" layout-valign="top"}
+![Conventioneel afstand-tijd-diagram.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/normal-x-t-diagram.png){.img-border #fig-xt fig-alt="Ruimtetijddiagram met tijd t op de horizontale as en positie x op de verticale as, met wereldlijnen voor gebeurtenissen S, R, Q en P op tijdstip t1."}
+
+![Relativistisch ruimtetijddiagram met de tijd verticaal uitgezet.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/t-x-diagram.png){.img-border #fig-tx fig-alt="Minkowski-diagram met ruimtelijke positie x op de horizontale as en tijd t op de verticale as, met rechte baanstralen voor waarnemers S, R, Q en P."}
+:::
+
+Omdat ruimtelijke afstand (meters) en tijd (seconden) verschillende dimensies dragen, schalen we de tijd met de constante lichtsnelheid: $t \mapsto ct$. In natuurlijke eenheden $c = 1$ gesteld, oriënteert de wereldlijn van licht zich onder een hoek van $\pi/4$ ($45^\circ$) ten opzichte van de coördinatenassen (@fig-ct).
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![(a) De tijdas schalen met $c$; (b) $c = 1$ stellen zodat wereldlijnen van licht een $45^\circ$-diagonaal volgen.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/ct.png){.img-border #fig-ct fig-alt="Ruimtetijdplot in twee panelen met de geschaalde tijdscoördinaat ct op de verticale as en positie x op de horizontale as, die wereldlijnen vergelijkt onder lichtsnelheidsschaling."}
+:::
+
+### Wick-rotatie naar imaginaire afstand
+
+Een wick-rotatie toepassen op de geschaalde coördinaat $ct$ levert een imaginaire tijdscoördinaat op:
+
+$$ct \longmapsto ict.$$
+
+::: {style="width: 80%; margin: 1.5rem auto;"}
+![De $ct$-as wick-roteren het complexe vlak in om de imaginaire coördinaatas $ict$ te vormen.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/from-it-to-ict.png){.img-border #fig-wick-ict fig-alt="Coördinatendiagrammen die de voortgang tonen van wick-geroteerde tijdscoördinaten, van imaginaire tijd naar imaginaire afstand ict op de verticale as."}
+:::
+
+Zoals getoond in @fig-wick-ict, roteert deze bewerking de tijdas met $\pi/2$ het complexe vlak in, waarbij de wereldlijnen meegaan.
+
+# De lorentztransformaties afleiden
+
+### Invariante wereldlijnen in Euclidische complexe ruimte
+
+::: {style="width: 70%; margin: 1.5rem auto;"}
+![Referentiekaders $\mathcal{M}$ en $\mathcal{E}$ geroteerd over hoek $\theta$ in het complexe vlak.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/Wick-rotated-M-E.png){.img-border #fig-rotated-frames fig-alt="Meetkundig diagram met twee referentiekaders M en E geroteerd over hoek theta in een Euclidische ruimtetijd met imaginaire tijdassen ic Delta t en ic Delta t prime."}
+:::
+
+In het complexe coördinatenvlak $(x, ict)$ wordt de gekwadrateerde afstand van de oorsprong naar gebeurtenis $P$ berekend met de standaard Pythagoreïsche metriek (@fig-rotated-frames):
+
+$$(OP)^2 = (\Delta x)^2 + (ic\Delta t)^2 = (\Delta x')^2 + (ic\Delta t')^2.$$
+
+Omdat $i^2 = -1$, vereenvoudigt deze identiteit zich direct tot:
+
+$$(\Delta x)^2 - c^2(\Delta t)^2 = (\Delta x')^2 - c^2(\Delta t')^2.$$
+
+Via imaginaire tijd wordt het hyperbolische ruimtetijdinterval van de speciale relativiteitstheorie een gewone Euclidische afstand, invariant onder vlakke rotaties.
+
+### Coördinaatprojecties
+
+Uit de meetkunde van @fig-rotated-frames hangen de geprimeerde coördinaten in kader $\mathcal{E}$ samen met de ongeprimeerde coördinaten in $\mathcal{M}$ via een rotatie over hoek $\theta$:
+
+$$\Delta x' = \Delta x\cos\theta + \text{I}, \qquad \text{waar } \text{I} = ic\Delta t\sin\theta,$$
+
+$$
+\Delta x' = \Delta x\cos\theta + ic\Delta t\sin\theta
+$$ {#eq-proj-x}
+
+$$ic\Delta t' = ic\Delta t\cos\theta - \text{II}, \qquad \text{waar } \text{II} = \Delta x\sin\theta,$$
+
+$$
+ic\Delta t' = ic\Delta t\cos\theta - \Delta x\sin\theta
+$$ {#eq-proj-t}
+
+Om de rotatiehoek $\theta$ te verbinden met de relatieve snelheid $v$, beschouwen we de oorsprong $O'$ van kader $\mathcal{E}$. Omdat Albert in rust blijft op zijn eigen oorsprong, geldt $\Delta x' = 0$. Deze voorwaarde invullend in @eq-proj-x:
+
+$$\Delta x\cos\theta + ic\Delta t\sin\theta = 0.$$
+
+Herschikkend:
+
+$$\dfrac{\sin\theta}{\cos\theta} = \tan\theta = -\dfrac{\Delta x}{ic\Delta t} = -\dfrac{v}{ic}.$$
+
+Teller en noemer vermenigvuldigen met $i$ (herinnerend: $i^2 = -1$):
+
+$$
+\tan\theta = \dfrac{iv}{c}
+$$ {#eq-tan-theta}
+
+### De goniometrische relaties construeren
+
+::: {style="width: 50%; margin: 1.5rem auto;"}
+![Rechthoekige driehoek die $\tan\theta = (iv/c)/1$ voorstelt met schuine zijde $\Gamma$.](/posts/deriving-the-lorentz-transformations-from-a-rotation-of-frames-of-reference-in-standard-configuration-with-real-time-wick-rotated-to-imaginary-time/triangle-tan-theta.png){.img-border #fig-triangle fig-alt="Rechthoekige driehoek in het complexe vlak met aanliggende zijde 1, overstaande zijde iv over c, schuine zijde Gamma en rotatiehoek theta."}
+:::
+
+$\tan\theta = \dfrac{iv/c}{1}$ schrijven correspondeert met een rechthoekige driehoek met aanliggende zijde 1 en overstaande zijde $iv/c$ (@fig-triangle). De schuine zijde $\Gamma$ volgt uit de stelling van Pythagoras:
+
+$$\Gamma^2 = 1^2 + \left(\dfrac{iv}{c}\right)^2 = 1 - \dfrac{v^2}{c^2} \implies \Gamma = \sqrt{1 - \dfrac{v^2}{c^2}}.$$
+
+De sinus en cosinus van de complexe rotatiehoek zijn daarom:
+
+$$\cos\theta = \dfrac{1}{\Gamma} = \dfrac{1}{\sqrt{1 - v^2/c^2}},$$
+
+$$\sin\theta = \dfrac{iv/c}{\Gamma} = \dfrac{iv/c}{\sqrt{1 - v^2/c^2}}.$$
+
+### De transformatievergelijkingen samenstellen
+
+$\cos\theta$ en $\sin\theta$ invullend in de ruimtelijke projectie @eq-proj-x:
+
+$$\Delta x' = \Delta x \left(\dfrac{1}{\sqrt{1 - v^2/c^2}}\right) + ic\Delta t \left(\dfrac{iv/c}{\sqrt{1 - v^2/c^2}}\right).$$
+
+Omdat $i \cdot i = -1$:
+
+$$\Delta x' = \dfrac{\Delta x - v\Delta t}{\sqrt{1 - v^2/c^2}}.$$
+
+De coördinaten rechtstreeks vanuit de gedeelde oorsprong metend ($x_0 = t_0 = 0$), herstelt dit de ruimtelijke lorentztransformatie:
+
+$$x' = \dfrac{x - vt}{\sqrt{1 - v^2/c^2}}.$$
+
+Vervolgens, invullend in de tijdelijke projectie @eq-proj-t:
+
+$$ic\Delta t' = ic\Delta t \left(\dfrac{1}{\sqrt{1 - v^2/c^2}}\right) - \Delta x \left(\dfrac{iv/c}{\sqrt{1 - v^2/c^2}}\right).$$
+
+De hele vergelijking delen door de gemeenschappelijke factor $ic$:
+
+$$\Delta t' = \dfrac{\Delta t - (v/c^2)\Delta x}{\sqrt{1 - v^2/c^2}}.$$
+
+In coördinaatvorm levert dit de relativistische tijdstransformatie op:
+
+$$t' = \dfrac{t - vx/c^2}{\sqrt{1 - v^2/c^2}}.$$
+
+$\beta = v/c$ en $\gamma = 1/\sqrt{1 - \beta^2}$ stellend, is de complete set lorentztransformaties in standaardviervectornotatie:
+
+$$\begin{aligned}
+ct' &= \gamma(ct - \beta x), \\
+x' &= \gamma(x - \beta ct), \\
+y' &= y, \\
+z' &= z.
+\end{aligned}$$
+
+Door de elegantie van de wick-rotatie onthult de lorentzboost van de speciale relativiteitstheorie zich als niets anders dan een rotatie in een Euclidische ruimtetijd met een imaginaire tijdas.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: textuur van meetlat-verdelingen door arielrobin via Pixabay (CC0 Public Domain).*
+* *Ruimtetijddiagrammen, Minkowski-projecties en complexe meetkundige driehoeken door KJ Runia.*
+* Hawking, S. (2001). *The Universe in a Nutshell*. New York: Bantam Books.
+* Poincaré, H. (1906). "Sur la dynamique de l'électron", *Rendiconti del Circolo Matematico di Palermo*.
+* Einstein, A. (1905). "Zur Elektrodynamik bewegter Körper", *Annalen der Physik*, 322(10), pp. 891–921.
+* Wick, G. C. (1954). "Properties of Bethe-Salpeter Wave Functions", *Physical Review*, 96(4), pp. 1124–1134.

@@ -1,0 +1,155 @@
+---
+title: "Waarom breken glas en vloeistoffen licht, precies?"
+description: "Hoe de vergelijkingen van Maxwell, randvoorwaarden aan grensvlakken en microscopische elektronenrespons optische lichtbreking verklaren"
+date: "2019-06-30"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/why-exactly-do-glass-and-liquids-refract-light/beach-sea-sand-sunset-wine-morning-1363897-pxhere.com.webp" class="nolightbox" alt="Close-up van een cocktailglas met een zwart rietje, een koude drank en chips op een zonnig strandterras tijdens zonsondergang." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+De zomer is aangebroken, en je hebt een prachtig uitziende cocktail geserveerd gekregen. Condensdruppels op het glas verraden dat je je kunt zetten aan een broodnodige, bijzonder verfrissende traktatie. Maar net als je de kleurige vloeistof van zalige bevrediging ging opslurpen, vraagt je schokkend intelligente kind waarom het rietje in je drankje gebroken lijkt. En anders wel waarom de kop van deze beer op de verkeerde plek staat. Zeker, het antwoord is lichtbreking, maar waarom breken glas en vloeistoffen licht, precies?
+:::
+
+![Een ijsbeer gezien door het transparante ruit van een verblijf in de dierentuin: optische lichtbreking tussen water, glas en lucht verplaatst de kop zichtbaar ten opzichte van het ondergedompelde lijf.](/posts/why-exactly-do-glass-and-liquids-refract-light/808103800.jpg){#fig-bear fig-alt="Bezoekers die naar een ijsbeer kijken door een glazen wand van een aquarium, waar het ondergedompelde lijf horizontaal losgemaakt en verplaatst lijkt van de kop boven water."}
+
+We geven je het antwoord. Maar voor we beginnen: TL;DR? Liever geen formules zien? Scroll dan door naar de laatste sectie, de korte samenvatting. Nieuwsgieriger? Lees dan vooral verder. Ik beloof: er wordt geen enkele berekening gedaan. En lees je door, dan weet je echte natuurkunde. Schokkend veel meer dan de meesten.
+
+# Een paar onjuiste verklaringen
+
+Wat zou jij antwoorden? Hier een handjevol slechte voorbeelden die andere mensen (maar jij niet) hun kroost doorgaans vertellen:
+
+1. Licht neemt de snelste route. Omdat zijn snelheid per materiaal verschilt, moet het van richting veranderen. Of: licht neemt het pad van de minste actie. Zelfde redenering.
+2. Wanneer licht het glas en de vloeistof binnengaat, stuitert het heen en weer tussen de moleculen en atomen van het materiaal. Door hun kristallijne of vloeibare rangschikking verandert de algehele richting van het licht. Vandaar: licht breekt.
+3. Licht bestaat uit deeltjes, zogenaamde fotonen, die door de atomen van het materiaal worden geabsorbeerd, waardoor hun elektronen tijdelijk hun omloopstraal rond de kern vergroten. Het moment dat ze terugvallen op hun oorspronkelijke baan, zenden ze een nieuw foton uit, in een richting die afhangt van en consistent is met het type atoom, oftewel het materiaal. Het algehele resultaat: de deeltjesbundel is van richting veranderd. Vandaar: licht breekt.
+4. Het principe van Huygens. Licht is een golf. Elk punt op zijn golffront kan de bron zijn van een cirkelvormig golfje. Teken ze, verbind de punten en je ziet het: licht breekt.
+
+# Waarom zijn ze onjuist?
+
+1. Oké, dit is niet onjuist, maar hoewel licht dit doet, verklaart het niet wat er werkelijk gebeurt. Het is een antwoord op een ander soort vraag. Om hier "die persoon" te zijn: wat betreft antwoord-op-de-gestelde-vraag is het uiteindelijk toch onjuist.
+2. Volgens deze logica zou licht veel meer uitgesmeerd moeten lijken, vanwege de probabilistische aard van het veronderstelde heen-en-weer stuiteren tussen chaotisch bewegende of trillende moleculen en atomen. De specifieke richting van het stotende licht is niet gegarandeerd even consistent als we desondanks in de echte wereld waarnemen. Het resulterende beeld zou een waas moeten zijn. Dat is het niet.
+3. Ook hier zou licht veel meer uitgesmeerd moeten lijken. De richting van het heruitgezonden foton is niet gegarandeerd de richting die we in de echte wereld waarnemen. Een foton kan in elke willekeurige richting her-uitgezonden worden, ongeacht het type atoom. De frequentie van het foton correleert met de atomaire configuratie, niet met zijn richting. Bovendien zijn "geabsorbeerd worden" en "her-uitgezonden worden" niet goed gedefinieerd. Wat betekent dat zelfs?
+4. Dit is een verfijnde. Op het eerste gezicht levert hij inderdaad een hoek op voor de uitgaande lichtbundel. Maar het principe van Huygens komt alleen met de waarnemingen overeen als je uit meerdere mogelijkheden kersen plukt. Zie @fig-huygens voor een korte uitleg.
+
+![De golfjesconstructie van Huygens, en waarom het kiezen van één enkel voortplantend golffront een willekeurige geometrische voorkeur vereist boven meerdere kruisingen van golfjes.](/posts/why-exactly-do-glass-and-liquids-refract-light/Huygens.jpg){#fig-huygens fig-alt="Diagram in vier panelen (a tot d) op verouderd papier met golfjes van Huygens die zich voortplanten aan een schuin grensvlak, latend zien hoe meerdere kruisingen van golfjes tot talloze uiteenlopende golffronten kunnen leiden in plaats van één nette bundel."}
+
+# Stap 1. Geen deeltjes, geen golven: het zijn allemaal velden
+
+Wat laat licht dan breken? We moeten een paar mentale stappen zetten. Hier is de eerste, waaraan je gewoon zult moeten wennen.
+
+::: {.callout-note appearance="minimal"}
+De ruimte in het hele waarneembare universum is gevuld met velden. Velden zijn zelfs een *eigenschap* van de ruimte. Ruimte zonder velden bestaat niet. Waar ruimte is, komen velden. Punten in de meeste velden hebben niet alleen een waarde, maar ook een richting. Die heten [vectorvelden](https://en.wikipedia.org/wiki/Vector_field). Sommige heten [scalairvelden](https://en.wikipedia.org/wiki/Scalar_field); hun punten hebben geen richting, alleen waarden. Er zijn meer typen velden, zoals [tensorvelden](https://en.wikipedia.org/wiki/Tensor_field) en [fermionische velden](https://en.wikipedia.org/wiki/Fermionic_field). Dit is [kwantumveldentheorie](https://en.wikipedia.org/wiki/Quantum_field_theory) (QFT), de succesvolste en nauwkeurigste theorie tot op heden.
+:::
+
+De volgende vraag is: over welke concrete velden hebben we het?[^1] In 2012 produceerde de Large Hadron Collider bij [CERN](https://en.wikipedia.org/wiki/CERN) een excitatie in het Higgsveld.[^2] Die excitatie is wat wij het Higgs-deeltje noemen. Het veld bleek echt te bestaan. François Englert en Peter Higgs kregen twee Nobelprijzen voor het veertig jaar eerder voorstellen van het bestaan van het Higgsveld.
+
+Er zijn meer velden. Er is een **elektronenveld**. Meestal heeft het veld de waarde nul. Maar wanneer de waarden van een piepklein deel van dat veld op een onderscheidende frequentie oscilleren, noemen we dat een elektron.
+
+Er is ook een **elektromagnetisch veld**. Een stroom van miljarden lokale oscillaties over een bereik van frequenties noemen we een bundel zichtbaar licht. Het is soms praktisch om erover te praten als deeltjes (**fotonen**) en soms als golven (**elektromagnetische straling**).
+
+Er is ook een **protonveld** (of fundamenteler: kwark- en gluonvelden). Een redelijk lokale oscillatie is een proton, dat we doorgaans als een deeltje waarnemen.
+
+Dus: wat is licht, wat zijn elektronen, wat zijn protonen of kwarks? Zijn ze deeltje én golf? Nee, dat is een oude en misleidende vraag.
+
+::: {.callout-note appearance="minimal"}
+"Deeltjes" zijn geen echte deeltjes zoals minuscule kogellagers van zilver. Ze laten zich het beste beschrijven als een wiskundige functie, die wij de golffunctie noemen (aangeduid met het symbool $\Psi$). Gemeten zijn het redelijk lokale oscillaties of excitaties op specifieke frequenties in velden die alle ruimte doordringen. Soms is het praktisch om ze te modelleren als deeltje of als golf, maar het is nauwkeuriger om ze te behandelen als wiskundige veldtoestanden.
+:::
+
+![Drie velden van de ruimte getekend gestapeld voor de duidelijkheid: het protonveld (boven), het elektronenveld (midden) en het elektromagnetische veld (onder).](/posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-0.png){#fig-fields-0 fig-alt="Drie gestapelde horizontale rechthoekige vlakken die het protonveld in rood, het elektronenveld in geel en het elektromagnetische veld in groen voorstellen."}
+
+# Stap 2. De veldvergelijkingen van Maxwell
+
+James Clerk Maxwell toonde aan dat een elektrisch veld en een magnetisch veld twee aspecten zijn van hetzelfde ruimtevullende elektromagnetische veld, en dat licht een elektromagnetische storing is.
+
+::: {style="width: 40%; float: right; margin: 0 0 1rem 1.5rem;"}
+![James Clerk Maxwell (1831–1879), Schots wiskundig natuurkundige.](/posts/why-exactly-do-glass-and-liquids-refract-light/James_Clerk_Maxwell.png){fig-alt="Gegraveerd zwart-wit portret van de Schotse natuurkundige James Clerk Maxwell met volle baard en formele kleding."}
+:::
+
+Hij formuleerde vier fundamentele differentiaalvergelijkingen. We bekijken er twee:
+
+$$\mathbf{\nabla} \cdot \mathbf{E} = \frac{\rho}{\varepsilon_0},$$
+
+$$\mathbf{\nabla} \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}.$$
+
+De eerste vergelijking (de wet van Gauss) toont hoe het elektrische veld $\mathbf{E}$ wordt beïnvloed door een ladingdichtheid $\rho$. De parameter $\varepsilon_0$ staat voor de permittiviteit van de lege ruimte. Binnen materie verandert deze waarde in:
+
+$$\varepsilon_\text{air} \quad \text{en} \quad \varepsilon_\text{mat}.$$
+
+Deze twee permittiviteitswaarden spelen een doorslaggevende rol in waarom licht breekt aan een grensvlak.
+
+![Protonen en elektronen, die atomen vormen, beïnvloeden het omringende elektromagnetische veld.](/posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-a.jpg){#fig-fields-a fig-alt="Diagram van drie gestapelde veldvlakken met lokale excitaties in de proton- en elektronvelden die geïnduceerde verstoringen veroorzaken in het groene elektromagnetische veld eronder."}
+
+# Stap 3. Teken de vectoren
+
+Kijk naar @fig-model-01. De oranje vector geeft de richting van licht binnen een materiaal aan. Maxwell demonstreerde dat licht een elektrische veldoscillatie $\mathbf{E}_\text{mat}$ heeft die loodrecht op zijn voortplantingsrichting staat (groene pijl).
+
+![Licht binnen het materiaal nadert het grensvlak onder een hoek, met zijn elektrische veldvector loodrecht op zijn voortplantingsvector.](/posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model01.png){#fig-model-01 fig-alt="Technische illustratie met een oranje gestippelde lichtstraal die door een lichtblauw materiaal naar een grensvlak met lucht reist, met een loodrechte groene elektrische veldvector."}
+
+De elektrische veldvector heeft twee fundamentele componenten: een component parallel aan het oppervlak ($\mathbf{E}_\parallel$) en een component loodrecht op het oppervlak ($\mathbf{E}_\perp$), zoals getoond in @fig-model-02.
+
+![De elektrische veldvector ontbonden in componenten parallel ($\mathbf{E}_{\text{mat}\parallel}$) en loodrecht ($\mathbf{E}_{\text{mat}\perp}$) aan het grensvlak.](/posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model02.png){#fig-model-02 fig-alt="Vectordiagram dat de groene elektrische veldvector ontbindt in een blauwe horizontale vector parallel aan het oppervlak en een rode verticale vector loodrecht op het oppervlak."}
+
+Aan het grensvlak tussen het materiaal en lucht vereisen elektromagnetische randvoorwaarden dat:
+
+$$\mathbf{E}_{\text{mat}\parallel} = \mathbf{E}_{\text{air}\parallel},$$
+
+$$\varepsilon_\text{mat} \mathbf{E}_{\text{mat}\perp} = \varepsilon_\text{air} \mathbf{E}_{\text{air}\perp}.$$
+
+Omdat de optische permittiviteit van dichte materie groter is dan die van lucht:
+
+$$\varepsilon_\text{mat} > \varepsilon_\text{air}.$$
+
+::: {style="width: 45%; float: right; margin: 0 0 1rem 1.5rem;"}
+![](/posts/why-exactly-do-glass-and-liquids-refract-light/EN-Equation.png){fig-alt="Vergelijkingsopstelling die demonstreert dat, omdat epsilon-mat groter is dan epsilon-air, E-air-loodrecht evenredig groter moet zijn dan E-mat-loodrecht."}
+:::
+
+Dat schrijft direct voor dat de loodrechte vectorcomponent in lucht groter moet zijn dan in het materiaal:
+
+$$\mathbf{E}_{\text{air}\perp} > \mathbf{E}_{\text{mat}\perp}.$$
+
+Deze verandering in de normaalcomponent verandert de totale resulterende elektrische veldvector in lucht, zoals geïllustreerd in @fig-model-03.
+
+![Omdat $\varepsilon_\text{mat} > \varepsilon_\text{air}$, zet de loodrechte component van het elektrische veld in lucht uit om continuïteit aan het grensvlak te garanderen, waarmee de resulterende veldvector $\mathbf{E}_\text{air}$ kantelt.](/posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model03.png){#fig-model-03 fig-alt="Diagram waarin de verticale rode component in lucht uitdijt, resulterend in een steilere en langere groene elektrische veldvector E-air, vergeleken met de lichtere E-mat-vector."}
+
+Omdat licht loodrecht op zijn elektrische veldvector moet voortplanten, onthult het construeren van de straal loodrecht op het nieuwe elektrische veld in lucht de gebroken transmissiehoek (@fig-model-04).
+
+![De doorgelaten lichtstraal in lucht buigt af van de normaal, precies zoals de maxwelliaanse continuïteit aan het grensvlak bepaalt.](/posts/why-exactly-do-glass-and-liquids-refract-light/EN-Model04.png){#fig-model-04 fig-alt="Straaldiagram met de nieuwe doorgelaten oranje gestippelde lichtstraal die de lucht in komt onder een zichtbaar gewijzigde, gebogen hoek die loodrecht staat op de nieuwe groene E-air-vector."}
+
+# Stap 4. Het elektrische veld binnen materialen
+
+Wat veroorzaakt dat de permittiviteit $\varepsilon_\text{mat}$ tussen materialen verschilt?
+
+Wanneer een elektromagnetische golf door een medium gaat, drijft zijn elektrische veld oscillaties aan in de elektronenwolken van de atomen waaruit het bestaat (@fig-fields-b). Die oscillerende elektronen genereren hun eigen secundaire elektrische velden, die zich superponeren op de oorspronkelijke golf. Het macroscopische gevolg van deze microscopische interactie is een gewijzigde netto-permittiviteit $\varepsilon_\text{mat}$.
+
+::: {.callout-note appearance="minimal"}
+Licht verandert de elektromagnetische configuratie van het medium, en die veranderde configuratie schrijft op haar beurt de baan en fasesnelheid van het licht voor.
+:::
+
+![Licht dat een materiaal doorkruist polariseert het elektronenveld, waarmee de lokale elektromagnetische omgeving verandert.](/posts/why-exactly-do-glass-and-liquids-refract-light/EN-Fields-b.jpg){#fig-fields-b fig-alt="Drie gestapelde veldvlakken met inkomende groene foton-golfvectoren eronder die polarisatierimpels induceren over de elektron- en elektromagnetische velden."}
+
+# Kort samengevat: waarom breken glas en vloeistoffen licht, precies?
+
+De ruimte bevat een alomtegenwoordig elektromagnetisch veld. We splitsen dit veld wiskundig in een elektrisch en een magnetisch deelveld.
+
+::: {.callout-note appearance="minimal"}
+Elektronen in glas en vloeistoffen worden aangedreven door het elektrische veld van inkomend licht. De bewegende elektronen induceren op hun beurt hun eigen, tegenwerkende elektrische velden. Aan het grensvlak met lucht vereisen elektromagnetische randvoorwaarden dat het parallelle elektrische veld continu blijft, terwijl de loodrechte component schaalt met de permittiviteit. Omdat materie een hogere permittiviteit heeft dan lucht, verandert de loodrechte component, waarmee het netto elektrische veld kantelt. Omdat licht loodrecht op zijn elektrische veld voortplant, buigt de bundel.
+:::
+
+Of, in gewone taal: licht duwt via het elektrische veld op elektronen; de elektronen duwen terug; en de lichtbundel past zijn baan dienovereenkomstig aan.
+
+---
+
+### Beeldcredits en referenties
+
+* *Afbeelding bovenaan: cocktails en snacks op een strandterras bij zonsondergang via PxHere (CC0 Public Domain).*
+* *Foto van de ijsbeer bij het verblijf in de dierentuin via het OpenCurve-archief.*
+* *Portret van James Clerk Maxwell, gegraveerd door G. J. Stodart (1890), publiek domein.*
+* *Veldmodeldiagrammen en vectorillustraties van grensvlakken door KJ Runia.*
+
+[^1]: Het Higgsveld is een scalair veld: zijn punten hebben een grootte maar geen richting.
+[^2]: Het Higgs-boson zelf vervalt extreem snel in andere deeltjes, die door instrumentatie gedetecteerd worden.

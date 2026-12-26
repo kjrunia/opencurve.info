@@ -7,8 +7,6 @@ lang: en
 aliases:
   - /mirror-mirror-whats-up-with-the-mirror-writing/
   - /mirror-mirror-whats-up-with-the-mirror-writing/index.html
-  - /nl/spiegeltje-spiegeltje-hoe-zit-dat-met-je-spiegelschrift/
-  - /nl/spiegeltje-spiegeltje-hoe-zit-dat-met-je-spiegelschrift/index.html
 ---
 
 ::: {.column-screen}

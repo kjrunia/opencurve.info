@@ -9,8 +9,6 @@ aliases:
   - /simple-problems-on-relativistic-energy-and-momentum/index.html
   - /simple-problems-on-relativistic-energy-and-momentum-2/
   - simple-problems-on-relativistic-energy-and-momentum-2/index.html
-  - /nl/eenvoudige-probleemstellingen-over-relativistische-energie-en-impuls/
-  - /nl/eenvoudige-probleemstellingen-over-relativistische-energie-en-impuls/index.html
 ---
 
 ::: {.column-screen}

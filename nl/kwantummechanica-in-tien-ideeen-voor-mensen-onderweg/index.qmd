@@ -1,0 +1,83 @@
+---
+title: "Kwantummechanica in tien ideeën voor mensen onderweg"
+description: "Tien essentiële concepten over deeltjes, golffuncties en de werkelijkheid in toegankelijke taal"
+date: "2020-07-12"
+categories: [natuurkunde]
+lang: nl
+---
+
+::: {.column-screen}
+<img src="/posts/quantum-mechanics-in-ten-ideas-for-people-on-the-move/person-reading-child-page-open-book-717802-pxhere.com.jpg" class="nolightbox" alt="Drie jonge vrouwen met donker krullend haar zitten op de grond van een geplaveide straat boeken te lezen, met kleurige geweven tassen voor zich." style="width: 100%;">
+:::
+
+{{< include /nl/author-sidebar-nl.qmd >}}
+
+::: {.lead-in}
+De laatste posts over kwantummechanica waren behoorlijk uitgebreid en soms nogal diep voor wie onderweg is. Daarom hier tien belangrijke ideeën over deeltjes en golffuncties voor als je *onderweg* bent, in iets gewonere taal.
+:::
+
+::: {.callout-note icon=false appearance="simple"}
+**Luister naar dit artikel** *(audio-editie voor mensen onderweg)*
+
+<audio controls style="width: 100%; margin-top: 0.5rem;" src="/posts/quantum-mechanics-in-ten-ideas-for-people-on-the-move/OpenCurve.info-Quantum_mechanics_in_ten_ideas_for_people_on_the_move.mp3"></audio>
+:::
+
+# 1: Subatomaire deeltjes
+
+Om objecten in onze alledaagse wereld te beschrijven, zoals stenen, gebouwen en auto's, volstaan de wetten van Newton. Maar om **subatomaire, elementaire deeltjes** te beschrijven, zoals elektronen, protonen, neutronen en fotonen, is er een heel ander type natuurkunde: kwantummechanica.
+
+# 2: Golffuncties
+
+De meest volledige beschrijving van een elementair deeltje heet de [golffunctie](/nl/dit-is-geen-atoom/). Eigenlijk lijkt het woord 'deeltjes' ten onrechte te verwijzen naar piepkleine punten, bolletjes of bollen of zoiets, wat ze absoluut niet zijn. Het zijn ook geen golven. 'Deeltjes' zijn golffuncties met golfáchtige eigenschappen (de nadruk op 'achtige'). Bij interactie met andere deeltjes en/of bij meting vertonen ze echter deeltjesachtig gedrag. De golffunctie bevat alle fysiek mogelijke toestanden waarin een 'deeltje' zich kan bevinden op het moment dat we zijn toestand meten. De golffunctie kan worden gezien als een wiskundige beschrijving van de kansen op de toestanden waarin het deeltje terechtkomt zodra je het meet. Hij wordt vaak gevisualiseerd als een 'wolk', ook al ziet hij er in werkelijkheid niet zo uit. Het is slechts een visuele metafoor voor een wiskundig object dat feitelijk in de complexe ruimte leeft, omdat hij [complexwaardig](/nl/complexe-getallen-een-introductie/) is.
+
+![Ik teken meestal gewoon vage bolvormige dingetjes.](/posts/quantum-mechanics-in-ten-ideas-for-people-on-the-move/Spins-EN.jpg)
+
+# 3: Kwantumtoestand
+
+Eenmaal gemeten tonen deeltjes één specifieke kwantumtoestand uit een hele reeks mogelijke kwantumtoestanden van vóór de meting. [Positie](/nl/het-dubbelspleetexperiment/) is het meest intuïtief begrijpelijke voorbeeld van een kwantumtoestand. Momentum is een ander (momentum is een maat voor de hoeveelheid beweging van een deeltje). Verder zijn er toestanden zoals polariteit, spin en een heleboel andere. De golffunctie omvat al deze mogelijke toestanden en levert een kanswaarde op voor het daadwerkelijk meten van een bepaalde toestand. Met andere woorden: nog vóór je het deeltje meet, stelt de golffunctie je in staat de kansen te berekenen op het aantreffen van deze specifieke kwantumtoestand.
+
+# 4: Het meetprobleem
+
+Zolang je een deeltje níet meet, en zolang het niet met andere deeltjes interageert, verkeert het deeltje nog niet in een specifieke kwantumtoestand. In plaats daarvan beschrijft zijn golffunctie al die mogelijke toestanden alsof ze wiskundig op elkaar zijn gestapeld. Dit 'optellen van kwantumtoestanden' is wat natuurkundigen bedoelen met **superpositie**. De term komt uit de wiskunde van golven en de **lineaire algebra** in het algemeen, niet specifiek uit de kwantummechanica. Hoewel de situatie vaak wordt voorgesteld als deeltjes die zich tegelijk in meerdere toestanden bevinden (zoals op twee posities tegelijk), is het nauwkeuriger om te zeggen dat **het deeltje helemaal geen specifieke toestand heeft**. Er is alleen de golffunctie met alle kansen op toekomstige kwantumtoestanden. Zodra je een meting doet, knalt het deeltje uit zijn golffunctie vol mogelijkheden in één mogelijkheid. **Met andere woorden: wat je ziet is niet wat het was. Wat je observeert is slechts een splinter van zijn totale eerdere bestaan.** Hoe dit gebeurt weet niemand. Het heet het **meetprobleem**. Er ligt een Nobelprijs op je te wachten.
+
+![Dit buitengewone experiment leverde een foto op van de beste benadering van de golffunctie van een elektron in een waterstofatoom die we tot op heden hebben. Hij is gemaakt door de Poolse natuurkundige Aneta Sylwia Stodolna et al. (Bron: Stodolna AS et al. (2013) "Hydrogen Atoms Under Magnification: Direct Observation of the Nodal Structure of Stark States," *Physical Review Letters*, 110(21), pp. 213001–213001.)](/posts/quantum-mechanics-in-ten-ideas-for-people-on-the-move/Hydrogen-Atom-Close-Up.jpg)
+
+# 5: De vergelijking van Schrödinger
+
+Golffuncties gehoorzamen aan de [vergelijking van Schrödinger](/nl/dit-is-geen-atoom/). Je zou kunnen zeggen: wat de tweede wet van Newton is voor objecten in onze alledaagse wereld, is de vergelijking van Schrödinger voor de subatomaire wereld. Ze geeft ons de mogelijkheid te voorspellen hoe de golffunctie zich in de tijd ontwikkelt. Dit is een volkomen klassieke vergelijking; ze is 100% deterministisch. Waar de golffunctie een reeks kansen omvat, vertelt de vergelijking van Schrödinger ons hoe die reeks kansen in de tijd verandert, volkomen voorspelbaar. Met andere woorden: ze voorspelt niet de exacte toestand van een deeltje eenmaal gemeten, maar ze voorspelt wél nauwkeurig de kanswaarde van een exacte toestand eenmaal gemeten, op elk willekeurig tijdstip.
+
+# 6: Onzekerheid
+
+Er is een fundamentele informatie-ruilverhouding tussen bepaalde mogelijke toestanden, zoals tussen positie en momentum, energie en tijd, en tijd en frequentie. De oorsprong daarvan ligt niet in de kwantummechanica. Die ligt in de manier waarop ze aan elkaar gerelateerd zijn. Wiskundig heten deze variabelen [Fouriertransformatieparen](/nl/het-onzekerheidsprincipe-van-heisenberg/) of geconjugeerde variabelen. Om de ene uit de andere te berekenen moet je een wiskundige procedure uitvoeren die een Fouriertransformatie heet. De ruilverhouding is dat het Fouriertransformeren van een variabele waarvan het bereik van mogelijke waarden kleiner is, ertoe leidt dat de andere variabele een groter bereik van mogelijke waarden krijgt. En wordt een bereik van mogelijke waarden groter, dan is de exacte uitkomst van een meting minder zeker (de kans op een specifieke toestand na meting wordt onzekerder). Heisenberg toonde aan dat dit onzekerheidsprincipe ook geldt voor de golffunctie in de kwantummechanica; daar heet het principe dan ook [het onzekerheidsprincipe van Heisenberg](/nl/het-onzekerheidsprincipe-van-heisenberg/).
+
+![Fourier toonde aan dat als een geluid redelijk goed gedefinieerd is in de tijd (onder), het tevens uit meerdere frequenties moet bestaan (geïllustreerd als meerdere golven op meerdere frequenties). Dat is het fundamentele onzekerheidsprincipe van golven.](/posts/quantum-mechanics-in-ten-ideas-for-people-on-the-move/Morlet-wavelet-Fourier-analysis.png.webp)
+
+# 7: Zekerheid
+
+Ditzelfde principe voorspelt dat, hoewel volkomen geldig op de schaal van subatomaire deeltjes, **deze onzekerheid volkomen betekenisloos wordt in onze grootschalige wereld van alledaagse objecten**. Een bowlingbal waarvan het bereik van mogelijke posities zeer beperkt is (opgesloten in een zeer strakke behuizing met weinig tot geen speling), zal bijvoorbeeld nooit onzekerheidswaarden tonen met betrekking tot zijn beweging (momentum). Volgens het onzekerheidsprincipe van Heisenberg zou hij bij meting een snelheid kunnen tonen van $3.283 \times 10^{-35}\text{ m/s}$. Dat betekent dat hij na 965,9 miljard jaar een afzal hebben afgelegd ter grootte van de breedte van een proton. Nee dus: onzekerheidseffecten spelen geen rol in onze alledaagse wereld, tenzij je experimenten doet met een looptijd van zeventig keer de leeftijd van ons huidige heelal. In dat geval moet je dealen met de onzekerheid van de breedte van een proton.[^1] Wel merken we op dat buitengewoon gevoelige grootschalige apparatuur, zoals de spiegels bij de [LIGO](https://en.wikipedia.org/wiki/LIGO)- en [Virgo](https://en.wikipedia.org/wiki/Virgo_interferometer)-experimenten, [wel degelijk](https://www.ligo.caltech.edu/news/ligo20200701) kwantumeffecten kunnen meten. Dit is echter niet echt onverwacht, en het is ook niet hetzelfde als zeggen dat een menselijk lichaam zich in een kwantumsuperpositie bevindt. Kwantumeffecten meten is één ding; hersenen die zich zogenaamd op twee plekken op aarde bevinden ('op basis van principes uit de kwantummechanica') is een heel ander ding.
+
+![De kegels missen heeft niets te maken met praktische of theoretische kwantumeffecten. Je bent gewoon niet zo goed.](/posts/quantum-mechanics-in-ten-ideas-for-people-on-the-move/sport-alley-recreation-basketball-leisure-lane-892903-pxhere.com_.jpg.webp)
+
+# 8: Kwantumverstrengeling
+
+Wanneer twee of meer deeltjes alleen beschreven kunnen worden door één golffunctie, dus niet als aparte golffuncties, dan zijn die deeltjes (gedeeltelijk of volledig) [kwantumverstrengeld](/nl/kwantumverstrengeling-niet-lokaliteit-en-de-toestand-van-een-tweedeeltjessysteem/). Een meting aan het ene deeltje bepaalt onmiddellijk de meetuitkomst aan het andere verstrengelde deeltje, ongeacht de ruimtelijke afstand tussen hen. Daarom wordt gezegd dat dit verschijnsel niet-lokaal is. Hoe dit gebeurt is onbekend. Het effect vervalt naar nul wanneer verstrengelde deeltjes interageren met wéér andere deeltjes. Op de grootschalige wereld van alledag is het aantal deeltjes binnen een object waarmee interactie plaatsvindt zo enorm dat kwantumverstrengeling volledig wegsterft. Onder zeer bijzondere omstandigheden, zoals in onze laboratoria, kan verstrengeling echter behoorlijk lang in stand worden gehouden.
+
+![Dit is niet hoe kwantumverstrengeling eruitziet. Het is gewoon een plaatje.](/posts/quantum-mechanics-in-ten-ideas-for-people-on-the-move/quantum-entanglement.jpeg)
+
+# 9: Kwantumveldentheorie
+
+Door de jaren heen is de wiskundige en fysische theorie van de (kwantum)golfmechanica uitgebreid om kwantumvelden te beschrijven als de fundamentele bouwstenen van ons heelal. Het heelal is gemaakt van kwantumvelden. De meest volledige beschrijving van velden zijn golffuncties. Dit heet de [kwantumveldentheorie (QFT)](/nl/waarom-veroorzaken-glas-en-vloeistoffen-lichtbreking/). De succesvolste versie van QFT heet het **Standaardmodel van de kwantumfysica**. 'Deeltjes' zijn hier een soort verstoring in hun veld: een elektron is een verstoring in het elektronveld. De beschrijving van het deeltje maakt hier deel uit van de golffunctie van zijn hele veld. De uitdaging is nu om deze kwantumveldentheorie uit te breiden naar zijn volgende vorm, waarin iets als kwantumzwaartekracht is vervat. Wat we bijvoorbeeld nog niet weten, is hoe ruimte en tijd in extreme gebieden, zoals zwarte gaten, vanzelf uit een kwantumtheorie tevoorschijn komen.
+
+![Mijn uiterst schetsmatige manier om kwantumvelden te tonen. Het 'protonveld' bestaat niet echt. Het is slechts een afkorting voor meerdere quarkvelden. Bovendien zijn velden niet tweedimensionaal, ze zijn uiteraard driedimensionaal.](/posts/quantum-mechanics-in-ten-ideas-for-people-on-the-move/EN-Fields-a.jpg.webp)
+
+# 10: Toepassingen
+
+De beroemde natuurkundige en Nobelprijswinnaar [Richard Feynman](https://en.wikipedia.org/wiki/Richard_Feynman) staat bekend om de uitspraak "I think I can safely say that nobody understands quantum mechanics". Dit wordt soms ten onrechte opgevat als reden om te stellen dat natuurkundigen dus niet weten waar ze het over hebben. Feynman doelde op het feit dat we veel nog niet weten over de fundamenten van de kwantummechanica. Er is nog volop werk aan de winkel in het oplossen van hardnekkige problemen zoals kwantumzwaartekracht, het meetprobleem, het sterke CP-probleem, de interpretatie van de kwantummechanica, niet-lokaliteit, enzovoort.
+
+Anderzijds hebben we nu wifi, internet, touchscreens, lasers, mri-scanners, led's, flashgeheugen, ssd's, de oude knarsende harde schijven, transistors en cpu's of geïntegreerde schakelingen (ic's) in het algemeen.
+
+Ik denk dat ik veilig kan zeggen dat het feit dat je dit artikel uit de lucht hebt geplukt om het op je (aanraak)scherm weer te geven, op z'n minst een indicatie is van het niveau waarop "nobody understands quantum mechanics".
+
+Niettemin zijn we lang nog niet klaar. Er is in dit heelal nog veel te ontdekken met een beetje wiskunde en natuurkunde.
+
+[^1]: Wanneer mensen stellen of denken dat alledaagse objecten (onze lichamen, hersenen, tennisballen, dieren) kwantumeffecten kunnen vertonen, zoals op meerdere plekken tegelijk zijn, vermoed ik dat dat komt doordat ze geen goed gedefinieerd beeld hebben van hoe klein subatomaire deeltjes werkelijk zijn, en geen flauw benul van hoe groot de alledaagse wereld in die termen is. Bovendien hebben ze de berekeningen niet gemaakt.

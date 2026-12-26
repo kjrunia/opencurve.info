@@ -9,8 +9,6 @@ aliases:
   - /just-a-minute-how-big-is-the-universe/index.html
   - /how-big-is-the-universe/
   - /how-big-is-the-universe/index.html
-  - /nl/maar-even-tussendoor-hoe-groot-is-het-universum/
-  - /nl/maar-even-tussendoor-hoe-groot-is-het-universum/index.html
 ---
 
 ::: {.column-screen}
